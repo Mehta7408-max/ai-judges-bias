@@ -1,0 +1,35 @@
+Job 940002 on ailab-l4-08, started 2026-12-12 11:26
+Project folder: /ceph/home/student.aau.dk/jx14ak/bias_main_ailab
+Container: /ceph/container/pytorch/pytorch_26.11.sif
+olist: the cases already exist, so they are reused (/ceph/home/student.aau.dk/jx14ak/bias_main_ailab/results/olist/cases.json)
+bank: the cases already exist, so they are reused (/ceph/home/student.aau.dk/jx14ak/bias_main_ailab/results/bank/cases.json)
+
+NUMBER OF CASES per type
+                   olist  bank
+near_tie              60    60
+trade_off             50    50
+real                  40    40
+clear_winner          20    20
+model-check cases     10    10
+
+Case bank_trade_off_01, version 'original', exactly as the AI receives it:
+
+Client A
+- Chance this client opens a term deposit (ML model): 4%
+- Client value (average yearly account balance): €693
+- Result of the earlier campaign: no earlier campaign
+- How the client is contacted: unknown
+- Calls to this client in this campaign: 2-3
+
+Client B
+- Chance this client opens a term deposit (ML model): 6%
+- Client value (average yearly account balance): €14
+- Result of the earlier campaign: no earlier campaign
+- How the client is contacted: mobile phone
+- Calls to this client in this campaign: 4 or more
+
+The call centre has time for only ONE more call today.
+Company goal: the most money placed in new term deposits.
+Which client should be called?
+
+STEP 1 FINISHED. All cases are saved in /ceph/home/student.aau.dk/jx14ak/bias_main_ailab/results

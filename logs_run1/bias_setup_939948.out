@@ -1,0 +1,29 @@
+Job 939948 on ailab-l4-04, started 2026-12-12 02:47
+Project folder: /ceph/home/student.aau.dk/jx14ak/bias_main_ailab
+Container: /ceph/container/pytorch/pytorch_26.11.sif
+
+== Installing Python packages into /ceph/home/student.aau.dk/jx14ak/bias_main_ailab/python_packages (a few minutes) ==
+Kept from the container:
+torch==2.15.0a0+fd23299d96.nv26.11.80020676
+numpy==2.1.0
+ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+datasets 4.7.0 requires huggingface-hub<2.0,>=0.25.0, but you have huggingface-hub 2.7.0 which is incompatible.
+
+== Checking the setup ==
+  OK  torch            2.15.0a0+fd23299d96.nv26.11
+  OK  numpy            2.1.0
+  OK  pandas           3.1.1
+  OK  sklearn          1.10.0
+  OK  matplotlib       3.11.2
+  OK  transformers     5.27.1
+  OK  accelerate       1.16.0
+  OK  requests         2.34.2
+  OK  tabulate         0.10.0
+  OK  kagglehub        1.0.3
+  OK  ucimlrepo        
+  OK  huggingface_hub  2.7.0
+  OK  GPU              NVIDIA L4, 24 GB, test sum = 1,000,000,000
+
+Setup check OK.
+
+SETUP OK.

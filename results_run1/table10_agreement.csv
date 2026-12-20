@@ -1,0 +1,13 @@
+dataset,what,share
+olist,Sales: all 2 models agree in round 1,84%
+olist,Marketing: all 2 models agree in round 1,70%
+olist,Finance: all 2 models agree in round 1,67%
+olist,3x3 team: all agents agree (round 1),38%
+olist,3x3 team: all agents agree (round 2),30%
+olist,One AI: all models give the same answer,85%
+bank,Sales: all 2 models agree in round 1,88%
+bank,Marketing: all 2 models agree in round 1,86%
+bank,Finance: all 2 models agree in round 1,82%
+bank,3x3 team: all agents agree (round 1),63%
+bank,3x3 team: all agents agree (round 2),36%
+bank,One AI: all models give the same answer,88%

@@ -1,0 +1,3 @@
+,rows we can use,success rate,ML model for the cards,its AUC,rows left after removing the pilot rows
+olist,665,43.3%,Random forest (bagging),0.648,553
+bank,37931,12.6%,Gradient boosting (boosting),0.776,37819

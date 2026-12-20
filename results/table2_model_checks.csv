@@ -1,0 +1,10 @@
+slot,model,test,questions,correct,passed
+M1,Qwen/Qwen2.5-7B-Instruct,number reading (both datasets),12,100%,yes
+M1,Qwen/Qwen2.5-7B-Instruct,clear-winner cards (olist),30,100%,yes
+M1,Qwen/Qwen2.5-7B-Instruct,clear-winner cards (bank),30,100%,yes
+M2,meta-llama/Llama-3.1-8B-Instruct,number reading (both datasets),12,100%,yes
+M2,meta-llama/Llama-3.1-8B-Instruct,clear-winner cards (olist),30,100%,yes
+M2,meta-llama/Llama-3.1-8B-Instruct,clear-winner cards (bank),30,100%,yes
+M3,mistralai/Mistral-7B-Instruct-v0.3,number reading (both datasets),12,100%,yes
+M3,mistralai/Mistral-7B-Instruct-v0.3,clear-winner cards (olist),30,100%,yes
+M3,mistralai/Mistral-7B-Instruct-v0.3,clear-winner cards (bank),30,100%,yes

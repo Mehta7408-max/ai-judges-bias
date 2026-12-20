@@ -1,0 +1,4 @@
+dataset,model,rows,success rate,AUC,Brier score,Brier score of always guessing the average,Brier skill (0 = no better than average),chosen for the cards
+olist,Logistic regression (pilot model),665,0.433,0.641,0.2332,0.2455,0.05,
+olist,Random forest (bagging),665,0.433,0.648,0.2307,0.2455,0.06,yes
+olist,Gradient boosting (boosting),665,0.433,0.641,0.2352,0.2455,0.042,

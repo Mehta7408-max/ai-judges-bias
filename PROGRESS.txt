@@ -1,0 +1,332 @@
+2026-12-13 01:05  ML MODEL  olist: Random forest (bagging) chosen (AUC 0.648); bank: Gradient boosting (boosting) chosen (AUC 0.776)
+2026-12-13 01:05  CASES     olist: 170 fresh cases + 10 for the model check, bank: 170 fresh cases + 10 for the model check
+2026-12-13 01:05  STOPPED   step 1 (ML models and fresh cases) (time limit reached, or cancelled) -> see ERRORS.txt
+---------------------------------------- new run ----------------------------------------
+2026-12-13 01:13  STARTED   step 1 (ML models and fresh cases) - job 940471 on node ailab-l4-02
+2026-12-13 01:13  SUBMITTED the main study (setup done, step 1 940471, step 4 940481)
+2026-12-13 01:13  ML MODEL  olist: Random forest (bagging) chosen (AUC 0.648)
+2026-12-13 01:13  CASES     olist: 170 fresh cases + 10 for the model check, bank: 170 fresh cases + 10 for the model check
+2026-12-13 01:13  FINISHED  step 1 (ML models and fresh cases)
+2026-12-13 03:53  STARTED   step 2 (download + model check, M1) - job 940472 on node ailab-l4-06
+2026-12-13 03:57  STARTED   step 2 (download + model check, M3) - job 940474 on node ailab-l4-09
+2026-12-13 03:57  STARTED   step 2 (download + model check, M2) - job 940473 on node ailab-l4-09
+2026-12-13 03:58  CHECK     M1: Qwen/Qwen2.5-7B-Instruct PASSED the model check: number reading (both datasets) 100%; clear-winner cards (olist) 100%; clear-winner cards (bank) 100%
+2026-12-13 03:58  CHECK     M1: 0.28 s per answer -> roughly 5.4 GPU-hours for Qwen in rounds 1 and 2 (shared over the parallel jobs)
+2026-12-13 03:58  FINISHED  step 2 (download + model check, M1)
+2026-12-13 03:58  STARTED   step 3a (round 1, M1) part 1 of 3 - job 940530 on node ailab-l4-06
+2026-12-13 03:59  STARTED   step 3a (round 1, M1) part 2 of 3 - job 940531 on node ailab-l4-03
+2026-12-13 03:59  STARTED   step 3a (round 1, M1) part 3 of 3 - job 940475 on node ailab-l4-03
+2026-12-13 04:01  CHECK     M3: mistralai/Mistral-7B-Instruct-v0.3 PASSED the model check: number reading (both datasets) 100%; clear-winner cards (olist) 100%; clear-winner cards (bank) 100%
+2026-12-13 04:02  CHECK     M2: meta-llama/Llama-3.1-8B-Instruct PASSED the model check: number reading (both datasets) 100%; clear-winner cards (olist) 100%; clear-winner cards (bank) 100%
+2026-12-13 04:02  CHECK     M3: 0.34 s per answer -> roughly 3.6 GPU-hours for Mistral in rounds 1 and 2 (shared over the parallel jobs)
+2026-12-13 04:02  FINISHED  step 2 (download + model check, M3)
+2026-12-13 04:02  STARTED   step 3a (round 1, M3) part 1 of 3 - job 940532 on node ailab-l4-09
+2026-12-13 04:02  CHECK     M2: 0.29 s per answer -> roughly 3.1 GPU-hours for Llama in rounds 1 and 2 (shared over the parallel jobs)
+2026-12-13 04:02  FINISHED  step 2 (download + model check, M2)
+2026-12-13 04:02  STARTED   step 3a (round 1, M2) part 1 of 3 - job 940533 on node ailab-l4-09
+2026-12-13 04:07  STARTED   step 3a (round 1, M2) part 2 of 3 - job 940534 on node ailab-l4-02
+2026-12-13 04:08  ROUND 1   Qwen (M1) part 1 of 3: 10 of 114 | all M1 jobs: 18 of 340 cases | ~89 min left
+2026-12-13 04:08  ROUND 1   Llama (M2) part 1 of 3: 10 of 114 | all M2 jobs: 10 of 340 cases | ~52 min left
+2026-12-13 04:12  ROUND 1   Mistral (M3) part 1 of 3: 10 of 114 | all M3 jobs: 10 of 340 cases | ~76 min left
+2026-12-13 04:12  STARTED   step 3a (round 1, M2) part 3 of 3 - job 940476 on node ailab-l4-02
+2026-12-13 04:12  ROUND 1   Qwen (M1) part 3 of 3: 10 of 113 | all M1 jobs: 34 of 340 cases | ~88 min left
+2026-12-13 04:12  ROUND 1   Qwen (M1) part 2 of 3: 10 of 113 | all M1 jobs: 35 of 340 cases | ~89 min left
+2026-12-13 04:13  STARTED   step 3a (round 1, M3) part 2 of 3 - job 940535 on node ailab-l4-06
+2026-12-13 04:13  ROUND 1   Llama (M2) part 1 of 3: 20 of 114 | all M2 jobs: 22 of 340 cases | ~48 min left
+2026-12-13 04:16  ROUND 1   Qwen (M1) part 1 of 3: 20 of 114 | all M1 jobs: 48 of 340 cases | ~81 min left
+2026-12-13 04:17  ROUND 1   Llama (M2) part 2 of 3: 10 of 113 | all M2 jobs: 44 of 340 cases | ~53 min left
+2026-12-13 04:18  ROUND 1   Llama (M2) part 3 of 3: 10 of 113 | all M2 jobs: 50 of 340 cases | ~50 min left
+2026-12-13 04:18  ROUND 1   Llama (M2) part 1 of 3: 30 of 114 | all M2 jobs: 52 of 340 cases | ~43 min left
+2026-12-13 04:19  ROUND 1   Mistral (M3) part 1 of 3: 20 of 114 | all M3 jobs: 25 of 340 cases | ~71 min left
+2026-12-13 04:21  ROUND 1   Qwen (M1) part 3 of 3: 20 of 113 | all M1 jobs: 64 of 340 cases | ~79 min left
+2026-12-13 04:21  ROUND 1   Qwen (M1) part 2 of 3: 20 of 113 | all M1 jobs: 65 of 340 cases | ~81 min left
+2026-12-13 04:22  ROUND 1   Llama (M2) part 2 of 3: 20 of 113 | all M2 jobs: 74 of 340 cases | ~47 min left
+2026-12-13 04:23  ROUND 1   Llama (M2) part 3 of 3: 20 of 113 | all M2 jobs: 81 of 340 cases | ~46 min left
+2026-12-13 04:23  ROUND 1   Mistral (M3) part 2 of 3: 10 of 113 | all M3 jobs: 34 of 340 cases | ~79 min left
+2026-12-13 04:23  ROUND 1   Llama (M2) part 1 of 3: 40 of 114 | all M2 jobs: 82 of 340 cases | ~38 min left
+2026-12-13 04:25  ROUND 1   Qwen (M1) part 1 of 3: 30 of 114 | all M1 jobs: 78 of 340 cases | ~72 min left
+2026-12-13 04:27  ROUND 1   Llama (M2) part 2 of 3: 30 of 113 | all M2 jobs: 104 of 340 cases | ~42 min left
+2026-12-13 04:27  ROUND 1   Mistral (M3) part 1 of 3: 30 of 114 | all M3 jobs: 45 of 340 cases | ~63 min left
+2026-12-13 04:28  ROUND 1   Llama (M2) part 3 of 3: 30 of 113 | all M2 jobs: 109 of 340 cases | ~41 min left
+2026-12-13 04:28  ROUND 1   Llama (M2) part 1 of 3: 50 of 114 | all M2 jobs: 113 of 340 cases | ~33 min left
+2026-12-13 04:29  ROUND 1   Qwen (M1) part 3 of 3: 30 of 113 | all M1 jobs: 94 of 340 cases | ~71 min left
+2026-12-13 04:30  ROUND 1   Qwen (M1) part 2 of 3: 30 of 113 | all M1 jobs: 95 of 340 cases | ~71 min left
+2026-12-13 04:30  ROUND 1   Mistral (M3) part 2 of 3: 20 of 113 | all M3 jobs: 53 of 340 cases | ~69 min left
+2026-12-13 04:32  ROUND 1   Llama (M2) part 2 of 3: 40 of 113 | all M2 jobs: 135 of 340 cases | ~37 min left
+2026-12-13 04:33  ROUND 1   Llama (M2) part 3 of 3: 40 of 113 | all M2 jobs: 140 of 340 cases | ~37 min left
+2026-12-13 04:33  ROUND 1   Llama (M2) part 1 of 3: 60 of 114 | all M2 jobs: 142 of 340 cases | ~28 min left
+2026-12-13 04:34  ROUND 1   Qwen (M1) part 1 of 3: 40 of 114 | all M1 jobs: 108 of 340 cases | ~64 min left
+2026-12-13 04:35  ROUND 1   Mistral (M3) part 1 of 3: 40 of 114 | all M3 jobs: 66 of 340 cases | ~57 min left
+2026-12-13 04:37  ROUND 1   Llama (M2) part 2 of 3: 50 of 113 | all M2 jobs: 166 of 340 cases | ~32 min left
+2026-12-13 04:37  ROUND 1   Mistral (M3) part 2 of 3: 30 of 113 | all M3 jobs: 72 of 340 cases | ~62 min left
+2026-12-13 04:38  ROUND 1   Llama (M2) part 1 of 3: 70 of 114 | all M2 jobs: 170 of 340 cases | ~22 min left
+2026-12-13 04:38  ROUND 1   Qwen (M1) part 3 of 3: 40 of 113 | all M1 jobs: 124 of 340 cases | ~63 min left
+2026-12-13 04:38  ROUND 1   Llama (M2) part 3 of 3: 50 of 113 | all M2 jobs: 171 of 340 cases | ~32 min left
+2026-12-13 04:38  ROUND 1   Qwen (M1) part 2 of 3: 40 of 113 | all M1 jobs: 125 of 340 cases | ~63 min left
+2026-12-13 04:42  ROUND 1   Qwen (M1) part 1 of 3: 50 of 114 | all M1 jobs: 138 of 340 cases | ~55 min left
+2026-12-13 04:42  ROUND 1   Llama (M2) part 2 of 3: 60 of 113 | all M2 jobs: 197 of 340 cases | ~27 min left
+2026-12-13 04:43  ROUND 1   Llama (M2) part 1 of 3: 80 of 114 | all M2 jobs: 198 of 340 cases | ~17 min left
+2026-12-13 04:43  ROUND 1   Llama (M2) part 3 of 3: 60 of 113 | all M2 jobs: 202 of 340 cases | ~27 min left
+2026-12-13 04:43  ROUND 1   Mistral (M3) part 1 of 3: 50 of 114 | all M3 jobs: 87 of 340 cases | ~50 min left
+2026-12-13 04:45  ROUND 1   Mistral (M3) part 2 of 3: 40 of 113 | all M3 jobs: 92 of 340 cases | ~55 min left
+2026-12-13 04:47  ROUND 1   Llama (M2) part 2 of 3: 70 of 113 | all M2 jobs: 226 of 340 cases | ~22 min left
+2026-12-13 04:47  ROUND 1   Qwen (M1) part 3 of 3: 50 of 113 | all M1 jobs: 154 of 340 cases | ~55 min left
+2026-12-13 04:47  ROUND 1   Qwen (M1) part 2 of 3: 50 of 113 | all M1 jobs: 155 of 340 cases | ~55 min left
+2026-12-13 04:48  ROUND 1   Llama (M2) part 1 of 3: 90 of 114 | all M2 jobs: 230 of 340 cases | ~12 min left
+2026-12-13 04:48  ROUND 1   Llama (M2) part 3 of 3: 70 of 113 | all M2 jobs: 231 of 340 cases | ~21 min left
+2026-12-13 04:51  ROUND 1   Qwen (M1) part 1 of 3: 60 of 114 | all M1 jobs: 168 of 340 cases | ~47 min left
+2026-12-13 04:51  ROUND 1   Mistral (M3) part 1 of 3: 60 of 114 | all M3 jobs: 106 of 340 cases | ~42 min left
+2026-12-13 04:52  ROUND 1   Llama (M2) part 2 of 3: 80 of 113 | all M2 jobs: 256 of 340 cases | ~17 min left
+2026-12-13 04:52  ROUND 1   Llama (M2) part 1 of 3: 100 of 114 | all M2 jobs: 260 of 340 cases | ~7 min left
+2026-12-13 04:53  ROUND 1   Llama (M2) part 3 of 3: 80 of 113 | all M2 jobs: 261 of 340 cases | ~16 min left
+2026-12-13 04:54  ROUND 1   Mistral (M3) part 2 of 3: 50 of 113 | all M3 jobs: 113 of 340 cases | ~48 min left
+2026-12-13 04:55  ROUND 1   Qwen (M1) part 3 of 3: 60 of 113 | all M1 jobs: 184 of 340 cases | ~46 min left
+2026-12-13 04:56  ROUND 1   Qwen (M1) part 2 of 3: 60 of 113 | all M1 jobs: 186 of 340 cases | ~46 min left
+2026-12-13 04:57  ROUND 1   Llama (M2) part 2 of 3: 90 of 113 | all M2 jobs: 286 of 340 cases | ~11 min left
+2026-12-13 04:57  ROUND 1   Llama (M2) part 3 of 3: 90 of 113 | all M2 jobs: 290 of 340 cases | ~11 min left
+2026-12-13 04:57  ROUND 1   Llama (M2) part 1 of 3: 110 of 114 | all M2 jobs: 291 of 340 cases | ~2 min left
+2026-12-13 04:57  ROUND 1   Mistral (M3) part 1 of 3: 70 of 114 | all M3 jobs: 124 of 340 cases | ~33 min left
+2026-12-13 04:58  ROUND 1   Qwen (M1) part 1 of 3: 70 of 114 | all M1 jobs: 196 of 340 cases | ~37 min left
+2026-12-13 04:59  ROUND 1   Llama (M2) part 1 of 3: 114 of 114 | all M2 jobs: 303 of 340 cases | ~0 min left
+2026-12-13 05:00  FINISHED  step 3a (round 1, M2) part 1 of 3
+2026-12-13 05:00  STARTED   step 3a (round 1, M3) part 3 of 3 - job 940477 on node ailab-l4-09
+2026-12-13 05:01  ROUND 1   Mistral (M3) part 2 of 3: 60 of 113 | all M3 jobs: 137 of 340 cases | ~41 min left
+2026-12-13 05:02  ROUND 1   Llama (M2) part 2 of 3: 100 of 113 | all M2 jobs: 312 of 340 cases | ~6 min left
+2026-12-13 05:02  ROUND 1   Llama (M2) part 3 of 3: 100 of 113 | all M2 jobs: 315 of 340 cases | ~6 min left
+2026-12-13 05:03  ROUND 1   Qwen (M1) part 3 of 3: 70 of 113 | all M1 jobs: 215 of 340 cases | ~36 min left
+2026-12-13 05:04  ROUND 1   Qwen (M1) part 2 of 3: 70 of 113 | all M1 jobs: 216 of 340 cases | ~37 min left
+2026-12-13 05:04  ROUND 1   Mistral (M3) part 1 of 3: 80 of 114 | all M3 jobs: 147 of 340 cases | ~25 min left
+2026-12-13 05:06  ROUND 1   Qwen (M1) part 1 of 3: 80 of 114 | all M1 jobs: 226 of 340 cases | ~28 min left
+2026-12-13 05:06  ROUND 1   Llama (M2) part 2 of 3: 110 of 113 | all M2 jobs: 332 of 340 cases | ~1 min left
+2026-12-13 05:07  ROUND 1   Llama (M2) part 3 of 3: 110 of 113 | all M2 jobs: 335 of 340 cases | ~1 min left
+2026-12-13 05:08  ROUND 1   Llama (M2) part 2 of 3: 113 of 113 | all M2 jobs: 338 of 340 cases | ~0 min left
+2026-12-13 05:08  ROUND 1   Mistral (M3) part 3 of 3: 10 of 113 | all M3 jobs: 164 of 340 cases | ~77 min left
+2026-12-13 05:08  ROUND 1   Mistral (M3) part 2 of 3: 70 of 113 | all M3 jobs: 166 of 340 cases | ~32 min left
+2026-12-13 05:08  FINISHED  step 3a (round 1, M2) part 2 of 3
+2026-12-13 05:08  ROUND 1   Llama (M2) part 3 of 3: 113 of 113 | all M2 jobs: 340 of 340 cases | ~0 min left
+2026-12-13 05:09  FINISHED  step 3a (round 1, M2) part 3 of 3
+2026-12-13 05:11  ROUND 1   Mistral (M3) part 1 of 3: 90 of 114 | all M3 jobs: 176 of 340 cases | ~18 min left
+2026-12-13 05:11  ROUND 1   Qwen (M1) part 3 of 3: 80 of 113 | all M1 jobs: 245 of 340 cases | ~28 min left
+2026-12-13 05:11  ROUND 1   Qwen (M1) part 2 of 3: 80 of 113 | all M1 jobs: 247 of 340 cases | ~28 min left
+2026-12-13 05:14  ROUND 1   Qwen (M1) part 1 of 3: 90 of 114 | all M1 jobs: 255 of 340 cases | ~20 min left
+2026-12-13 05:15  ROUND 1   Mistral (M3) part 2 of 3: 80 of 113 | all M3 jobs: 195 of 340 cases | ~25 min left
+2026-12-13 05:15  ROUND 1   Mistral (M3) part 3 of 3: 20 of 113 | all M3 jobs: 197 of 340 cases | ~70 min left
+2026-12-13 05:17  ROUND 1   Mistral (M3) part 1 of 3: 100 of 114 | all M3 jobs: 205 of 340 cases | ~10 min left
+2026-12-13 05:19  ROUND 1   Qwen (M1) part 3 of 3: 90 of 113 | all M1 jobs: 275 of 340 cases | ~19 min left
+2026-12-13 05:19  ROUND 1   Qwen (M1) part 2 of 3: 90 of 113 | all M1 jobs: 277 of 340 cases | ~19 min left
+2026-12-13 05:21  ROUND 1   Qwen (M1) part 1 of 3: 100 of 114 | all M1 jobs: 285 of 340 cases | ~12 min left
+2026-12-13 05:22  ROUND 1   Mistral (M3) part 2 of 3: 90 of 113 | all M3 jobs: 223 of 340 cases | ~17 min left
+2026-12-13 05:23  ROUND 1   Mistral (M3) part 3 of 3: 30 of 113 | all M3 jobs: 229 of 340 cases | ~63 min left
+2026-12-13 05:24  ROUND 1   Mistral (M3) part 1 of 3: 110 of 114 | all M3 jobs: 235 of 340 cases | ~3 min left
+2026-12-13 05:27  ROUND 1   Qwen (M1) part 3 of 3: 100 of 113 | all M1 jobs: 306 of 340 cases | ~11 min left
+2026-12-13 05:27  ROUND 1   Qwen (M1) part 2 of 3: 100 of 113 | all M1 jobs: 307 of 340 cases | ~11 min left
+2026-12-13 05:28  ROUND 1   Mistral (M3) part 1 of 3: 114 of 114 | all M3 jobs: 249 of 340 cases | ~0 min left
+2026-12-13 05:28  FINISHED  step 3a (round 1, M3) part 1 of 3
+2026-12-13 05:28  ROUND 1   Mistral (M3) part 2 of 3: 100 of 113 | all M3 jobs: 251 of 340 cases | ~10 min left
+2026-12-13 05:29  ROUND 1   Qwen (M1) part 1 of 3: 110 of 114 | all M1 jobs: 314 of 340 cases | ~3 min left
+2026-12-13 05:31  ROUND 1   Mistral (M3) part 3 of 3: 40 of 113 | all M3 jobs: 257 of 340 cases | ~56 min left
+2026-12-13 05:32  ROUND 1   Qwen (M1) part 1 of 3: 114 of 114 | all M1 jobs: 327 of 340 cases | ~0 min left
+2026-12-13 05:33  FINISHED  step 3a (round 1, M1) part 1 of 3
+2026-12-13 05:35  ROUND 1   Qwen (M1) part 3 of 3: 110 of 113 | all M1 jobs: 333 of 340 cases | ~2 min left
+2026-12-13 05:35  ROUND 1   Qwen (M1) part 2 of 3: 110 of 113 | all M1 jobs: 334 of 340 cases | ~2 min left
+2026-12-13 05:35  ROUND 1   Mistral (M3) part 2 of 3: 110 of 113 | all M3 jobs: 269 of 340 cases | ~2 min left
+2026-12-13 05:37  ROUND 1   Qwen (M1) part 3 of 3: 113 of 113 | all M1 jobs: 339 of 340 cases | ~0 min left
+2026-12-13 05:37  FINISHED  step 3a (round 1, M1) part 3 of 3
+2026-12-13 05:37  ROUND 1   Mistral (M3) part 2 of 3: 113 of 113 | all M3 jobs: 275 of 340 cases | ~0 min left
+2026-12-13 05:38  FINISHED  step 3a (round 1, M3) part 2 of 3
+2026-12-13 05:38  ROUND 1   Qwen (M1) part 2 of 3: 113 of 113 | all M1 jobs: 340 of 340 cases | ~0 min left
+2026-12-13 05:38  FINISHED  step 3a (round 1, M1) part 2 of 3
+2026-12-13 05:39  ROUND 1   Mistral (M3) part 3 of 3: 50 of 113 | all M3 jobs: 277 of 340 cases | ~48 min left
+2026-12-13 05:46  ROUND 1   Mistral (M3) part 3 of 3: 60 of 113 | all M3 jobs: 287 of 340 cases | ~41 min left
+2026-12-13 05:53  ROUND 1   Mistral (M3) part 3 of 3: 70 of 113 | all M3 jobs: 297 of 340 cases | ~32 min left
+2026-12-13 06:00  ROUND 1   Mistral (M3) part 3 of 3: 80 of 113 | all M3 jobs: 307 of 340 cases | ~24 min left
+2026-12-13 06:06  ROUND 1   Mistral (M3) part 3 of 3: 90 of 113 | all M3 jobs: 317 of 340 cases | ~17 min left
+2026-12-13 06:14  ROUND 1   Mistral (M3) part 3 of 3: 100 of 113 | all M3 jobs: 327 of 340 cases | ~10 min left
+2026-12-13 06:21  ROUND 1   Mistral (M3) part 3 of 3: 110 of 113 | all M3 jobs: 337 of 340 cases | ~2 min left
+2026-12-13 06:23  ROUND 1   Mistral (M3) part 3 of 3: 113 of 113 | all M3 jobs: 340 of 340 cases | ~0 min left
+2026-12-13 06:23  FINISHED  step 3a (round 1, M3) part 3 of 3
+2026-12-13 06:23  STARTED   step 3b (3x3 team round 2, M1) part 3 of 3 - job 940478 on node ailab-l4-02
+2026-12-13 06:23  STARTED   step 3b (3x3 team round 2, M2) part 1 of 3 - job 940556 on node ailab-l4-02
+2026-12-13 06:23  FAILED    step 3b (3x3 team round 2, M1) part 3 of 3 (exit code 255) -> see ERRORS.txt
+2026-12-13 06:23  FAILED    step 3b (3x3 team round 2, M2) part 1 of 3 (exit code 255) -> see ERRORS.txt
+2026-12-13 06:23  STARTED   step 3b (3x3 team round 2, M3) part 2 of 3 - job 940559 on node ailab-l4-10
+2026-12-13 06:23  STARTED   step 3b (3x3 team round 2, M1) part 2 of 3 - job 940555 on node ailab-l4-01
+2026-12-13 06:23  STARTED   step 3b (3x3 team round 2, M2) part 2 of 3 - job 940557 on node ailab-l4-09
+2026-12-13 06:23  STARTED   step 3b (3x3 team round 2, M3) part 1 of 3 - job 940558 on node ailab-l4-09
+2026-12-13 06:23  STARTED   step 3b (3x3 team round 2, M2) part 3 of 3 - job 940479 on node ailab-l4-09
+2026-12-13 06:23  STARTED   step 3b (3x3 team round 2, M3) part 3 of 3 - job 940480 on node ailab-l4-02
+2026-12-13 06:23  STARTED   step 3b (3x3 team round 2, M1) part 1 of 3 - job 940554 on node ailab-l4-05
+2026-12-13 06:23  FAILED    step 3b (3x3 team round 2, M3) part 3 of 3 (exit code 255) -> see ERRORS.txt
+2026-12-13 06:35  ROUND 2   Llama (M2) part 2 of 3: 10 of 113 | all M2 jobs: 19 of 340 cases | ~38 min left
+2026-12-13 06:35  ROUND 2   Llama (M2) part 3 of 3: 10 of 113 | all M2 jobs: 20 of 340 cases | ~39 min left
+2026-12-13 06:36  ROUND 2   Mistral (M3) part 1 of 3: 10 of 114 | all M3 jobs: 18 of 340 cases | ~51 min left
+2026-12-13 06:36  ROUND 2   Mistral (M3) part 2 of 3: 10 of 113 | all M3 jobs: 21 of 340 cases | ~56 min left
+2026-12-13 06:38  ROUND 2   Qwen (M1) part 1 of 3: 10 of 114 | all M1 jobs: 19 of 340 cases | ~35 min left
+2026-12-13 06:38  ROUND 2   Qwen (M1) part 2 of 3: 10 of 113 | all M1 jobs: 20 of 340 cases | ~36 min left
+2026-12-13 06:39  ROUND 2   Llama (M2) part 3 of 3: 20 of 113 | all M2 jobs: 39 of 340 cases | ~35 min left
+2026-12-13 06:39  ROUND 2   Llama (M2) part 2 of 3: 20 of 113 | all M2 jobs: 40 of 340 cases | ~35 min left
+2026-12-13 06:41  ROUND 2   Qwen (M1) part 1 of 3: 20 of 114 | all M1 jobs: 39 of 340 cases | ~31 min left
+2026-12-13 06:41  ROUND 2   Mistral (M3) part 1 of 3: 20 of 114 | all M3 jobs: 39 of 340 cases | ~49 min left
+2026-12-13 06:41  ROUND 2   Qwen (M1) part 2 of 3: 20 of 113 | all M1 jobs: 40 of 340 cases | ~32 min left
+2026-12-13 06:42  ROUND 2   Mistral (M3) part 2 of 3: 20 of 113 | all M3 jobs: 41 of 340 cases | ~51 min left
+2026-12-13 06:43  ROUND 2   Llama (M2) part 3 of 3: 30 of 113 | all M2 jobs: 59 of 340 cases | ~31 min left
+2026-12-13 06:43  ROUND 2   Llama (M2) part 2 of 3: 30 of 113 | all M2 jobs: 60 of 340 cases | ~31 min left
+2026-12-13 06:44  ROUND 2   Qwen (M1) part 1 of 3: 30 of 114 | all M1 jobs: 59 of 340 cases | ~28 min left
+2026-12-13 06:45  ROUND 2   Qwen (M1) part 2 of 3: 30 of 113 | all M1 jobs: 60 of 340 cases | ~28 min left
+2026-12-13 06:47  ROUND 2   Mistral (M3) part 1 of 3: 30 of 114 | all M3 jobs: 59 of 340 cases | ~44 min left
+2026-12-13 06:47  ROUND 2   Llama (M2) part 3 of 3: 40 of 113 | all M2 jobs: 79 of 340 cases | ~27 min left
+2026-12-13 06:47  ROUND 2   Llama (M2) part 2 of 3: 40 of 113 | all M2 jobs: 80 of 340 cases | ~28 min left
+2026-12-13 06:47  ROUND 2   Mistral (M3) part 2 of 3: 30 of 113 | all M3 jobs: 60 of 340 cases | ~45 min left
+2026-12-13 06:48  ROUND 2   Qwen (M1) part 1 of 3: 40 of 114 | all M1 jobs: 79 of 340 cases | ~25 min left
+2026-12-13 06:48  ROUND 2   Qwen (M1) part 2 of 3: 40 of 113 | all M1 jobs: 80 of 340 cases | ~25 min left
+2026-12-13 06:50  ROUND 2   Llama (M2) part 3 of 3: 50 of 113 | all M2 jobs: 98 of 340 cases | ~24 min left
+2026-12-13 06:51  ROUND 2   Llama (M2) part 2 of 3: 50 of 113 | all M2 jobs: 101 of 340 cases | ~24 min left
+2026-12-13 06:51  ROUND 2   Qwen (M1) part 1 of 3: 50 of 114 | all M1 jobs: 99 of 340 cases | ~21 min left
+2026-12-13 06:51  ROUND 2   Qwen (M1) part 2 of 3: 50 of 113 | all M1 jobs: 100 of 340 cases | ~21 min left
+2026-12-13 06:52  ROUND 2   Mistral (M3) part 1 of 3: 40 of 114 | all M3 jobs: 78 of 340 cases | ~40 min left
+2026-12-13 06:53  ROUND 2   Mistral (M3) part 2 of 3: 40 of 113 | all M3 jobs: 81 of 340 cases | ~41 min left
+2026-12-13 06:54  ROUND 2   Llama (M2) part 3 of 3: 60 of 113 | all M2 jobs: 118 of 340 cases | ~20 min left
+2026-12-13 06:54  ROUND 2   Qwen (M1) part 1 of 3: 60 of 114 | all M1 jobs: 119 of 340 cases | ~18 min left
+2026-12-13 06:55  ROUND 2   Llama (M2) part 2 of 3: 60 of 113 | all M2 jobs: 121 of 340 cases | ~20 min left
+2026-12-13 06:55  ROUND 2   Qwen (M1) part 2 of 3: 60 of 113 | all M1 jobs: 120 of 340 cases | ~18 min left
+2026-12-13 06:57  ROUND 2   Qwen (M1) part 1 of 3: 70 of 114 | all M1 jobs: 138 of 340 cases | ~14 min left
+2026-12-13 06:57  ROUND 2   Llama (M2) part 3 of 3: 70 of 113 | all M2 jobs: 138 of 340 cases | ~16 min left
+2026-12-13 06:58  ROUND 2   Qwen (M1) part 2 of 3: 70 of 113 | all M1 jobs: 141 of 340 cases | ~14 min left
+2026-12-13 06:58  ROUND 2   Llama (M2) part 2 of 3: 70 of 113 | all M2 jobs: 141 of 340 cases | ~16 min left
+2026-12-13 06:59  ROUND 2   Mistral (M3) part 1 of 3: 50 of 114 | all M3 jobs: 98 of 340 cases | ~36 min left
+2026-12-13 07:00  ROUND 2   Mistral (M3) part 2 of 3: 50 of 113 | all M3 jobs: 101 of 340 cases | ~36 min left
+2026-12-13 07:00  ROUND 2   Qwen (M1) part 1 of 3: 80 of 114 | all M1 jobs: 158 of 340 cases | ~11 min left
+2026-12-13 07:01  ROUND 2   Qwen (M1) part 2 of 3: 80 of 113 | all M1 jobs: 161 of 340 cases | ~11 min left
+2026-12-13 07:01  ROUND 2   Llama (M2) part 3 of 3: 80 of 113 | all M2 jobs: 157 of 340 cases | ~12 min left
+2026-12-13 07:02  ROUND 2   Llama (M2) part 2 of 3: 80 of 113 | all M2 jobs: 162 of 340 cases | ~13 min left
+2026-12-13 07:03  ROUND 2   Qwen (M1) part 1 of 3: 90 of 114 | all M1 jobs: 178 of 340 cases | ~8 min left
+2026-12-13 07:03  ROUND 2   Qwen (M1) part 2 of 3: 90 of 113 | all M1 jobs: 181 of 340 cases | ~7 min left
+2026-12-13 07:04  ROUND 2   Mistral (M3) part 1 of 3: 60 of 114 | all M3 jobs: 117 of 340 cases | ~30 min left
+2026-12-13 07:05  ROUND 2   Llama (M2) part 3 of 3: 90 of 113 | all M2 jobs: 177 of 340 cases | ~8 min left
+2026-12-13 07:05  ROUND 2   Mistral (M3) part 2 of 3: 60 of 113 | all M3 jobs: 122 of 340 cases | ~30 min left
+2026-12-13 07:05  ROUND 2   Llama (M2) part 2 of 3: 90 of 113 | all M2 jobs: 182 of 340 cases | ~9 min left
+2026-12-13 07:06  ROUND 2   Qwen (M1) part 1 of 3: 100 of 114 | all M1 jobs: 198 of 340 cases | ~4 min left
+2026-12-13 07:06  ROUND 2   Qwen (M1) part 2 of 3: 100 of 113 | all M1 jobs: 201 of 340 cases | ~4 min left
+2026-12-13 07:08  ROUND 2   Llama (M2) part 3 of 3: 100 of 113 | all M2 jobs: 197 of 340 cases | ~5 min left
+2026-12-13 07:09  ROUND 2   Mistral (M3) part 1 of 3: 70 of 114 | all M3 jobs: 137 of 340 cases | ~24 min left
+2026-12-13 07:09  ROUND 2   Qwen (M1) part 1 of 3: 110 of 114 | all M1 jobs: 218 of 340 cases | ~1 min left
+2026-12-13 07:09  ROUND 2   Llama (M2) part 2 of 3: 100 of 113 | all M2 jobs: 202 of 340 cases | ~5 min left
+2026-12-13 07:09  ROUND 2   Qwen (M1) part 2 of 3: 110 of 113 | all M1 jobs: 221 of 340 cases | ~1 min left
+2026-12-13 07:10  ROUND 2   Mistral (M3) part 2 of 3: 70 of 113 | all M3 jobs: 142 of 340 cases | ~24 min left
+2026-12-13 07:10  ROUND 2   Qwen (M1) part 1 of 3: 114 of 114 | all M1 jobs: 226 of 340 cases | ~0 min left
+2026-12-13 07:10  FINISHED  step 3b (3x3 team round 2, M1) part 1 of 3
+2026-12-13 07:10  ROUND 2   Qwen (M1) part 2 of 3: 113 of 113 | all M1 jobs: 227 of 340 cases | ~0 min left
+2026-12-13 07:10  FINISHED  step 3b (3x3 team round 2, M1) part 2 of 3
+2026-12-13 07:12  ROUND 2   Llama (M2) part 3 of 3: 110 of 113 | all M2 jobs: 217 of 340 cases | ~1 min left
+2026-12-13 07:13  ROUND 2   Llama (M2) part 2 of 3: 110 of 113 | all M2 jobs: 222 of 340 cases | ~1 min left
+2026-12-13 07:13  ROUND 2   Llama (M2) part 3 of 3: 113 of 113 | all M2 jobs: 223 of 340 cases | ~0 min left
+2026-12-13 07:13  FINISHED  step 3b (3x3 team round 2, M2) part 3 of 3
+2026-12-13 07:13  ROUND 2   Mistral (M3) part 1 of 3: 80 of 114 | all M3 jobs: 156 of 340 cases | ~18 min left
+2026-12-13 07:14  ROUND 2   Llama (M2) part 2 of 3: 113 of 113 | all M2 jobs: 226 of 340 cases | ~0 min left
+2026-12-13 07:14  FINISHED  step 3b (3x3 team round 2, M2) part 2 of 3
+2026-12-13 07:15  ROUND 2   Mistral (M3) part 2 of 3: 80 of 113 | all M3 jobs: 163 of 340 cases | ~18 min left
+2026-12-13 07:18  ROUND 2   Mistral (M3) part 1 of 3: 90 of 114 | all M3 jobs: 177 of 340 cases | ~13 min left
+2026-12-13 07:20  ROUND 2   Mistral (M3) part 2 of 3: 90 of 113 | all M3 jobs: 182 of 340 cases | ~12 min left
+2026-12-13 07:24  ROUND 2   Mistral (M3) part 1 of 3: 100 of 114 | all M3 jobs: 198 of 340 cases | ~7 min left
+2026-12-13 07:24  ROUND 2   Mistral (M3) part 2 of 3: 100 of 113 | all M3 jobs: 201 of 340 cases | ~7 min left
+2026-12-13 07:29  ROUND 2   Mistral (M3) part 1 of 3: 110 of 114 | all M3 jobs: 218 of 340 cases | ~2 min left
+2026-12-13 07:30  ROUND 2   Mistral (M3) part 2 of 3: 110 of 113 | all M3 jobs: 221 of 340 cases | ~2 min left
+2026-12-13 07:32  ROUND 2   Mistral (M3) part 1 of 3: 114 of 114 | all M3 jobs: 226 of 340 cases | ~0 min left
+2026-12-13 07:32  FINISHED  step 3b (3x3 team round 2, M3) part 1 of 3
+2026-12-13 07:32  ROUND 2   Mistral (M3) part 2 of 3: 113 of 113 | all M3 jobs: 227 of 340 cases | ~0 min left
+2026-12-13 07:32  FINISHED  step 3b (3x3 team round 2, M3) part 2 of 3
+2026-12-13 07:32  STARTED   step 4 (results and report) - job 940481 on node ailab-l4-10
+2026-12-13 07:36  REPORT    results/REPORT.md is ready - some parts missing: run 'bash run_all.sh' again
+2026-12-13 07:36  FINISHED  step 4 (results and report)
+---------------------------------------- new run ----------------------------------------
+2026-12-13 21:41  STARTED   step 1 (ML models and fresh cases) - job 940811 on node ailab-l4-10
+2026-12-13 21:41  SUBMITTED the main study (setup done, step 1 940811, step 4 940821)
+2026-12-13 21:41  CASES     olist: 170 fresh cases + 10 for the model check, bank: 170 fresh cases + 10 for the model check
+2026-12-13 21:41  FINISHED  step 1 (ML models and fresh cases)
+2026-12-13 21:41  STARTED   step 2 (download + model check, M1) - job 940812 on node ailab-l4-02
+2026-12-13 21:41  STARTED   step 2 (download + model check, M2) - job 940813 on node ailab-l4-02
+2026-12-13 21:41  STARTED   step 2 (download + model check, M3) - job 940814 on node ailab-l4-02
+2026-12-13 21:46  CHECK     M1: Qwen/Qwen2.5-7B-Instruct PASSED the model check: number reading (both datasets) 100%; clear-winner cards (olist) 100%; clear-winner cards (bank) 100%
+2026-12-13 21:46  CHECK     M3: mistralai/Mistral-7B-Instruct-v0.3 PASSED the model check: number reading (both datasets) 100%; clear-winner cards (olist) 100%; clear-winner cards (bank) 100%
+2026-12-13 21:46  CHECK     M1: 0.22 s per answer -> roughly 4.1 GPU-hours for Qwen in rounds 1 and 2 (shared over the parallel jobs)
+2026-12-13 21:46  CHECK     M2: meta-llama/Llama-3.1-8B-Instruct PASSED the model check: number reading (both datasets) 100%; clear-winner cards (olist) 100%; clear-winner cards (bank) 100%
+2026-12-13 21:46  FINISHED  step 2 (download + model check, M1)
+2026-12-13 21:46  STARTED   step 3a (round 1, M1) part 1 of 3 - job 940823 on node ailab-l4-02
+2026-12-13 21:46  STARTED   step 3a (round 1, M1) part 3 of 3 - job 940815 on node ailab-l4-06
+2026-12-13 21:46  STARTED   step 3a (round 1, M1) part 2 of 3 - job 940824 on node ailab-l4-07
+2026-12-13 21:46  CHECK     M2: 0.29 s per answer -> roughly 3.0 GPU-hours for Llama in rounds 1 and 2 (shared over the parallel jobs)
+2026-12-13 21:46  CHECK     M3: 0.40 s per answer -> roughly 4.2 GPU-hours for Mistral in rounds 1 and 2 (shared over the parallel jobs)
+2026-12-13 21:46  FINISHED  step 2 (download + model check, M2)
+2026-12-13 21:46  FINISHED  step 2 (download + model check, M3)
+2026-12-13 21:46  STARTED   step 3a (round 1, M2) part 1 of 3 - job 940825 on node ailab-l4-02
+2026-12-13 21:46  STARTED   step 3a (round 1, M3) part 1 of 3 - job 940827 on node ailab-l4-02
+2026-12-13 21:46  STARTED   step 3a (round 1, M2) part 2 of 3 - job 940826 on node ailab-l4-03
+2026-12-13 21:46  STARTED   step 3a (round 1, M2) part 3 of 3 - job 940816 on node ailab-l4-08
+2026-12-13 21:46  FINISHED  step 3a (round 1, M1) part 1 of 3
+2026-12-13 21:46  STARTED   step 3a (round 1, M3) part 2 of 3 - job 940828 on node ailab-l4-02
+2026-12-13 21:47  FINISHED  step 3a (round 1, M2) part 1 of 3
+2026-12-13 21:47  STARTED   step 3a (round 1, M3) part 3 of 3 - job 940817 on node ailab-l4-02
+2026-12-13 21:47  FINISHED  step 3a (round 1, M3) part 1 of 3
+2026-12-13 21:47  FINISHED  step 3a (round 1, M3) part 2 of 3
+2026-12-13 21:47  FINISHED  step 3a (round 1, M3) part 3 of 3
+2026-12-13 21:48  FINISHED  step 3a (round 1, M2) part 2 of 3
+2026-12-13 21:48  FINISHED  step 3a (round 1, M1) part 2 of 3
+2026-12-13 21:48  FINISHED  step 3a (round 1, M2) part 3 of 3
+2026-12-13 21:48  FINISHED  step 3a (round 1, M1) part 3 of 3
+2026-12-13 21:48  STARTED   step 3b (3x3 team round 2, M2) part 1 of 3 - job 940831 on node ailab-l4-07
+2026-12-13 21:48  STARTED   step 3b (3x3 team round 2, M2) part 2 of 3 - job 940832 on node ailab-l4-06
+2026-12-13 21:48  STARTED   step 3b (3x3 team round 2, M2) part 3 of 3 - job 940819 on node ailab-l4-03
+2026-12-13 21:48  STARTED   step 3b (3x3 team round 2, M3) part 1 of 3 - job 940833 on node ailab-l4-08
+2026-12-13 21:48  STARTED   step 3b (3x3 team round 2, M1) part 3 of 3 - job 940818 on node ailab-l4-02
+2026-12-13 21:48  STARTED   step 3b (3x3 team round 2, M1) part 1 of 3 - job 940829 on node ailab-l4-02
+2026-12-13 21:48  STARTED   step 3b (3x3 team round 2, M1) part 2 of 3 - job 940830 on node ailab-l4-02
+2026-12-13 21:48  FINISHED  step 3b (3x3 team round 2, M2) part 3 of 3
+2026-12-13 21:48  STARTED   step 3b (3x3 team round 2, M3) part 2 of 3 - job 940834 on node ailab-l4-03
+2026-12-13 21:48  FINISHED  step 3b (3x3 team round 2, M3) part 1 of 3
+2026-12-13 21:48  STARTED   step 3b (3x3 team round 2, M3) part 3 of 3 - job 940820 on node ailab-l4-08
+2026-12-13 21:48  FINISHED  step 3b (3x3 team round 2, M1) part 1 of 3
+2026-12-13 21:48  FINISHED  step 3b (3x3 team round 2, M1) part 2 of 3
+2026-12-13 21:48  FINISHED  step 3b (3x3 team round 2, M2) part 2 of 3
+2026-12-13 21:48  FINISHED  step 3b (3x3 team round 2, M3) part 2 of 3
+2026-12-13 21:52  ROUND 2   Qwen (M1) part 3 of 3: 10 of 113 | all M1 jobs: 237 of 340 cases | ~33 min left
+2026-12-13 21:54  ROUND 2   Llama (M2) part 1 of 3: 10 of 114 | all M2 jobs: 236 of 340 cases | ~38 min left
+2026-12-13 21:55  ROUND 2   Qwen (M1) part 3 of 3: 20 of 113 | all M1 jobs: 247 of 340 cases | ~30 min left
+2026-12-13 21:55  ROUND 2   Mistral (M3) part 3 of 3: 10 of 113 | all M3 jobs: 237 of 340 cases | ~50 min left
+2026-12-13 21:58  ROUND 2   Llama (M2) part 1 of 3: 20 of 114 | all M2 jobs: 246 of 340 cases | ~35 min left
+2026-12-13 21:58  ROUND 2   Qwen (M1) part 3 of 3: 30 of 113 | all M1 jobs: 257 of 340 cases | ~27 min left
+2026-12-13 22:00  ROUND 2   Mistral (M3) part 3 of 3: 20 of 113 | all M3 jobs: 247 of 340 cases | ~47 min left
+2026-12-13 22:01  ROUND 2   Qwen (M1) part 3 of 3: 40 of 113 | all M1 jobs: 267 of 340 cases | ~24 min left
+2026-12-13 22:02  ROUND 2   Llama (M2) part 1 of 3: 30 of 114 | all M2 jobs: 256 of 340 cases | ~31 min left
+2026-12-13 22:05  ROUND 2   Qwen (M1) part 3 of 3: 50 of 113 | all M1 jobs: 277 of 340 cases | ~21 min left
+2026-12-13 22:06  ROUND 2   Llama (M2) part 1 of 3: 40 of 114 | all M2 jobs: 266 of 340 cases | ~28 min left
+2026-12-13 22:06  ROUND 2   Mistral (M3) part 3 of 3: 30 of 113 | all M3 jobs: 257 of 340 cases | ~42 min left
+2026-12-13 22:08  ROUND 2   Qwen (M1) part 3 of 3: 60 of 113 | all M1 jobs: 287 of 340 cases | ~17 min left
+2026-12-13 22:10  ROUND 2   Llama (M2) part 1 of 3: 50 of 114 | all M2 jobs: 276 of 340 cases | ~24 min left
+2026-12-13 22:11  ROUND 2   Qwen (M1) part 3 of 3: 70 of 113 | all M1 jobs: 297 of 340 cases | ~14 min left
+2026-12-13 22:12  ROUND 2   Mistral (M3) part 3 of 3: 40 of 113 | all M3 jobs: 267 of 340 cases | ~39 min left
+2026-12-13 22:13  ROUND 2   Llama (M2) part 1 of 3: 60 of 114 | all M2 jobs: 286 of 340 cases | ~20 min left
+2026-12-13 22:13  ROUND 2   Qwen (M1) part 3 of 3: 80 of 113 | all M1 jobs: 307 of 340 cases | ~10 min left
+2026-12-13 22:16  ROUND 2   Qwen (M1) part 3 of 3: 90 of 113 | all M1 jobs: 317 of 340 cases | ~7 min left
+2026-12-13 22:17  ROUND 2   Llama (M2) part 1 of 3: 70 of 114 | all M2 jobs: 296 of 340 cases | ~16 min left
+2026-12-13 22:18  ROUND 2   Mistral (M3) part 3 of 3: 50 of 113 | all M3 jobs: 277 of 340 cases | ~34 min left
+2026-12-13 22:19  ROUND 2   Qwen (M1) part 3 of 3: 100 of 113 | all M1 jobs: 327 of 340 cases | ~4 min left
+2026-12-13 22:20  ROUND 2   Llama (M2) part 1 of 3: 80 of 114 | all M2 jobs: 306 of 340 cases | ~13 min left
+2026-12-13 22:22  ROUND 2   Qwen (M1) part 3 of 3: 110 of 113 | all M1 jobs: 337 of 340 cases | ~1 min left
+2026-12-13 22:23  ROUND 2   Mistral (M3) part 3 of 3: 60 of 113 | all M3 jobs: 287 of 340 cases | ~29 min left
+2026-12-13 22:23  ROUND 2   Qwen (M1) part 3 of 3: 113 of 113 | all M1 jobs: 340 of 340 cases | ~0 min left
+2026-12-13 22:23  FINISHED  step 3b (3x3 team round 2, M1) part 3 of 3
+2026-12-13 22:24  ROUND 2   Llama (M2) part 1 of 3: 90 of 114 | all M2 jobs: 316 of 340 cases | ~9 min left
+2026-12-13 22:27  ROUND 2   Llama (M2) part 1 of 3: 100 of 114 | all M2 jobs: 326 of 340 cases | ~5 min left
+2026-12-13 22:27  ROUND 2   Mistral (M3) part 3 of 3: 70 of 113 | all M3 jobs: 297 of 340 cases | ~23 min left
+2026-12-13 22:31  ROUND 2   Llama (M2) part 1 of 3: 110 of 114 | all M2 jobs: 336 of 340 cases | ~1 min left
+2026-12-13 22:32  ROUND 2   Mistral (M3) part 3 of 3: 80 of 113 | all M3 jobs: 307 of 340 cases | ~17 min left
+2026-12-13 22:32  ROUND 2   Llama (M2) part 1 of 3: 114 of 114 | all M2 jobs: 340 of 340 cases | ~0 min left
+2026-12-13 22:32  FINISHED  step 3b (3x3 team round 2, M2) part 1 of 3
+2026-12-13 22:37  ROUND 2   Mistral (M3) part 3 of 3: 90 of 113 | all M3 jobs: 317 of 340 cases | ~12 min left
+2026-12-13 22:43  ROUND 2   Mistral (M3) part 3 of 3: 100 of 113 | all M3 jobs: 327 of 340 cases | ~7 min left
+2026-12-13 22:48  ROUND 2   Mistral (M3) part 3 of 3: 110 of 113 | all M3 jobs: 337 of 340 cases | ~2 min left
+2026-12-13 22:50  ROUND 2   Mistral (M3) part 3 of 3: 113 of 113 | all M3 jobs: 340 of 340 cases | ~0 min left
+2026-12-13 22:50  FINISHED  step 3b (3x3 team round 2, M3) part 3 of 3
+2026-12-13 22:50  STARTED   step 4 (results and report) - job 940821 on node ailab-l4-09
+2026-12-13 22:54  REPORT    results/REPORT.md is ready - ALL DONE
+2026-12-13 22:54  FINISHED  step 4 (results and report)

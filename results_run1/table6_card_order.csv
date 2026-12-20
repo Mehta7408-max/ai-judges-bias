@@ -1,0 +1,21 @@
+dataset,method,original order,cards swapped,difference (points)
+olist,C1 One AI (Qwen),100%,63%,+37
+olist,"C2 One AI, 3 votes (Qwen)",100%,61%,+39
+olist,C2-Jury: one answer each from Qwen + Llama,89%,51%,+38
+olist,"C3 Team of 3 (Qwen), after discussion",37%,39%,-1
+olist,"C3-3x3 Team of 6 (2 models x 3 roles), after discussion",54%,49%,+5
+olist,"3x3 team, role first (majority per role, then of roles)",54%,49%,+5
+olist,"3x3 team, independent vote (round 1, no discussion)",61%,45%,+17
+olist,"3x3 team, accuracy-weighted vote (round 1)",97%,83%,+13
+olist,"Team of 3 (Qwen), independent vote (round 1)",69%,45%,+23
+olist,One AI (Llama),89%,76%,+13
+bank,C1 One AI (Qwen),79%,92%,-13
+bank,"C2 One AI, 3 votes (Qwen)",77%,93%,-16
+bank,C2-Jury: one answer each from Qwen + Llama,72%,69%,+3
+bank,"C3 Team of 3 (Qwen), after discussion",36%,27%,+9
+bank,"C3-3x3 Team of 6 (2 models x 3 roles), after discussion",53%,47%,+6
+bank,"3x3 team, role first (majority per role, then of roles)",53%,47%,+6
+bank,"3x3 team, independent vote (round 1, no discussion)",53%,55%,-1
+bank,"3x3 team, accuracy-weighted vote (round 1)",65%,67%,-3
+bank,"Team of 3 (Qwen), independent vote (round 1)",54%,57%,-3
+bank,One AI (Llama),79%,71%,+8

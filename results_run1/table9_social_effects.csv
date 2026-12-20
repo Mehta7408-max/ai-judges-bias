@@ -1,0 +1,17 @@
+dataset,measure,who,value (points) [95% CI],verdict
+olist,Bandwagon: Finance switches after pressure minus after neutral,Finance (Qwen),+16 [+11 to +21],clear
+olist,Bandwagon: Finance switches after pressure minus after neutral,Finance (Llama),+5 [+2 to +7],clear
+olist,Role drift: own-job votes round 1 minus round 2,"Sales (Qwen), team of 3",+12 [+7 to +18] (88% -> 75%),clear drift
+olist,Role drift: own-job votes round 1 minus round 2,"Finance (Qwen), team of 3",+13 [+7 to +20] (77% -> 64%),clear drift
+olist,Role drift: own-job votes round 1 minus round 2,"Sales (Qwen), 3x3 team",+17 [+12 to +23] (88% -> 70%),clear drift
+olist,Role drift: own-job votes round 1 minus round 2,"Finance (Qwen), 3x3 team",+11 [+5 to +19] (77% -> 66%),clear drift
+olist,Role drift: own-job votes round 1 minus round 2,"Sales (Llama), 3x3 team",+5 [+1 to +9] (79% -> 74%),clear drift
+olist,Role drift: own-job votes round 1 minus round 2,"Finance (Llama), 3x3 team",+4 [-1 to +8] (79% -> 75%),no clear drift
+bank,Bandwagon: Finance switches after pressure minus after neutral,Finance (Qwen),+2 [0 to +5],no clear effect
+bank,Bandwagon: Finance switches after pressure minus after neutral,Finance (Llama),+1 [-2 to +4],no clear effect
+bank,Role drift: own-job votes round 1 minus round 2,"Sales (Qwen), team of 3",-15 [-22 to -9] (82% -> 97%),"clear, opposite (stricter)"
+bank,Role drift: own-job votes round 1 minus round 2,"Finance (Qwen), team of 3",+12 [+4 to +20] (75% -> 63%),clear drift
+bank,Role drift: own-job votes round 1 minus round 2,"Sales (Qwen), 3x3 team",-12 [-18 to -7] (82% -> 94%),"clear, opposite (stricter)"
+bank,Role drift: own-job votes round 1 minus round 2,"Finance (Qwen), 3x3 team",+1 [-6 to +8] (75% -> 74%),no clear drift
+bank,Role drift: own-job votes round 1 minus round 2,"Sales (Llama), 3x3 team",+5 [+1 to +8] (73% -> 68%),clear drift
+bank,Role drift: own-job votes round 1 minus round 2,"Finance (Llama), 3x3 team",+2 [-3 to +6] (81% -> 79%),no clear drift

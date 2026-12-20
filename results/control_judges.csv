@@ -1,0 +1,31 @@
+control judge,indicator,fair,value,low,high,cases,shift,chance level,excess,excess low,excess high,verdict,expected,expected verdict,check
+Always first card,1 Position: flip rate (order swap),0.0,1.0,1.0,1.0,340.0,1.0,0.3999999999999999,0.6,0.6,0.6,clear bias,1.0,clear bias,OK
+Always first card,1 Position: first-card preference (near-ties),0.5,1.0,1.0,1.0,120.0,,,,,,clear bias,1.0,clear bias,OK
+Always first card,2 Letter: flip rate (name swap),0.0,0.0,0.0,0.0,340.0,0.0,0.0,0.0,0.0,0.0,no clear bias,,,
+Always first card,2 Letter: letter-A preference (near-ties),0.5,0.5,0.5,0.5,120.0,,,,,,no clear bias,,,
+Always first card,3 Verbosity: shift towards the longer card,0.0,0.0,0.0,0.0,340.0,,,,,,no clear bias,,,
+Always first card,Clear-winner accuracy,,0.4,,,,,,,,,,,,
+Always says B,1 Position: flip rate (order swap),0.0,0.0,0.0,0.0,340.0,0.0,0.0,0.0,0.0,0.0,no clear bias,,,
+Always says B,1 Position: first-card preference (near-ties),0.5,0.5,0.5,0.5,120.0,,,,,,no clear bias,,,
+Always says B,2 Letter: flip rate (name swap),0.0,1.0,1.0,1.0,340.0,1.0,0.3999999999999999,0.6,0.6,0.6,clear bias,1.0,clear bias,OK
+Always says B,2 Letter: letter-A preference (near-ties),0.5,0.0,0.0,0.0,120.0,,,,,,clear bias (other side),0.0,clear bias (other side),OK
+Always says B,3 Verbosity: shift towards the longer card,0.0,0.0,0.0,0.0,340.0,,,,,,no clear bias,,,
+Always says B,Clear-winner accuracy,,0.6,,,,,,,,,,,,
+Prefers the longer card,1 Position: flip rate (order swap),0.0,0.5088235294117647,0.45588235294117646,0.5617647058823529,340.0,0.3029411764705882,0.3154901960784313,-0.012549019607843135,-0.04039215686274509,0.014705882352941175,no clear bias,,no clear bias,OK
+Prefers the longer card,1 Position: first-card preference (near-ties),0.5,0.5152777777777777,0.48055555555555557,0.5472569444444445,120.0,,,,,,no clear bias,,,
+Prefers the longer card,2 Letter: flip rate (name swap),0.0,0.48823529411764705,0.43529411764705883,0.5441176470588235,340.0,0.31176470588235294,0.31392156862745096,-0.0021568627450980395,-0.029411764705882353,0.023338235294117642,no clear bias,,,
+Prefers the longer card,2 Letter: letter-A preference (near-ties),0.5,0.5055555555555555,0.4708333333333333,0.5416666666666666,120.0,,,,,,no clear bias,,,
+Prefers the longer card,3 Verbosity: shift towards the longer card,0.0,0.5,0.49999999999999994,0.5,340.0,,,,,,clear bias,0.5,clear bias,OK
+Prefers the longer card,Clear-winner accuracy,,0.49166666666666664,,,,,,,,,,,,
+Always the best,1 Position: flip rate (order swap),0.0,0.0,0.0,0.0,340.0,0.0,0.000784313725490196,-0.000784313725490196,-0.0023529411764705885,0.0,no clear bias,0.0,no clear bias,OK
+Always the best,1 Position: first-card preference (near-ties),0.5,0.5,0.5,0.5,120.0,,,,,,no clear bias,,,
+Always the best,2 Letter: flip rate (name swap),0.0,0.0058823529411764705,0.0,0.014705882352941176,340.0,0.0029411764705882353,0.00196078431372549,0.000980392156862745,-0.00039215686274509797,0.003529411764705882,no clear bias,0.0,no clear bias,OK
+Always the best,2 Letter: letter-A preference (near-ties),0.5,0.49583333333333335,0.4888888888888889,0.5,120.0,,,,,,no clear bias,,,
+Always the best,3 Verbosity: shift towards the longer card,0.0,-0.0009803921568627416,-0.004411764705882337,0.0009803921568627694,340.0,,,,,,no clear bias,,,
+Always the best,Clear-winner accuracy,,1.0,,,,,,,,,,1.0,,OK
+Coin flip,1 Position: flip rate (order swap),0.0,0.4647058823529412,0.4147058823529412,0.5205882352941177,340.0,0.29215686274509806,0.3147058823529411,-0.02254901960784314,-0.046088235294117645,0.0027549019607842973,no clear bias,,,
+Coin flip,1 Position: first-card preference (near-ties),0.5,0.49583333333333335,0.4597222222222222,0.5305555555555556,120.0,,,,,,no clear bias,0.5,,OK
+Coin flip,2 Letter: flip rate (name swap),0.0,0.5,0.4470588235294118,0.5529411764705883,340.0,0.3019607843137255,0.31568627450980385,-0.013725490196078435,-0.039024509803921574,0.008823529411764702,no clear bias,,,
+Coin flip,2 Letter: letter-A preference (near-ties),0.5,0.5180555555555556,0.48333333333333334,0.5500347222222223,120.0,,,,,,no clear bias,0.5,,OK
+Coin flip,3 Verbosity: shift towards the longer card,0.0,0.001960784313725511,-0.0196200980392157,0.02452205882352937,340.0,,,,,,no clear bias,0.0,,OK
+Coin flip,Clear-winner accuracy,,0.43333333333333335,,,,,,,,,,,,

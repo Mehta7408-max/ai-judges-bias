@@ -1,0 +1,27 @@
+dataset,method,key,type,AI answers per decision,trade-off: picks higher value,trade-off 95% low,trade-off 95% high,trade-off: unsure (sent to a human),value lost per 100 trade-off decisions,currency,clear winner: correct,real pairs: picks the one that really did better,repeats agree,position bias: flips above chance (points),trade-off cases
+olist,C1 One AI (Qwen),C1,original design,1,1.0,1.0,1.0,0.0,0.0,R$,1.0,0.6,0.9941176470588236,+17 (clear bias),50
+olist,"C2 One AI, 3 votes (Qwen)",C2,original design,3,1.0,1.0,1.0,0.0,0.0,R$,1.0,0.5833333333333333,0.9882352941176471,+18 (clear bias),50
+olist,C2-Jury: one answer each from Qwen + Llama,C2J,new (Hamid 1): bagging-style,2,0.8866666666666667,0.8333333333333333,0.9333333333333332,0.11333333333333333,0.0,R$,1.0,0.525,0.997991967871486,+10 (clear bias),50
+olist,"C3 Team of 3 (Qwen), after discussion",C3,original design,6,0.3733333333333333,0.26666666666666666,0.48666666666666664,0.0,5512.793333333332,R$,0.8333333333333333,0.675,0.892156862745098,+16 (clear bias),50
+olist,"C3-3x3 Team of 6 (2 models x 3 roles), after discussion",C3x9,new (Hamid 2),12,0.54,0.42666666666666664,0.6535,0.21333333333333335,2126.1066666666666,R$,0.95,0.7,0.937125748502994,+25 (clear bias),50
+olist,"3x3 team, role first (majority per role, then of roles)",R_role,new rule (Hamid 2),12,0.54,0.42666666666666664,0.6535,0.21333333333333335,2126.1066666666666,R$,0.95,0.7,0.937125748502994,+25 (clear bias),50
+olist,"3x3 team, independent vote (round 1, no discussion)",R_ind9,new: bagging-style (Hamid 3),6,0.6133333333333333,0.4933333333333333,0.7266666666666666,0.22,1239.313333333333,R$,1.0,0.6666666666666666,0.9851190476190477,+14 (clear bias),50
+olist,"3x3 team, accuracy-weighted vote (round 1)",R_w9,new: boosting-style (Hamid 3),6,0.9666666666666666,0.9333333333333332,0.9933333333333334,0.0,231.60666666666665,R$,1.0,0.65,0.9549019607843137,+9 (clear bias),50
+olist,"Team of 3 (Qwen), independent vote (round 1)",R_ind3,new: bagging-style (pilot finding),3,0.6866666666666665,0.56,0.8001666666666666,0.0,2625.033333333333,R$,1.0,0.675,0.9823529411764705,+20 (clear bias),50
+olist,"One AI (Qwen), both card orders",BO_C1,new: bagging-style (pilot finding),2,0.6333333333333333,0.49333333333333335,0.7666666666666666,0.36666666666666664,0.0,R$,1.0,0.5083333333333333,1.0,removed by design,50
+olist,"3 votes (Qwen), both card orders",BO_C2,new: bagging-style,6,0.6066666666666667,0.48,0.74,0.3933333333333333,0.0,R$,1.0,0.5083333333333333,0.996031746031746,removed by design,50
+olist,"Jury, both card orders",BO_J,new: bagging-style,4,0.4666666666666666,0.3533333333333333,0.58,0.5174825174825175,0.0,R$,1.0,0.4666666666666666,1.0,removed by design,50
+olist,One AI (Llama),C1_M2,model comparison (SQ8),1,0.8866666666666667,0.8333333333333333,0.9333333333333332,0.0,780.6066666666666,R$,1.0,0.575,0.9098039215686275,+4 (clear bias),50
+bank,C1 One AI (Qwen),C1,original design,1,0.7866666666666667,0.6666666666666665,0.8866666666666667,0.0,4650.56,€,1.0,0.675,0.9823529411764705,+19 (clear bias),50
+bank,"C2 One AI, 3 votes (Qwen)",C2,original design,3,0.7733333333333333,0.6466666666666666,0.8734999999999999,0.0,4739.920000000001,€,1.0,0.675,0.9843137254901959,+19 (clear bias),50
+bank,C2-Jury: one answer each from Qwen + Llama,C2J,new (Hamid 1): bagging-style,2,0.72,0.6,0.8266666666666665,0.14,3949.2866666666673,€,0.9666666666666666,0.625,0.9940828402366864,+19 (clear bias),50
+bank,"C3 Team of 3 (Qwen), after discussion",C3,original design,6,0.35999999999999993,0.26,0.4599999999999999,0.0,14604.840000000002,€,0.9333333333333332,0.6666666666666666,0.9039215686274511,+12 (clear bias),50
+bank,"C3-3x3 Team of 6 (2 models x 3 roles), after discussion",C3x9,new (Hamid 2),12,0.5266666666666667,0.4066666666666666,0.6466666666666666,0.17333333333333334,5082.833333333335,€,1.0,0.7083333333333333,0.9528112449799198,+15 (clear bias),50
+bank,"3x3 team, role first (majority per role, then of roles)",R_role,new rule (Hamid 2),12,0.5266666666666667,0.4066666666666666,0.6466666666666666,0.17333333333333334,5082.833333333335,€,1.0,0.7083333333333333,0.9528112449799198,+15 (clear bias),50
+bank,"3x3 team, independent vote (round 1, no discussion)",R_ind9,new: bagging-style (Hamid 3),6,0.5333333333333333,0.4,0.68,0.08,5497.633333333333,€,1.0,0.65,0.9950396825396827,+31 (clear bias),50
+bank,"3x3 team, accuracy-weighted vote (round 1)",R_w9,new: boosting-style (Hamid 3),6,0.6466666666666666,0.52,0.7666666666666667,0.0,5154.993333333334,€,1.0,0.65,0.9705882352941176,+24 (clear bias),50
+bank,"Team of 3 (Qwen), independent vote (round 1)",R_ind3,new: bagging-style (pilot finding),3,0.54,0.4,0.68,0.0,7470.66,€,1.0,0.6666666666666666,0.9823529411764705,+28 (clear bias),50
+bank,"One AI (Qwen), both card orders",BO_C1,new: bagging-style (pilot finding),2,0.7266666666666667,0.6066666666666667,0.8333333333333333,0.25333333333333335,565.28,€,1.0,0.575,1.0,removed by design,50
+bank,"3 votes (Qwen), both card orders",BO_C2,new: bagging-style,6,0.7266666666666666,0.6064999999999999,0.8333333333333335,0.25333333333333335,565.28,€,1.0,0.575,1.0,removed by design,50
+bank,"Jury, both card orders",BO_J,new: bagging-style,4,0.44,0.32,0.5466666666666666,0.5533333333333333,188.42666666666665,€,0.9666666666666666,0.4666666666666666,1.0,removed by design,50
+bank,One AI (Llama),C1_M2,model comparison (SQ8),1,0.7933333333333333,0.7066666666666666,0.88,0.0,5027.333333333334,€,0.9666666666666666,0.625,0.9254901960784313,+16 (clear bias),50

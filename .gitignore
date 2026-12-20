@@ -1,0 +1,10 @@
+# big or private files that should not go to GitHub
+model_cache/
+python_packages/
+results/*/round1/
+results/*/round2/
+logs/*.out
+__pycache__/
+constraints.txt
+container_used.txt
+setup_done.txt

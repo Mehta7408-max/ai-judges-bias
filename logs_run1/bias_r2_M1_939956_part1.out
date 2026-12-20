@@ -1,0 +1,4 @@
+Job 939961 (array task 1) for model slot M1 on ailab-l4-04, started 2026-12-12 03:04
+Project folder: /ceph/home/student.aau.dk/jx14ak/bias_main_ailab
+Container: /ceph/container/pytorch/pytorch_26.11.sif
+The main model has not passed the model check, so nothing runs.

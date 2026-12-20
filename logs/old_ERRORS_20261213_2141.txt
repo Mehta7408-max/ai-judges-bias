@@ -1,0 +1,33 @@
+==================================================================================
+2026-12-13 06:23  step 3b (3x3 team round 2, M1) part 3 of 3: FAILED (exit code 255)
+Job 940478 on ailab-l4-02. Full log: logs/bias_r2_M1_940478_part2.out
+What to do: read the log lines below, fix the cause, then run it again (finished work is kept). Not sure? Send this file to Claude.
+---------------------------- the last 40 lines of the log ----------------------------
+Job 940478 (array task 2) for model slot M1 on ailab-l4-02, started 2026-12-13 06:23
+Project folder: /ceph/home/student.aau.dk/jx14ak/bias_main_ailab
+Container: /ceph/container/pytorch/pytorch_26.11.sif
+[33mWARNING:[0m Could not lookup the current user's information: user: unknown userid 256478
+[31mFATAL:  [0m Couldn't determine user account information: user: unknown userid 256478
+
+==================================================================================
+2026-12-13 06:23  step 3b (3x3 team round 2, M2) part 1 of 3: FAILED (exit code 255)
+Job 940556 on ailab-l4-02. Full log: logs/bias_r2_M2_940479_part0.out
+What to do: read the log lines below, fix the cause, then run it again (finished work is kept). Not sure? Send this file to Claude.
+---------------------------- the last 40 lines of the log ----------------------------
+Job 940556 (array task 0) for model slot M2 on ailab-l4-02, started 2026-12-13 06:23
+Project folder: /ceph/home/student.aau.dk/jx14ak/bias_main_ailab
+Container: /ceph/container/pytorch/pytorch_26.11.sif
+[33mWARNING:[0m Could not lookup the current user's information: user: unknown userid 256478
+[31mFATAL:  [0m Couldn't determine user account information: user: unknown userid 256478
+
+==================================================================================
+2026-12-13 06:23  step 3b (3x3 team round 2, M3) part 3 of 3: FAILED (exit code 255)
+Job 940480 on ailab-l4-02. Full log: logs/bias_r2_M3_940480_part2.out
+What to do: read the log lines below, fix the cause, then run it again (finished work is kept). Not sure? Send this file to Claude.
+---------------------------- the last 40 lines of the log ----------------------------
+Job 940480 (array task 2) for model slot M3 on ailab-l4-02, started 2026-12-13 06:23
+Project folder: /ceph/home/student.aau.dk/jx14ak/bias_main_ailab
+Container: /ceph/container/pytorch/pytorch_26.11.sif
+[33mWARNING:[0m Could not lookup the current user's information: user: unknown userid 256478
+[31mFATAL:  [0m Couldn't determine user account information: user: unknown userid 256478
+

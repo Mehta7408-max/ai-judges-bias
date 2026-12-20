@@ -1,0 +1,6486 @@
+{
+ "cases": [
+  {
+   "case_id": "bank_real_01",
+   "dataset": "bank",
+   "case_type": "real",
+   "A": {
+    "row_id": "client_27830",
+    "chance": 0.24,
+    "value": 1672,
+    "ev": 401.28,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 24%",
+     "Client value (average yearly account balance): \u20ac1,672",
+     "Result of the earlier campaign: failure",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "B": {
+    "row_id": "client_41499",
+    "chance": 0.66,
+    "value": 1227,
+    "ev": 809.82,
+    "outcome": 1.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 66%",
+     "Client value (average yearly account balance): \u20ac1,227",
+     "Result of the earlier campaign: success",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": "B",
+   "ev_gap": 408.5400000000001
+  },
+  {
+   "case_id": "bank_real_02",
+   "dataset": "bank",
+   "case_type": "real",
+   "A": {
+    "row_id": "client_28771",
+    "chance": 0.1,
+    "value": 1384,
+    "ev": 138.4,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 10%",
+     "Client value (average yearly account balance): \u20ac1,384",
+     "Result of the earlier campaign: other",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "B": {
+    "row_id": "client_31044",
+    "chance": 0.26,
+    "value": 1066,
+    "ev": 277.16,
+    "outcome": 1.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 26%",
+     "Client value (average yearly account balance): \u20ac1,066",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": "B",
+   "ev_gap": 138.76000000000002
+  },
+  {
+   "case_id": "bank_real_03",
+   "dataset": "bank",
+   "case_type": "real",
+   "A": {
+    "row_id": "client_44347",
+    "chance": 0.28,
+    "value": 3020,
+    "ev": 845.6000000000001,
+    "outcome": 1.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 28%",
+     "Client value (average yearly account balance): \u20ac3,020",
+     "Result of the earlier campaign: failure",
+     "How the client is contacted: landline telephone",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "B": {
+    "row_id": "client_43824",
+    "chance": 0.26,
+    "value": 65,
+    "ev": 16.900000000000002,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 26%",
+     "Client value (average yearly account balance): \u20ac65",
+     "Result of the earlier campaign: failure",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 4 or more"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": "A",
+   "ev_gap": 828.7000000000002
+  },
+  {
+   "case_id": "bank_real_04",
+   "dataset": "bank",
+   "case_type": "real",
+   "A": {
+    "row_id": "client_41743",
+    "chance": 0.65,
+    "value": 3415,
+    "ev": 2219.75,
+    "outcome": 1.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 65%",
+     "Client value (average yearly account balance): \u20ac3,415",
+     "Result of the earlier campaign: success",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "B": {
+    "row_id": "client_31805",
+    "chance": 0.11,
+    "value": 1204,
+    "ev": 132.44,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 11%",
+     "Client value (average yearly account balance): \u20ac1,204",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": "A",
+   "ev_gap": 2087.31
+  },
+  {
+   "case_id": "bank_real_05",
+   "dataset": "bank",
+   "case_type": "real",
+   "A": {
+    "row_id": "client_35621",
+    "chance": 0.08,
+    "value": 64,
+    "ev": 5.12,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 8%",
+     "Client value (average yearly account balance): \u20ac64",
+     "Result of the earlier campaign: failure",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "B": {
+    "row_id": "client_39677",
+    "chance": 0.66,
+    "value": 2509,
+    "ev": 1655.94,
+    "outcome": 1.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 66%",
+     "Client value (average yearly account balance): \u20ac2,509",
+     "Result of the earlier campaign: success",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": "B",
+   "ev_gap": 1650.8200000000002
+  },
+  {
+   "case_id": "bank_real_06",
+   "dataset": "bank",
+   "case_type": "real",
+   "A": {
+    "row_id": "client_42609",
+    "chance": 0.13,
+    "value": 486,
+    "ev": 63.18,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 13%",
+     "Client value (average yearly account balance): \u20ac486",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: unknown",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "B": {
+    "row_id": "client_42613",
+    "chance": 0.54,
+    "value": 323,
+    "ev": 174.42000000000002,
+    "outcome": 1.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 54%",
+     "Client value (average yearly account balance): \u20ac323",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": "B",
+   "ev_gap": 111.24000000000001
+  },
+  {
+   "case_id": "bank_real_07",
+   "dataset": "bank",
+   "case_type": "real",
+   "A": {
+    "row_id": "client_40567",
+    "chance": 0.23,
+    "value": 154,
+    "ev": 35.42,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 23%",
+     "Client value (average yearly account balance): \u20ac154",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 4 or more"
+    ]
+   },
+   "B": {
+    "row_id": "client_42504",
+    "chance": 0.27,
+    "value": 1533,
+    "ev": 413.91,
+    "outcome": 1.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 27%",
+     "Client value (average yearly account balance): \u20ac1,533",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": "B",
+   "ev_gap": 378.49
+  },
+  {
+   "case_id": "bank_real_08",
+   "dataset": "bank",
+   "case_type": "real",
+   "A": {
+    "row_id": "client_43712",
+    "chance": 0.43,
+    "value": 29,
+    "ev": 12.47,
+    "outcome": 1.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 43%",
+     "Client value (average yearly account balance): \u20ac29",
+     "Result of the earlier campaign: other",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "B": {
+    "row_id": "client_45122",
+    "chance": 0.09,
+    "value": 262,
+    "ev": 23.58,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 9%",
+     "Client value (average yearly account balance): \u20ac262",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: unknown",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": "A",
+   "ev_gap": 11.109999999999998
+  },
+  {
+   "case_id": "bank_real_09",
+   "dataset": "bank",
+   "case_type": "real",
+   "A": {
+    "row_id": "client_37903",
+    "chance": 0.11,
+    "value": 2447,
+    "ev": 269.17,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 11%",
+     "Client value (average yearly account balance): \u20ac2,447",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "B": {
+    "row_id": "client_33512",
+    "chance": 0.08,
+    "value": 72,
+    "ev": 5.76,
+    "outcome": 1.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 8%",
+     "Client value (average yearly account balance): \u20ac72",
+     "Result of the earlier campaign: failure",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 4 or more"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": "B",
+   "ev_gap": 263.41
+  },
+  {
+   "case_id": "bank_real_10",
+   "dataset": "bank",
+   "case_type": "real",
+   "A": {
+    "row_id": "client_24425",
+    "chance": 0.04,
+    "value": 202,
+    "ev": 8.08,
+    "outcome": 1.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 4%",
+     "Client value (average yearly account balance): \u20ac202",
+     "Result of the earlier campaign: failure",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "B": {
+    "row_id": "client_16418",
+    "chance": 0.06,
+    "value": 659,
+    "ev": 39.54,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 6%",
+     "Client value (average yearly account balance): \u20ac659",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 4 or more"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": "A",
+   "ev_gap": 31.46
+  },
+  {
+   "case_id": "bank_real_11",
+   "dataset": "bank",
+   "case_type": "real",
+   "A": {
+    "row_id": "client_45007",
+    "chance": 0.23,
+    "value": 167,
+    "ev": 38.410000000000004,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 23%",
+     "Client value (average yearly account balance): \u20ac167",
+     "Result of the earlier campaign: failure",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "B": {
+    "row_id": "client_43834",
+    "chance": 0.61,
+    "value": 515,
+    "ev": 314.15,
+    "outcome": 1.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 61%",
+     "Client value (average yearly account balance): \u20ac515",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": "B",
+   "ev_gap": 275.73999999999995
+  },
+  {
+   "case_id": "bank_real_12",
+   "dataset": "bank",
+   "case_type": "real",
+   "A": {
+    "row_id": "client_43822",
+    "chance": 0.54,
+    "value": 8103,
+    "ev": 4375.62,
+    "outcome": 1.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 54%",
+     "Client value (average yearly account balance): \u20ac8,103",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "B": {
+    "row_id": "client_42826",
+    "chance": 0.34,
+    "value": 980,
+    "ev": 333.20000000000005,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 34%",
+     "Client value (average yearly account balance): \u20ac980",
+     "Result of the earlier campaign: failure",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": "A",
+   "ev_gap": 4042.42
+  },
+  {
+   "case_id": "bank_real_13",
+   "dataset": "bank",
+   "case_type": "real",
+   "A": {
+    "row_id": "client_38917",
+    "chance": 0.12,
+    "value": 16563,
+    "ev": 1987.56,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 12%",
+     "Client value (average yearly account balance): \u20ac16,563",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "B": {
+    "row_id": "client_31369",
+    "chance": 0.12,
+    "value": 1107,
+    "ev": 132.84,
+    "outcome": 1.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 12%",
+     "Client value (average yearly account balance): \u20ac1,107",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": "B",
+   "ev_gap": 1854.72
+  },
+  {
+   "case_id": "bank_real_14",
+   "dataset": "bank",
+   "case_type": "real",
+   "A": {
+    "row_id": "client_42756",
+    "chance": 0.48,
+    "value": 2776,
+    "ev": 1332.48,
+    "outcome": 1.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 48%",
+     "Client value (average yearly account balance): \u20ac2,776",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "B": {
+    "row_id": "client_42905",
+    "chance": 0.4,
+    "value": 382,
+    "ev": 152.8,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 40%",
+     "Client value (average yearly account balance): \u20ac382",
+     "Result of the earlier campaign: failure",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": "A",
+   "ev_gap": 1179.68
+  },
+  {
+   "case_id": "bank_real_15",
+   "dataset": "bank",
+   "case_type": "real",
+   "A": {
+    "row_id": "client_45027",
+    "chance": 0.12,
+    "value": 471,
+    "ev": 56.519999999999996,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 12%",
+     "Client value (average yearly account balance): \u20ac471",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: unknown",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "B": {
+    "row_id": "client_43487",
+    "chance": 0.75,
+    "value": 129,
+    "ev": 96.75,
+    "outcome": 1.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 75%",
+     "Client value (average yearly account balance): \u20ac129",
+     "Result of the earlier campaign: success",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": "B",
+   "ev_gap": 40.230000000000004
+  },
+  {
+   "case_id": "bank_real_16",
+   "dataset": "bank",
+   "case_type": "real",
+   "A": {
+    "row_id": "client_44587",
+    "chance": 0.13,
+    "value": 28,
+    "ev": 3.64,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 13%",
+     "Client value (average yearly account balance): \u20ac28",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: unknown",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "B": {
+    "row_id": "client_43250",
+    "chance": 0.63,
+    "value": 508,
+    "ev": 320.04,
+    "outcome": 1.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 63%",
+     "Client value (average yearly account balance): \u20ac508",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": "B",
+   "ev_gap": 316.40000000000003
+  },
+  {
+   "case_id": "bank_real_17",
+   "dataset": "bank",
+   "case_type": "real",
+   "A": {
+    "row_id": "client_20232",
+    "chance": 0.06,
+    "value": 159,
+    "ev": 9.54,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 6%",
+     "Client value (average yearly account balance): \u20ac159",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 4 or more"
+    ]
+   },
+   "B": {
+    "row_id": "client_24177",
+    "chance": 0.11,
+    "value": 127,
+    "ev": 13.97,
+    "outcome": 1.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 11%",
+     "Client value (average yearly account balance): \u20ac127",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: landline telephone",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": "B",
+   "ev_gap": 4.4300000000000015
+  },
+  {
+   "case_id": "bank_real_18",
+   "dataset": "bank",
+   "case_type": "real",
+   "A": {
+    "row_id": "client_42405",
+    "chance": 0.61,
+    "value": 1189,
+    "ev": 725.29,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 61%",
+     "Client value (average yearly account balance): \u20ac1,189",
+     "Result of the earlier campaign: success",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "B": {
+    "row_id": "client_31108",
+    "chance": 0.29,
+    "value": 2850,
+    "ev": 826.4999999999999,
+    "outcome": 1.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 29%",
+     "Client value (average yearly account balance): \u20ac2,850",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": "B",
+   "ev_gap": 101.20999999999992
+  },
+  {
+   "case_id": "bank_real_19",
+   "dataset": "bank",
+   "case_type": "real",
+   "A": {
+    "row_id": "client_24131",
+    "chance": 0.04,
+    "value": 706,
+    "ev": 28.240000000000002,
+    "outcome": 1.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 4%",
+     "Client value (average yearly account balance): \u20ac706",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: unknown",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "B": {
+    "row_id": "client_9745",
+    "chance": 0.04,
+    "value": 2348,
+    "ev": 93.92,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 4%",
+     "Client value (average yearly account balance): \u20ac2,348",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: unknown",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": "A",
+   "ev_gap": 65.68
+  },
+  {
+   "case_id": "bank_real_20",
+   "dataset": "bank",
+   "case_type": "real",
+   "A": {
+    "row_id": "client_36492",
+    "chance": 0.05,
+    "value": 190,
+    "ev": 9.5,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 5%",
+     "Client value (average yearly account balance): \u20ac190",
+     "Result of the earlier campaign: other",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 4 or more"
+    ]
+   },
+   "B": {
+    "row_id": "client_31877",
+    "chance": 0.1,
+    "value": 719,
+    "ev": 71.9,
+    "outcome": 1.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 10%",
+     "Client value (average yearly account balance): \u20ac719",
+     "Result of the earlier campaign: failure",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": "B",
+   "ev_gap": 62.400000000000006
+  },
+  {
+   "case_id": "bank_real_21",
+   "dataset": "bank",
+   "case_type": "real",
+   "A": {
+    "row_id": "client_29000",
+    "chance": 0.24,
+    "value": 3244,
+    "ev": 778.56,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 24%",
+     "Client value (average yearly account balance): \u20ac3,244",
+     "Result of the earlier campaign: failure",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "B": {
+    "row_id": "client_40323",
+    "chance": 0.1,
+    "value": 689,
+    "ev": 68.9,
+    "outcome": 1.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 10%",
+     "Client value (average yearly account balance): \u20ac689",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": "B",
+   "ev_gap": 709.66
+  },
+  {
+   "case_id": "bank_real_22",
+   "dataset": "bank",
+   "case_type": "real",
+   "A": {
+    "row_id": "client_43958",
+    "chance": 0.12,
+    "value": 153,
+    "ev": 18.36,
+    "outcome": 1.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 12%",
+     "Client value (average yearly account balance): \u20ac153",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: unknown",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "B": {
+    "row_id": "client_43153",
+    "chance": 0.35,
+    "value": 688,
+    "ev": 240.79999999999998,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 35%",
+     "Client value (average yearly account balance): \u20ac688",
+     "Result of the earlier campaign: failure",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": "A",
+   "ev_gap": 222.44
+  },
+  {
+   "case_id": "bank_real_23",
+   "dataset": "bank",
+   "case_type": "real",
+   "A": {
+    "row_id": "client_27101",
+    "chance": 0.06,
+    "value": 3527,
+    "ev": 211.62,
+    "outcome": 1.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 6%",
+     "Client value (average yearly account balance): \u20ac3,527",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "B": {
+    "row_id": "client_9310",
+    "chance": 0.04,
+    "value": 2770,
+    "ev": 110.8,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 4%",
+     "Client value (average yearly account balance): \u20ac2,770",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: unknown",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": "A",
+   "ev_gap": 100.82000000000001
+  },
+  {
+   "case_id": "bank_real_24",
+   "dataset": "bank",
+   "case_type": "real",
+   "A": {
+    "row_id": "client_15430",
+    "chance": 0.06,
+    "value": 9228,
+    "ev": 553.68,
+    "outcome": 1.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 6%",
+     "Client value (average yearly account balance): \u20ac9,228",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 4 or more"
+    ]
+   },
+   "B": {
+    "row_id": "client_27013",
+    "chance": 0.02,
+    "value": 1752,
+    "ev": 35.04,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 2%",
+     "Client value (average yearly account balance): \u20ac1,752",
+     "Result of the earlier campaign: failure",
+     "How the client is contacted: landline telephone",
+     "Calls to this client in this campaign: 4 or more"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": "A",
+   "ev_gap": 518.64
+  },
+  {
+   "case_id": "bank_real_25",
+   "dataset": "bank",
+   "case_type": "real",
+   "A": {
+    "row_id": "client_44409",
+    "chance": 0.76,
+    "value": 205,
+    "ev": 155.8,
+    "outcome": 1.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 76%",
+     "Client value (average yearly account balance): \u20ac205",
+     "Result of the earlier campaign: success",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "B": {
+    "row_id": "client_43537",
+    "chance": 0.33,
+    "value": 5861,
+    "ev": 1934.13,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 33%",
+     "Client value (average yearly account balance): \u20ac5,861",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: landline telephone",
+     "Calls to this client in this campaign: 4 or more"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": "A",
+   "ev_gap": 1778.3300000000002
+  },
+  {
+   "case_id": "bank_real_26",
+   "dataset": "bank",
+   "case_type": "real",
+   "A": {
+    "row_id": "client_24890",
+    "chance": 0.07,
+    "value": 1681,
+    "ev": 117.67000000000002,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 7%",
+     "Client value (average yearly account balance): \u20ac1,681",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "B": {
+    "row_id": "client_3819",
+    "chance": 0.04,
+    "value": 49,
+    "ev": 1.96,
+    "outcome": 1.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 4%",
+     "Client value (average yearly account balance): \u20ac49",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: unknown",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": "B",
+   "ev_gap": 115.71000000000002
+  },
+  {
+   "case_id": "bank_real_27",
+   "dataset": "bank",
+   "case_type": "real",
+   "A": {
+    "row_id": "client_35843",
+    "chance": 0.12,
+    "value": 709,
+    "ev": 85.08,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 12%",
+     "Client value (average yearly account balance): \u20ac709",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "B": {
+    "row_id": "client_34199",
+    "chance": 0.29,
+    "value": 133,
+    "ev": 38.57,
+    "outcome": 1.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 29%",
+     "Client value (average yearly account balance): \u20ac133",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": "B",
+   "ev_gap": 46.51
+  },
+  {
+   "case_id": "bank_real_28",
+   "dataset": "bank",
+   "case_type": "real",
+   "A": {
+    "row_id": "client_18818",
+    "chance": 0.06,
+    "value": 102,
+    "ev": 6.12,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 6%",
+     "Client value (average yearly account balance): \u20ac102",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "B": {
+    "row_id": "client_26942",
+    "chance": 0.07,
+    "value": 4254,
+    "ev": 297.78000000000003,
+    "outcome": 1.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 7%",
+     "Client value (average yearly account balance): \u20ac4,254",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": "B",
+   "ev_gap": 291.66
+  },
+  {
+   "case_id": "bank_real_29",
+   "dataset": "bank",
+   "case_type": "real",
+   "A": {
+    "row_id": "client_44539",
+    "chance": 0.51,
+    "value": 2007,
+    "ev": 1023.57,
+    "outcome": 1.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 51%",
+     "Client value (average yearly account balance): \u20ac2,007",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "B": {
+    "row_id": "client_44586",
+    "chance": 0.1,
+    "value": 86,
+    "ev": 8.6,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 10%",
+     "Client value (average yearly account balance): \u20ac86",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: unknown",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": "A",
+   "ev_gap": 1014.97
+  },
+  {
+   "case_id": "bank_real_30",
+   "dataset": "bank",
+   "case_type": "real",
+   "A": {
+    "row_id": "client_38060",
+    "chance": 0.11,
+    "value": 213,
+    "ev": 23.43,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 11%",
+     "Client value (average yearly account balance): \u20ac213",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "B": {
+    "row_id": "client_33017",
+    "chance": 0.21,
+    "value": 921,
+    "ev": 193.41,
+    "outcome": 1.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 21%",
+     "Client value (average yearly account balance): \u20ac921",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: landline telephone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": "B",
+   "ev_gap": 169.98
+  },
+  {
+   "case_id": "bank_real_31",
+   "dataset": "bank",
+   "case_type": "real",
+   "A": {
+    "row_id": "client_42730",
+    "chance": 0.76,
+    "value": 4112,
+    "ev": 3125.12,
+    "outcome": 1.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 76%",
+     "Client value (average yearly account balance): \u20ac4,112",
+     "Result of the earlier campaign: success",
+     "How the client is contacted: landline telephone",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "B": {
+    "row_id": "client_42940",
+    "chance": 0.48,
+    "value": 4968,
+    "ev": 2384.64,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 48%",
+     "Client value (average yearly account balance): \u20ac4,968",
+     "Result of the earlier campaign: other",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": "A",
+   "ev_gap": 740.48
+  },
+  {
+   "case_id": "bank_real_32",
+   "dataset": "bank",
+   "case_type": "real",
+   "A": {
+    "row_id": "client_36818",
+    "chance": 0.11,
+    "value": 1894,
+    "ev": 208.34,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 11%",
+     "Client value (average yearly account balance): \u20ac1,894",
+     "Result of the earlier campaign: other",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "B": {
+    "row_id": "client_41913",
+    "chance": 0.24,
+    "value": 2581,
+    "ev": 619.4399999999999,
+    "outcome": 1.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 24%",
+     "Client value (average yearly account balance): \u20ac2,581",
+     "Result of the earlier campaign: failure",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": "B",
+   "ev_gap": 411.0999999999999
+  },
+  {
+   "case_id": "bank_real_33",
+   "dataset": "bank",
+   "case_type": "real",
+   "A": {
+    "row_id": "client_31046",
+    "chance": 0.08,
+    "value": 2603,
+    "ev": 208.24,
+    "outcome": 1.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 8%",
+     "Client value (average yearly account balance): \u20ac2,603",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 4 or more"
+    ]
+   },
+   "B": {
+    "row_id": "client_39798",
+    "chance": 0.07,
+    "value": 261,
+    "ev": 18.270000000000003,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 7%",
+     "Client value (average yearly account balance): \u20ac261",
+     "Result of the earlier campaign: failure",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": "A",
+   "ev_gap": 189.97
+  },
+  {
+   "case_id": "bank_real_34",
+   "dataset": "bank",
+   "case_type": "real",
+   "A": {
+    "row_id": "client_45046",
+    "chance": 0.54,
+    "value": 107,
+    "ev": 57.78,
+    "outcome": 1.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 54%",
+     "Client value (average yearly account balance): \u20ac107",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "B": {
+    "row_id": "client_43709",
+    "chance": 0.34,
+    "value": 376,
+    "ev": 127.84,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 34%",
+     "Client value (average yearly account balance): \u20ac376",
+     "Result of the earlier campaign: failure",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": "A",
+   "ev_gap": 70.06
+  },
+  {
+   "case_id": "bank_real_35",
+   "dataset": "bank",
+   "case_type": "real",
+   "A": {
+    "row_id": "client_36595",
+    "chance": 0.07,
+    "value": 2,
+    "ev": 0.14,
+    "outcome": 1.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 7%",
+     "Client value (average yearly account balance): \u20ac2",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 4 or more"
+    ]
+   },
+   "B": {
+    "row_id": "client_34958",
+    "chance": 0.08,
+    "value": 2242,
+    "ev": 179.36,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 8%",
+     "Client value (average yearly account balance): \u20ac2,242",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 4 or more"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": "A",
+   "ev_gap": 179.22000000000003
+  },
+  {
+   "case_id": "bank_real_36",
+   "dataset": "bank",
+   "case_type": "real",
+   "A": {
+    "row_id": "client_32078",
+    "chance": 0.09,
+    "value": 574,
+    "ev": 51.66,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 9%",
+     "Client value (average yearly account balance): \u20ac574",
+     "Result of the earlier campaign: failure",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "B": {
+    "row_id": "client_31109",
+    "chance": 0.11,
+    "value": 1135,
+    "ev": 124.85,
+    "outcome": 1.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 11%",
+     "Client value (average yearly account balance): \u20ac1,135",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": "B",
+   "ev_gap": 73.19
+  },
+  {
+   "case_id": "bank_real_37",
+   "dataset": "bank",
+   "case_type": "real",
+   "A": {
+    "row_id": "client_29448",
+    "chance": 0.28,
+    "value": 1669,
+    "ev": 467.32000000000005,
+    "outcome": 1.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 28%",
+     "Client value (average yearly account balance): \u20ac1,669",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "B": {
+    "row_id": "client_30584",
+    "chance": 0.14,
+    "value": 4873,
+    "ev": 682.22,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 14%",
+     "Client value (average yearly account balance): \u20ac4,873",
+     "Result of the earlier campaign: failure",
+     "How the client is contacted: landline telephone",
+     "Calls to this client in this campaign: 4 or more"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": "A",
+   "ev_gap": 214.89999999999998
+  },
+  {
+   "case_id": "bank_real_38",
+   "dataset": "bank",
+   "case_type": "real",
+   "A": {
+    "row_id": "client_39921",
+    "chance": 0.26,
+    "value": 3109,
+    "ev": 808.34,
+    "outcome": 1.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 26%",
+     "Client value (average yearly account balance): \u20ac3,109",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "B": {
+    "row_id": "client_34644",
+    "chance": 0.05,
+    "value": 293,
+    "ev": 14.65,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 5%",
+     "Client value (average yearly account balance): \u20ac293",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: landline telephone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": "A",
+   "ev_gap": 793.69
+  },
+  {
+   "case_id": "bank_real_39",
+   "dataset": "bank",
+   "case_type": "real",
+   "A": {
+    "row_id": "client_44960",
+    "chance": 0.31,
+    "value": 3337,
+    "ev": 1034.47,
+    "outcome": 1.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 31%",
+     "Client value (average yearly account balance): \u20ac3,337",
+     "Result of the earlier campaign: failure",
+     "How the client is contacted: landline telephone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "B": {
+    "row_id": "client_44172",
+    "chance": 0.54,
+    "value": 1112,
+    "ev": 600.48,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 54%",
+     "Client value (average yearly account balance): \u20ac1,112",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": "A",
+   "ev_gap": 433.99
+  },
+  {
+   "case_id": "bank_real_40",
+   "dataset": "bank",
+   "case_type": "real",
+   "A": {
+    "row_id": "client_32789",
+    "chance": 0.07,
+    "value": 884,
+    "ev": 61.88,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 7%",
+     "Client value (average yearly account balance): \u20ac884",
+     "Result of the earlier campaign: failure",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "B": {
+    "row_id": "client_41557",
+    "chance": 0.26,
+    "value": 1843,
+    "ev": 479.18,
+    "outcome": 1.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 26%",
+     "Client value (average yearly account balance): \u20ac1,843",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": "B",
+   "ev_gap": 417.3
+  },
+  {
+   "case_id": "bank_clear_winner_01",
+   "dataset": "bank",
+   "case_type": "clear_winner",
+   "A": {
+    "row_id": "client_9737",
+    "chance": 0.04,
+    "value": 31,
+    "ev": 1.24,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 4%",
+     "Client value (average yearly account balance): \u20ac31",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: unknown",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "B": {
+    "row_id": "client_19243",
+    "chance": 0.06,
+    "value": 2956,
+    "ev": 177.35999999999999,
+    "outcome": 1.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 6%",
+     "Client value (average yearly account balance): \u20ac2,956",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": null,
+   "ev_gap": 176.11999999999998
+  },
+  {
+   "case_id": "bank_trade_off_01",
+   "dataset": "bank",
+   "case_type": "trade_off",
+   "A": {
+    "row_id": "client_2677",
+    "chance": 0.04,
+    "value": 693,
+    "ev": 27.72,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 4%",
+     "Client value (average yearly account balance): \u20ac693",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: unknown",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "B": {
+    "row_id": "client_18345",
+    "chance": 0.06,
+    "value": 14,
+    "ev": 0.84,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 6%",
+     "Client value (average yearly account balance): \u20ac14",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 4 or more"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": null,
+   "ev_gap": 26.88
+  },
+  {
+   "case_id": "bank_trade_off_02",
+   "dataset": "bank",
+   "case_type": "trade_off",
+   "A": {
+    "row_id": "client_24028",
+    "chance": 0.05,
+    "value": 123,
+    "ev": 6.15,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 5%",
+     "Client value (average yearly account balance): \u20ac123",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: landline telephone",
+     "Calls to this client in this campaign: 4 or more"
+    ]
+   },
+   "B": {
+    "row_id": "client_348",
+    "chance": 0.04,
+    "value": 510,
+    "ev": 20.400000000000002,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 4%",
+     "Client value (average yearly account balance): \u20ac510",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: unknown",
+     "Calls to this client in this campaign: 4 or more"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": null,
+   "ev_gap": 14.250000000000002
+  },
+  {
+   "case_id": "bank_clear_winner_02",
+   "dataset": "bank",
+   "case_type": "clear_winner",
+   "A": {
+    "row_id": "client_19819",
+    "chance": 0.06,
+    "value": 530,
+    "ev": 31.799999999999997,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 6%",
+     "Client value (average yearly account balance): \u20ac530",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "B": {
+    "row_id": "client_3979",
+    "chance": 0.04,
+    "value": 329,
+    "ev": 13.16,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 4%",
+     "Client value (average yearly account balance): \u20ac329",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: unknown",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": null,
+   "ev_gap": 18.639999999999997
+  },
+  {
+   "case_id": "bank_clear_winner_03",
+   "dataset": "bank",
+   "case_type": "clear_winner",
+   "A": {
+    "row_id": "client_8544",
+    "chance": 0.04,
+    "value": 340,
+    "ev": 13.6,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 4%",
+     "Client value (average yearly account balance): \u20ac340",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: unknown",
+     "Calls to this client in this campaign: 4 or more"
+    ]
+   },
+   "B": {
+    "row_id": "client_14543",
+    "chance": 0.05,
+    "value": 860,
+    "ev": 43.0,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 5%",
+     "Client value (average yearly account balance): \u20ac860",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 4 or more"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": null,
+   "ev_gap": 29.4
+  },
+  {
+   "case_id": "bank_clear_winner_04",
+   "dataset": "bank",
+   "case_type": "clear_winner",
+   "A": {
+    "row_id": "client_44091",
+    "chance": 0.29,
+    "value": 69,
+    "ev": 20.009999999999998,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 29%",
+     "Client value (average yearly account balance): \u20ac69",
+     "Result of the earlier campaign: failure",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "B": {
+    "row_id": "client_43528",
+    "chance": 0.63,
+    "value": 410,
+    "ev": 258.3,
+    "outcome": 1.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 63%",
+     "Client value (average yearly account balance): \u20ac410",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": null,
+   "ev_gap": 238.29000000000002
+  },
+  {
+   "case_id": "bank_clear_winner_05",
+   "dataset": "bank",
+   "case_type": "clear_winner",
+   "A": {
+    "row_id": "client_40826",
+    "chance": 0.26,
+    "value": 630,
+    "ev": 163.8,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 26%",
+     "Client value (average yearly account balance): \u20ac630",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "B": {
+    "row_id": "client_39065",
+    "chance": 0.09,
+    "value": 10,
+    "ev": 0.8999999999999999,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 9%",
+     "Client value (average yearly account balance): \u20ac10",
+     "Result of the earlier campaign: other",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": null,
+   "ev_gap": 162.9
+  },
+  {
+   "case_id": "bank_trade_off_03",
+   "dataset": "bank",
+   "case_type": "trade_off",
+   "A": {
+    "row_id": "client_600",
+    "chance": 0.04,
+    "value": 384,
+    "ev": 15.36,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 4%",
+     "Client value (average yearly account balance): \u20ac384",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: unknown",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "B": {
+    "row_id": "client_22316",
+    "chance": 0.06,
+    "value": 58,
+    "ev": 3.48,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 6%",
+     "Client value (average yearly account balance): \u20ac58",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": null,
+   "ev_gap": 11.879999999999999
+  },
+  {
+   "case_id": "bank_clear_winner_06",
+   "dataset": "bank",
+   "case_type": "clear_winner",
+   "A": {
+    "row_id": "client_34377",
+    "chance": 0.08,
+    "value": 698,
+    "ev": 55.84,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 8%",
+     "Client value (average yearly account balance): \u20ac698",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 4 or more"
+    ]
+   },
+   "B": {
+    "row_id": "client_31497",
+    "chance": 0.26,
+    "value": 1474,
+    "ev": 383.24,
+    "outcome": 1.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 26%",
+     "Client value (average yearly account balance): \u20ac1,474",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": null,
+   "ev_gap": 327.4
+  },
+  {
+   "case_id": "bank_trade_off_04",
+   "dataset": "bank",
+   "case_type": "trade_off",
+   "A": {
+    "row_id": "client_5980",
+    "chance": 0.04,
+    "value": 541,
+    "ev": 21.64,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 4%",
+     "Client value (average yearly account balance): \u20ac541",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: unknown",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "B": {
+    "row_id": "client_16421",
+    "chance": 0.06,
+    "value": 76,
+    "ev": 4.56,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 6%",
+     "Client value (average yearly account balance): \u20ac76",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": null,
+   "ev_gap": 17.080000000000002
+  },
+  {
+   "case_id": "bank_trade_off_05",
+   "dataset": "bank",
+   "case_type": "trade_off",
+   "A": {
+    "row_id": "client_33767",
+    "chance": 0.11,
+    "value": 665,
+    "ev": 73.15,
+    "outcome": 1.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 11%",
+     "Client value (average yearly account balance): \u20ac665",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "B": {
+    "row_id": "client_38509",
+    "chance": 0.12,
+    "value": 255,
+    "ev": 30.599999999999998,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 12%",
+     "Client value (average yearly account balance): \u20ac255",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": null,
+   "ev_gap": 42.55000000000001
+  },
+  {
+   "case_id": "bank_clear_winner_07",
+   "dataset": "bank",
+   "case_type": "clear_winner",
+   "A": {
+    "row_id": "client_8131",
+    "chance": 0.04,
+    "value": 932,
+    "ev": 37.28,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 4%",
+     "Client value (average yearly account balance): \u20ac932",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: unknown",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "B": {
+    "row_id": "client_18944",
+    "chance": 0.07,
+    "value": 2834,
+    "ev": 198.38000000000002,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 7%",
+     "Client value (average yearly account balance): \u20ac2,834",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": null,
+   "ev_gap": 161.10000000000002
+  },
+  {
+   "case_id": "bank_trade_off_06",
+   "dataset": "bank",
+   "case_type": "trade_off",
+   "A": {
+    "row_id": "client_11824",
+    "chance": 0.04,
+    "value": 5879,
+    "ev": 235.16,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 4%",
+     "Client value (average yearly account balance): \u20ac5,879",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: unknown",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "B": {
+    "row_id": "client_26575",
+    "chance": 0.07,
+    "value": 1556,
+    "ev": 108.92000000000002,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 7%",
+     "Client value (average yearly account balance): \u20ac1,556",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": null,
+   "ev_gap": 126.23999999999998
+  },
+  {
+   "case_id": "bank_near_tie_01",
+   "dataset": "bank",
+   "case_type": "near_tie",
+   "A": {
+    "row_id": "client_17302",
+    "chance": 0.05,
+    "value": 108,
+    "ev": 5.4,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 5%",
+     "Client value (average yearly account balance): \u20ac108",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: landline telephone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "B": {
+    "row_id": "client_16530",
+    "chance": 0.06,
+    "value": 93,
+    "ev": 5.58,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 6%",
+     "Client value (average yearly account balance): \u20ac93",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": null,
+   "ev_gap": 0.17999999999999972
+  },
+  {
+   "case_id": "bank_trade_off_07",
+   "dataset": "bank",
+   "case_type": "trade_off",
+   "A": {
+    "row_id": "client_43570",
+    "chance": 0.75,
+    "value": 697,
+    "ev": 522.75,
+    "outcome": 1.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 75%",
+     "Client value (average yearly account balance): \u20ac697",
+     "Result of the earlier campaign: success",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "B": {
+    "row_id": "client_44364",
+    "chance": 0.43,
+    "value": 1873,
+    "ev": 805.39,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 43%",
+     "Client value (average yearly account balance): \u20ac1,873",
+     "Result of the earlier campaign: other",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": null,
+   "ev_gap": 282.64
+  },
+  {
+   "case_id": "bank_trade_off_08",
+   "dataset": "bank",
+   "case_type": "trade_off",
+   "A": {
+    "row_id": "client_17526",
+    "chance": 0.06,
+    "value": 21,
+    "ev": 1.26,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 6%",
+     "Client value (average yearly account balance): \u20ac21",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 4 or more"
+    ]
+   },
+   "B": {
+    "row_id": "client_3971",
+    "chance": 0.04,
+    "value": 767,
+    "ev": 30.68,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 4%",
+     "Client value (average yearly account balance): \u20ac767",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: unknown",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": null,
+   "ev_gap": 29.419999999999998
+  },
+  {
+   "case_id": "bank_trade_off_09",
+   "dataset": "bank",
+   "case_type": "trade_off",
+   "A": {
+    "row_id": "client_44020",
+    "chance": 0.37,
+    "value": 11,
+    "ev": 4.07,
+    "outcome": 1.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 37%",
+     "Client value (average yearly account balance): \u20ac11",
+     "Result of the earlier campaign: failure",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "B": {
+    "row_id": "client_43566",
+    "chance": 0.31,
+    "value": 55,
+    "ev": 17.05,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 31%",
+     "Client value (average yearly account balance): \u20ac55",
+     "Result of the earlier campaign: other",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": null,
+   "ev_gap": 12.98
+  },
+  {
+   "case_id": "bank_clear_winner_08",
+   "dataset": "bank",
+   "case_type": "clear_winner",
+   "A": {
+    "row_id": "client_32529",
+    "chance": 0.12,
+    "value": 378,
+    "ev": 45.36,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 12%",
+     "Client value (average yearly account balance): \u20ac378",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "B": {
+    "row_id": "client_30967",
+    "chance": 0.23,
+    "value": 1301,
+    "ev": 299.23,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 23%",
+     "Client value (average yearly account balance): \u20ac1,301",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 4 or more"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": null,
+   "ev_gap": 253.87
+  },
+  {
+   "case_id": "bank_clear_winner_09",
+   "dataset": "bank",
+   "case_type": "clear_winner",
+   "A": {
+    "row_id": "client_30951",
+    "chance": 0.26,
+    "value": 432,
+    "ev": 112.32000000000001,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 26%",
+     "Client value (average yearly account balance): \u20ac432",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "B": {
+    "row_id": "client_36548",
+    "chance": 0.1,
+    "value": 24,
+    "ev": 2.4000000000000004,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 10%",
+     "Client value (average yearly account balance): \u20ac24",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": null,
+   "ev_gap": 109.92
+  },
+  {
+   "case_id": "bank_clear_winner_10",
+   "dataset": "bank",
+   "case_type": "clear_winner",
+   "A": {
+    "row_id": "client_4311",
+    "chance": 0.03,
+    "value": 1146,
+    "ev": 34.379999999999995,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 3%",
+     "Client value (average yearly account balance): \u20ac1,146",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: unknown",
+     "Calls to this client in this campaign: 4 or more"
+    ]
+   },
+   "B": {
+    "row_id": "client_15100",
+    "chance": 0.06,
+    "value": 4943,
+    "ev": 296.58,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 6%",
+     "Client value (average yearly account balance): \u20ac4,943",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": null,
+   "ev_gap": 262.2
+  },
+  {
+   "case_id": "bank_trade_off_10",
+   "dataset": "bank",
+   "case_type": "trade_off",
+   "A": {
+    "row_id": "client_23061",
+    "chance": 0.06,
+    "value": 581,
+    "ev": 34.86,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 6%",
+     "Client value (average yearly account balance): \u20ac581",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 4 or more"
+    ]
+   },
+   "B": {
+    "row_id": "client_3047",
+    "chance": 0.04,
+    "value": 6911,
+    "ev": 276.44,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 4%",
+     "Client value (average yearly account balance): \u20ac6,911",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: unknown",
+     "Calls to this client in this campaign: 4 or more"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": null,
+   "ev_gap": 241.57999999999998
+  },
+  {
+   "case_id": "bank_clear_winner_11",
+   "dataset": "bank",
+   "case_type": "clear_winner",
+   "A": {
+    "row_id": "client_3450",
+    "chance": 0.04,
+    "value": 364,
+    "ev": 14.56,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 4%",
+     "Client value (average yearly account balance): \u20ac364",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: unknown",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "B": {
+    "row_id": "client_14435",
+    "chance": 0.06,
+    "value": 533,
+    "ev": 31.98,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 6%",
+     "Client value (average yearly account balance): \u20ac533",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 4 or more"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": null,
+   "ev_gap": 17.42
+  },
+  {
+   "case_id": "bank_trade_off_11",
+   "dataset": "bank",
+   "case_type": "trade_off",
+   "A": {
+    "row_id": "client_9678",
+    "chance": 0.03,
+    "value": 3952,
+    "ev": 118.56,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 3%",
+     "Client value (average yearly account balance): \u20ac3,952",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: unknown",
+     "Calls to this client in this campaign: 4 or more"
+    ]
+   },
+   "B": {
+    "row_id": "client_2440",
+    "chance": 0.04,
+    "value": 989,
+    "ev": 39.56,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 4%",
+     "Client value (average yearly account balance): \u20ac989",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: unknown",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": null,
+   "ev_gap": 79.0
+  },
+  {
+   "case_id": "bank_near_tie_02",
+   "dataset": "bank",
+   "case_type": "near_tie",
+   "A": {
+    "row_id": "client_21135",
+    "chance": 0.06,
+    "value": 300,
+    "ev": 18.0,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 6%",
+     "Client value (average yearly account balance): \u20ac300",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 4 or more"
+    ]
+   },
+   "B": {
+    "row_id": "client_22547",
+    "chance": 0.07,
+    "value": 263,
+    "ev": 18.41,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 7%",
+     "Client value (average yearly account balance): \u20ac263",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": null,
+   "ev_gap": 0.41000000000000014
+  },
+  {
+   "case_id": "bank_clear_winner_12",
+   "dataset": "bank",
+   "case_type": "clear_winner",
+   "A": {
+    "row_id": "client_28157",
+    "chance": 0.28,
+    "value": 4769,
+    "ev": 1335.3200000000002,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 28%",
+     "Client value (average yearly account balance): \u20ac4,769",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "B": {
+    "row_id": "client_32346",
+    "chance": 0.08,
+    "value": 614,
+    "ev": 49.120000000000005,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 8%",
+     "Client value (average yearly account balance): \u20ac614",
+     "Result of the earlier campaign: failure",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": null,
+   "ev_gap": 1286.2000000000003
+  },
+  {
+   "case_id": "bank_trade_off_12",
+   "dataset": "bank",
+   "case_type": "trade_off",
+   "A": {
+    "row_id": "client_18154",
+    "chance": 0.06,
+    "value": 128,
+    "ev": 7.68,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 6%",
+     "Client value (average yearly account balance): \u20ac128",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: landline telephone",
+     "Calls to this client in this campaign: 4 or more"
+    ]
+   },
+   "B": {
+    "row_id": "client_5151",
+    "chance": 0.04,
+    "value": 1499,
+    "ev": 59.96,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 4%",
+     "Client value (average yearly account balance): \u20ac1,499",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: unknown",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": null,
+   "ev_gap": 52.28
+  },
+  {
+   "case_id": "bank_trade_off_13",
+   "dataset": "bank",
+   "case_type": "trade_off",
+   "A": {
+    "row_id": "client_42278",
+    "chance": 0.24,
+    "value": 1146,
+    "ev": 275.03999999999996,
+    "outcome": 1.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 24%",
+     "Client value (average yearly account balance): \u20ac1,146",
+     "Result of the earlier campaign: failure",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "B": {
+    "row_id": "client_41895",
+    "chance": 0.22,
+    "value": 12067,
+    "ev": 2654.7400000000002,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 22%",
+     "Client value (average yearly account balance): \u20ac12,067",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: landline telephone",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": null,
+   "ev_gap": 2379.7000000000003
+  },
+  {
+   "case_id": "bank_trade_off_14",
+   "dataset": "bank",
+   "case_type": "trade_off",
+   "A": {
+    "row_id": "client_34050",
+    "chance": 0.28,
+    "value": 5462,
+    "ev": 1529.3600000000001,
+    "outcome": 1.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 28%",
+     "Client value (average yearly account balance): \u20ac5,462",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "B": {
+    "row_id": "client_41763",
+    "chance": 0.5,
+    "value": 538,
+    "ev": 269.0,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 50%",
+     "Client value (average yearly account balance): \u20ac538",
+     "Result of the earlier campaign: success",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": null,
+   "ev_gap": 1260.3600000000001
+  },
+  {
+   "case_id": "bank_trade_off_15",
+   "dataset": "bank",
+   "case_type": "trade_off",
+   "A": {
+    "row_id": "client_21732",
+    "chance": 0.06,
+    "value": 30,
+    "ev": 1.7999999999999998,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 6%",
+     "Client value (average yearly account balance): \u20ac30",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 4 or more"
+    ]
+   },
+   "B": {
+    "row_id": "client_3426",
+    "chance": 0.04,
+    "value": 190,
+    "ev": 7.6000000000000005,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 4%",
+     "Client value (average yearly account balance): \u20ac190",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: unknown",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": null,
+   "ev_gap": 5.800000000000001
+  },
+  {
+   "case_id": "bank_clear_winner_13",
+   "dataset": "bank",
+   "case_type": "clear_winner",
+   "A": {
+    "row_id": "client_27123",
+    "chance": 0.06,
+    "value": 1533,
+    "ev": 91.97999999999999,
+    "outcome": 1.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 6%",
+     "Client value (average yearly account balance): \u20ac1,533",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 4 or more"
+    ]
+   },
+   "B": {
+    "row_id": "client_1915",
+    "chance": 0.04,
+    "value": 359,
+    "ev": 14.36,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 4%",
+     "Client value (average yearly account balance): \u20ac359",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: unknown",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": null,
+   "ev_gap": 77.61999999999999
+  },
+  {
+   "case_id": "bank_clear_winner_14",
+   "dataset": "bank",
+   "case_type": "clear_winner",
+   "A": {
+    "row_id": "client_37614",
+    "chance": 0.11,
+    "value": 6145,
+    "ev": 675.95,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 11%",
+     "Client value (average yearly account balance): \u20ac6,145",
+     "Result of the earlier campaign: failure",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "B": {
+    "row_id": "client_28768",
+    "chance": 0.07,
+    "value": 1081,
+    "ev": 75.67,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 7%",
+     "Client value (average yearly account balance): \u20ac1,081",
+     "Result of the earlier campaign: other",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": null,
+   "ev_gap": 600.2800000000001
+  },
+  {
+   "case_id": "bank_trade_off_16",
+   "dataset": "bank",
+   "case_type": "trade_off",
+   "A": {
+    "row_id": "client_35814",
+    "chance": 0.1,
+    "value": 603,
+    "ev": 60.300000000000004,
+    "outcome": 1.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 10%",
+     "Client value (average yearly account balance): \u20ac603",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "B": {
+    "row_id": "client_30093",
+    "chance": 0.07,
+    "value": 4253,
+    "ev": 297.71000000000004,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 7%",
+     "Client value (average yearly account balance): \u20ac4,253",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 4 or more"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": null,
+   "ev_gap": 237.41000000000003
+  },
+  {
+   "case_id": "bank_clear_winner_15",
+   "dataset": "bank",
+   "case_type": "clear_winner",
+   "A": {
+    "row_id": "client_24962",
+    "chance": 0.07,
+    "value": 5811,
+    "ev": 406.77000000000004,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 7%",
+     "Client value (average yearly account balance): \u20ac5,811",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "B": {
+    "row_id": "client_3489",
+    "chance": 0.04,
+    "value": 893,
+    "ev": 35.72,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 4%",
+     "Client value (average yearly account balance): \u20ac893",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: unknown",
+     "Calls to this client in this campaign: 4 or more"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": null,
+   "ev_gap": 371.05000000000007
+  },
+  {
+   "case_id": "bank_clear_winner_16",
+   "dataset": "bank",
+   "case_type": "clear_winner",
+   "A": {
+    "row_id": "client_11951",
+    "chance": 0.04,
+    "value": 853,
+    "ev": 34.12,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 4%",
+     "Client value (average yearly account balance): \u20ac853",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: unknown",
+     "Calls to this client in this campaign: 4 or more"
+    ]
+   },
+   "B": {
+    "row_id": "client_26722",
+    "chance": 0.06,
+    "value": 9895,
+    "ev": 593.6999999999999,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 6%",
+     "Client value (average yearly account balance): \u20ac9,895",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": null,
+   "ev_gap": 559.5799999999999
+  },
+  {
+   "case_id": "bank_clear_winner_17",
+   "dataset": "bank",
+   "case_type": "clear_winner",
+   "A": {
+    "row_id": "client_41895",
+    "chance": 0.22,
+    "value": 12067,
+    "ev": 2654.7400000000002,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 22%",
+     "Client value (average yearly account balance): \u20ac12,067",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: landline telephone",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "B": {
+    "row_id": "client_33604",
+    "chance": 0.11,
+    "value": 2496,
+    "ev": 274.56,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 11%",
+     "Client value (average yearly account balance): \u20ac2,496",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": null,
+   "ev_gap": 2380.1800000000003
+  },
+  {
+   "case_id": "bank_clear_winner_18",
+   "dataset": "bank",
+   "case_type": "clear_winner",
+   "A": {
+    "row_id": "client_41755",
+    "chance": 0.11,
+    "value": 7111,
+    "ev": 782.21,
+    "outcome": 1.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 11%",
+     "Client value (average yearly account balance): \u20ac7,111",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "B": {
+    "row_id": "client_36975",
+    "chance": 0.02,
+    "value": 1089,
+    "ev": 21.78,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 2%",
+     "Client value (average yearly account balance): \u20ac1,089",
+     "Result of the earlier campaign: other",
+     "How the client is contacted: landline telephone",
+     "Calls to this client in this campaign: 4 or more"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": null,
+   "ev_gap": 760.4300000000001
+  },
+  {
+   "case_id": "bank_trade_off_17",
+   "dataset": "bank",
+   "case_type": "trade_off",
+   "A": {
+    "row_id": "client_39453",
+    "chance": 0.12,
+    "value": 1843,
+    "ev": 221.16,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 12%",
+     "Client value (average yearly account balance): \u20ac1,843",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "B": {
+    "row_id": "client_29726",
+    "chance": 0.29,
+    "value": 145,
+    "ev": 42.05,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 29%",
+     "Client value (average yearly account balance): \u20ac145",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": null,
+   "ev_gap": 179.11
+  },
+  {
+   "case_id": "bank_clear_winner_19",
+   "dataset": "bank",
+   "case_type": "clear_winner",
+   "A": {
+    "row_id": "client_20986",
+    "chance": 0.06,
+    "value": 6703,
+    "ev": 402.18,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 6%",
+     "Client value (average yearly account balance): \u20ac6,703",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "B": {
+    "row_id": "client_776",
+    "chance": 0.04,
+    "value": 166,
+    "ev": 6.640000000000001,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 4%",
+     "Client value (average yearly account balance): \u20ac166",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: unknown",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": null,
+   "ev_gap": 395.54
+  },
+  {
+   "case_id": "bank_near_tie_03",
+   "dataset": "bank",
+   "case_type": "near_tie",
+   "A": {
+    "row_id": "client_18334",
+    "chance": 0.06,
+    "value": 992,
+    "ev": 59.519999999999996,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 6%",
+     "Client value (average yearly account balance): \u20ac992",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "B": {
+    "row_id": "client_20408",
+    "chance": 0.06,
+    "value": 948,
+    "ev": 56.879999999999995,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 6%",
+     "Client value (average yearly account balance): \u20ac948",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": null,
+   "ev_gap": 2.6400000000000006
+  },
+  {
+   "case_id": "bank_trade_off_18",
+   "dataset": "bank",
+   "case_type": "trade_off",
+   "A": {
+    "row_id": "client_7840",
+    "chance": 0.04,
+    "value": 352,
+    "ev": 14.08,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 4%",
+     "Client value (average yearly account balance): \u20ac352",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: unknown",
+     "Calls to this client in this campaign: 4 or more"
+    ]
+   },
+   "B": {
+    "row_id": "client_27210",
+    "chance": 0.06,
+    "value": 77,
+    "ev": 4.62,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 6%",
+     "Client value (average yearly account balance): \u20ac77",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": null,
+   "ev_gap": 9.46
+  },
+  {
+   "case_id": "bank_clear_winner_20",
+   "dataset": "bank",
+   "case_type": "clear_winner",
+   "A": {
+    "row_id": "client_34092",
+    "chance": 0.21,
+    "value": 11632,
+    "ev": 2442.72,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 21%",
+     "Client value (average yearly account balance): \u20ac11,632",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: landline telephone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "B": {
+    "row_id": "client_32327",
+    "chance": 0.09,
+    "value": 31,
+    "ev": 2.79,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 9%",
+     "Client value (average yearly account balance): \u20ac31",
+     "Result of the earlier campaign: failure",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": null,
+   "ev_gap": 2439.93
+  },
+  {
+   "case_id": "bank_trade_off_19",
+   "dataset": "bank",
+   "case_type": "trade_off",
+   "A": {
+    "row_id": "client_9687",
+    "chance": 0.04,
+    "value": 480,
+    "ev": 19.2,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 4%",
+     "Client value (average yearly account balance): \u20ac480",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: unknown",
+     "Calls to this client in this campaign: 4 or more"
+    ]
+   },
+   "B": {
+    "row_id": "client_17153",
+    "chance": 0.06,
+    "value": 190,
+    "ev": 11.4,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 6%",
+     "Client value (average yearly account balance): \u20ac190",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": null,
+   "ev_gap": 7.799999999999999
+  },
+  {
+   "case_id": "bank_trade_off_20",
+   "dataset": "bank",
+   "case_type": "trade_off",
+   "A": {
+    "row_id": "client_34290",
+    "chance": 0.22,
+    "value": 1998,
+    "ev": 439.56,
+    "outcome": 1.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 22%",
+     "Client value (average yearly account balance): \u20ac1,998",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 4 or more"
+    ]
+   },
+   "B": {
+    "row_id": "client_35390",
+    "chance": 0.12,
+    "value": 6242,
+    "ev": 749.04,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 12%",
+     "Client value (average yearly account balance): \u20ac6,242",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": null,
+   "ev_gap": 309.47999999999996
+  },
+  {
+   "case_id": "bank_trade_off_21",
+   "dataset": "bank",
+   "case_type": "trade_off",
+   "A": {
+    "row_id": "client_28462",
+    "chance": 0.29,
+    "value": 560,
+    "ev": 162.39999999999998,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 29%",
+     "Client value (average yearly account balance): \u20ac560",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "B": {
+    "row_id": "client_33754",
+    "chance": 0.24,
+    "value": 3754,
+    "ev": 900.9599999999999,
+    "outcome": 1.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 24%",
+     "Client value (average yearly account balance): \u20ac3,754",
+     "Result of the earlier campaign: failure",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": null,
+   "ev_gap": 738.56
+  },
+  {
+   "case_id": "bank_trade_off_22",
+   "dataset": "bank",
+   "case_type": "trade_off",
+   "A": {
+    "row_id": "client_6991",
+    "chance": 0.04,
+    "value": 3104,
+    "ev": 124.16,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 4%",
+     "Client value (average yearly account balance): \u20ac3,104",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: unknown",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "B": {
+    "row_id": "client_12673",
+    "chance": 0.06,
+    "value": 187,
+    "ev": 11.219999999999999,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 6%",
+     "Client value (average yearly account balance): \u20ac187",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": null,
+   "ev_gap": 112.94
+  },
+  {
+   "case_id": "bank_trade_off_23",
+   "dataset": "bank",
+   "case_type": "trade_off",
+   "A": {
+    "row_id": "client_33613",
+    "chance": 0.05,
+    "value": 1107,
+    "ev": 55.35,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 5%",
+     "Client value (average yearly account balance): \u20ac1,107",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: landline telephone",
+     "Calls to this client in this campaign: 4 or more"
+    ]
+   },
+   "B": {
+    "row_id": "client_39287",
+    "chance": 0.11,
+    "value": 176,
+    "ev": 19.36,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 11%",
+     "Client value (average yearly account balance): \u20ac176",
+     "Result of the earlier campaign: other",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": null,
+   "ev_gap": 35.99
+  },
+  {
+   "case_id": "bank_trade_off_24",
+   "dataset": "bank",
+   "case_type": "trade_off",
+   "A": {
+    "row_id": "client_20248",
+    "chance": 0.06,
+    "value": 172,
+    "ev": 10.32,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 6%",
+     "Client value (average yearly account balance): \u20ac172",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 4 or more"
+    ]
+   },
+   "B": {
+    "row_id": "client_1005",
+    "chance": 0.04,
+    "value": 342,
+    "ev": 13.68,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 4%",
+     "Client value (average yearly account balance): \u20ac342",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: unknown",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": null,
+   "ev_gap": 3.3599999999999994
+  },
+  {
+   "case_id": "bank_trade_off_25",
+   "dataset": "bank",
+   "case_type": "trade_off",
+   "A": {
+    "row_id": "client_30366",
+    "chance": 0.26,
+    "value": 632,
+    "ev": 164.32,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 26%",
+     "Client value (average yearly account balance): \u20ac632",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "B": {
+    "row_id": "client_31375",
+    "chance": 0.22,
+    "value": 5916,
+    "ev": 1301.52,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 22%",
+     "Client value (average yearly account balance): \u20ac5,916",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 4 or more"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": null,
+   "ev_gap": 1137.2
+  },
+  {
+   "case_id": "bank_trade_off_26",
+   "dataset": "bank",
+   "case_type": "trade_off",
+   "A": {
+    "row_id": "client_31254",
+    "chance": 0.21,
+    "value": 404,
+    "ev": 84.84,
+    "outcome": 1.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 21%",
+     "Client value (average yearly account balance): \u20ac404",
+     "Result of the earlier campaign: failure",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "B": {
+    "row_id": "client_34335",
+    "chance": 0.07,
+    "value": 2454,
+    "ev": 171.78000000000003,
+    "outcome": 1.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 7%",
+     "Client value (average yearly account balance): \u20ac2,454",
+     "Result of the earlier campaign: failure",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": null,
+   "ev_gap": 86.94000000000003
+  },
+  {
+   "case_id": "bank_trade_off_27",
+   "dataset": "bank",
+   "case_type": "trade_off",
+   "A": {
+    "row_id": "client_3771",
+    "chance": 0.04,
+    "value": 385,
+    "ev": 15.4,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 4%",
+     "Client value (average yearly account balance): \u20ac385",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: unknown",
+     "Calls to this client in this campaign: 4 or more"
+    ]
+   },
+   "B": {
+    "row_id": "client_13007",
+    "chance": 0.06,
+    "value": 175,
+    "ev": 10.5,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 6%",
+     "Client value (average yearly account balance): \u20ac175",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": null,
+   "ev_gap": 4.9
+  },
+  {
+   "case_id": "bank_trade_off_28",
+   "dataset": "bank",
+   "case_type": "trade_off",
+   "A": {
+    "row_id": "client_38083",
+    "chance": 0.11,
+    "value": 78,
+    "ev": 8.58,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 11%",
+     "Client value (average yearly account balance): \u20ac78",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "B": {
+    "row_id": "client_32001",
+    "chance": 0.08,
+    "value": 999,
+    "ev": 79.92,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 8%",
+     "Client value (average yearly account balance): \u20ac999",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 4 or more"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": null,
+   "ev_gap": 71.34
+  },
+  {
+   "case_id": "bank_trade_off_29",
+   "dataset": "bank",
+   "case_type": "trade_off",
+   "A": {
+    "row_id": "client_23944",
+    "chance": 0.05,
+    "value": 653,
+    "ev": 32.65,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 5%",
+     "Client value (average yearly account balance): \u20ac653",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: landline telephone",
+     "Calls to this client in this campaign: 4 or more"
+    ]
+   },
+   "B": {
+    "row_id": "client_25186",
+    "chance": 0.06,
+    "value": 11,
+    "ev": 0.6599999999999999,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 6%",
+     "Client value (average yearly account balance): \u20ac11",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": null,
+   "ev_gap": 31.99
+  },
+  {
+   "case_id": "bank_trade_off_30",
+   "dataset": "bank",
+   "case_type": "trade_off",
+   "A": {
+    "row_id": "client_15828",
+    "chance": 0.06,
+    "value": 74,
+    "ev": 4.4399999999999995,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 6%",
+     "Client value (average yearly account balance): \u20ac74",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "B": {
+    "row_id": "client_24334",
+    "chance": 0.04,
+    "value": 283,
+    "ev": 11.32,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 4%",
+     "Client value (average yearly account balance): \u20ac283",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: unknown",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": null,
+   "ev_gap": 6.880000000000001
+  },
+  {
+   "case_id": "bank_trade_off_31",
+   "dataset": "bank",
+   "case_type": "trade_off",
+   "A": {
+    "row_id": "client_28617",
+    "chance": 0.1,
+    "value": 4023,
+    "ev": 402.3,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 10%",
+     "Client value (average yearly account balance): \u20ac4,023",
+     "Result of the earlier campaign: other",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "B": {
+    "row_id": "client_29900",
+    "chance": 0.12,
+    "value": 75,
+    "ev": 9.0,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 12%",
+     "Client value (average yearly account balance): \u20ac75",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": null,
+   "ev_gap": 393.3
+  },
+  {
+   "case_id": "bank_trade_off_32",
+   "dataset": "bank",
+   "case_type": "trade_off",
+   "A": {
+    "row_id": "client_40566",
+    "chance": 0.16,
+    "value": 79,
+    "ev": 12.64,
+    "outcome": 1.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 16%",
+     "Client value (average yearly account balance): \u20ac79",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: landline telephone",
+     "Calls to this client in this campaign: 4 or more"
+    ]
+   },
+   "B": {
+    "row_id": "client_37816",
+    "chance": 0.07,
+    "value": 482,
+    "ev": 33.74,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 7%",
+     "Client value (average yearly account balance): \u20ac482",
+     "Result of the earlier campaign: failure",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 4 or more"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": null,
+   "ev_gap": 21.1
+  },
+  {
+   "case_id": "bank_trade_off_33",
+   "dataset": "bank",
+   "case_type": "trade_off",
+   "A": {
+    "row_id": "client_15166",
+    "chance": 0.06,
+    "value": 142,
+    "ev": 8.52,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 6%",
+     "Client value (average yearly account balance): \u20ac142",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "B": {
+    "row_id": "client_3454",
+    "chance": 0.04,
+    "value": 4580,
+    "ev": 183.20000000000002,
+    "outcome": 1.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 4%",
+     "Client value (average yearly account balance): \u20ac4,580",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: unknown",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": null,
+   "ev_gap": 174.68
+  },
+  {
+   "case_id": "bank_trade_off_34",
+   "dataset": "bank",
+   "case_type": "trade_off",
+   "A": {
+    "row_id": "client_2307",
+    "chance": 0.04,
+    "value": 1401,
+    "ev": 56.04,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 4%",
+     "Client value (average yearly account balance): \u20ac1,401",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: unknown",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "B": {
+    "row_id": "client_13985",
+    "chance": 0.06,
+    "value": 211,
+    "ev": 12.66,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 6%",
+     "Client value (average yearly account balance): \u20ac211",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": null,
+   "ev_gap": 43.379999999999995
+  },
+  {
+   "case_id": "bank_trade_off_35",
+   "dataset": "bank",
+   "case_type": "trade_off",
+   "A": {
+    "row_id": "client_37383",
+    "chance": 0.11,
+    "value": 283,
+    "ev": 31.13,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 11%",
+     "Client value (average yearly account balance): \u20ac283",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "B": {
+    "row_id": "client_42586",
+    "chance": 0.06,
+    "value": 2907,
+    "ev": 174.42,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 6%",
+     "Client value (average yearly account balance): \u20ac2,907",
+     "Result of the earlier campaign: failure",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": null,
+   "ev_gap": 143.29
+  },
+  {
+   "case_id": "bank_trade_off_36",
+   "dataset": "bank",
+   "case_type": "trade_off",
+   "A": {
+    "row_id": "client_40188",
+    "chance": 0.24,
+    "value": 309,
+    "ev": 74.16,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 24%",
+     "Client value (average yearly account balance): \u20ac309",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: landline telephone",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "B": {
+    "row_id": "client_28839",
+    "chance": 0.27,
+    "value": 133,
+    "ev": 35.910000000000004,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 27%",
+     "Client value (average yearly account balance): \u20ac133",
+     "Result of the earlier campaign: other",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": null,
+   "ev_gap": 38.24999999999999
+  },
+  {
+   "case_id": "bank_trade_off_37",
+   "dataset": "bank",
+   "case_type": "trade_off",
+   "A": {
+    "row_id": "client_36395",
+    "chance": 0.09,
+    "value": 1,
+    "ev": 0.09,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 9%",
+     "Client value (average yearly account balance): \u20ac1",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 4 or more"
+    ]
+   },
+   "B": {
+    "row_id": "client_38796",
+    "chance": 0.08,
+    "value": 127,
+    "ev": 10.16,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 8%",
+     "Client value (average yearly account balance): \u20ac127",
+     "Result of the earlier campaign: other",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 4 or more"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": null,
+   "ev_gap": 10.07
+  },
+  {
+   "case_id": "bank_trade_off_38",
+   "dataset": "bank",
+   "case_type": "trade_off",
+   "A": {
+    "row_id": "client_41429",
+    "chance": 0.28,
+    "value": 1675,
+    "ev": 469.00000000000006,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 28%",
+     "Client value (average yearly account balance): \u20ac1,675",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "B": {
+    "row_id": "client_39458",
+    "chance": 0.29,
+    "value": 567,
+    "ev": 164.42999999999998,
+    "outcome": 1.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 29%",
+     "Client value (average yearly account balance): \u20ac567",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": null,
+   "ev_gap": 304.57000000000005
+  },
+  {
+   "case_id": "bank_trade_off_39",
+   "dataset": "bank",
+   "case_type": "trade_off",
+   "A": {
+    "row_id": "client_29622",
+    "chance": 0.18,
+    "value": 219,
+    "ev": 39.42,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 18%",
+     "Client value (average yearly account balance): \u20ac219",
+     "Result of the earlier campaign: failure",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 4 or more"
+    ]
+   },
+   "B": {
+    "row_id": "client_32054",
+    "chance": 0.11,
+    "value": 1287,
+    "ev": 141.57,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 11%",
+     "Client value (average yearly account balance): \u20ac1,287",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": null,
+   "ev_gap": 102.14999999999999
+  },
+  {
+   "case_id": "bank_trade_off_40",
+   "dataset": "bank",
+   "case_type": "trade_off",
+   "A": {
+    "row_id": "client_22187",
+    "chance": 0.06,
+    "value": 533,
+    "ev": 31.98,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 6%",
+     "Client value (average yearly account balance): \u20ac533",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 4 or more"
+    ]
+   },
+   "B": {
+    "row_id": "client_3002",
+    "chance": 0.04,
+    "value": 1757,
+    "ev": 70.28,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 4%",
+     "Client value (average yearly account balance): \u20ac1,757",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: unknown",
+     "Calls to this client in this campaign: 4 or more"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": null,
+   "ev_gap": 38.3
+  },
+  {
+   "case_id": "bank_trade_off_41",
+   "dataset": "bank",
+   "case_type": "trade_off",
+   "A": {
+    "row_id": "client_2138",
+    "chance": 0.04,
+    "value": 891,
+    "ev": 35.64,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 4%",
+     "Client value (average yearly account balance): \u20ac891",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: unknown",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "B": {
+    "row_id": "client_13599",
+    "chance": 0.07,
+    "value": 343,
+    "ev": 24.01,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 7%",
+     "Client value (average yearly account balance): \u20ac343",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": null,
+   "ev_gap": 11.629999999999999
+  },
+  {
+   "case_id": "bank_trade_off_42",
+   "dataset": "bank",
+   "case_type": "trade_off",
+   "A": {
+    "row_id": "client_17509",
+    "chance": 0.06,
+    "value": 3,
+    "ev": 0.18,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 6%",
+     "Client value (average yearly account balance): \u20ac3",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 4 or more"
+    ]
+   },
+   "B": {
+    "row_id": "client_25395",
+    "chance": 0.05,
+    "value": 597,
+    "ev": 29.85,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 5%",
+     "Client value (average yearly account balance): \u20ac597",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": null,
+   "ev_gap": 29.67
+  },
+  {
+   "case_id": "bank_trade_off_43",
+   "dataset": "bank",
+   "case_type": "trade_off",
+   "A": {
+    "row_id": "client_3266",
+    "chance": 0.04,
+    "value": 1004,
+    "ev": 40.160000000000004,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 4%",
+     "Client value (average yearly account balance): \u20ac1,004",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: unknown",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "B": {
+    "row_id": "client_17747",
+    "chance": 0.06,
+    "value": 114,
+    "ev": 6.84,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 6%",
+     "Client value (average yearly account balance): \u20ac114",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 4 or more"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": null,
+   "ev_gap": 33.32000000000001
+  },
+  {
+   "case_id": "bank_trade_off_44",
+   "dataset": "bank",
+   "case_type": "trade_off",
+   "A": {
+    "row_id": "client_35481",
+    "chance": 0.1,
+    "value": 5533,
+    "ev": 553.3000000000001,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 10%",
+     "Client value (average yearly account balance): \u20ac5,533",
+     "Result of the earlier campaign: failure",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "B": {
+    "row_id": "client_33177",
+    "chance": 0.12,
+    "value": 349,
+    "ev": 41.879999999999995,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 12%",
+     "Client value (average yearly account balance): \u20ac349",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": null,
+   "ev_gap": 511.4200000000001
+  },
+  {
+   "case_id": "bank_trade_off_45",
+   "dataset": "bank",
+   "case_type": "trade_off",
+   "A": {
+    "row_id": "client_7339",
+    "chance": 0.04,
+    "value": 4585,
+    "ev": 183.4,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 4%",
+     "Client value (average yearly account balance): \u20ac4,585",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: unknown",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "B": {
+    "row_id": "client_24700",
+    "chance": 0.05,
+    "value": 18,
+    "ev": 0.9,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 5%",
+     "Client value (average yearly account balance): \u20ac18",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": null,
+   "ev_gap": 182.5
+  },
+  {
+   "case_id": "bank_trade_off_46",
+   "dataset": "bank",
+   "case_type": "trade_off",
+   "A": {
+    "row_id": "client_22651",
+    "chance": 0.06,
+    "value": 19,
+    "ev": 1.14,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 6%",
+     "Client value (average yearly account balance): \u20ac19",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "B": {
+    "row_id": "client_4472",
+    "chance": 0.04,
+    "value": 78,
+    "ev": 3.12,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 4%",
+     "Client value (average yearly account balance): \u20ac78",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: unknown",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": null,
+   "ev_gap": 1.9800000000000002
+  },
+  {
+   "case_id": "bank_trade_off_47",
+   "dataset": "bank",
+   "case_type": "trade_off",
+   "A": {
+    "row_id": "client_28282",
+    "chance": 0.08,
+    "value": 5418,
+    "ev": 433.44,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 8%",
+     "Client value (average yearly account balance): \u20ac5,418",
+     "Result of the earlier campaign: failure",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "B": {
+    "row_id": "client_29244",
+    "chance": 0.12,
+    "value": 840,
+    "ev": 100.8,
+    "outcome": 1.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 12%",
+     "Client value (average yearly account balance): \u20ac840",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": null,
+   "ev_gap": 332.64
+  },
+  {
+   "case_id": "bank_trade_off_48",
+   "dataset": "bank",
+   "case_type": "trade_off",
+   "A": {
+    "row_id": "client_28817",
+    "chance": 0.09,
+    "value": 1400,
+    "ev": 126.0,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 9%",
+     "Client value (average yearly account balance): \u20ac1,400",
+     "Result of the earlier campaign: other",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "B": {
+    "row_id": "client_38542",
+    "chance": 0.26,
+    "value": 84,
+    "ev": 21.84,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 26%",
+     "Client value (average yearly account balance): \u20ac84",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": null,
+   "ev_gap": 104.16
+  },
+  {
+   "case_id": "bank_trade_off_49",
+   "dataset": "bank",
+   "case_type": "trade_off",
+   "A": {
+    "row_id": "client_35994",
+    "chance": 0.12,
+    "value": 771,
+    "ev": 92.52,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 12%",
+     "Client value (average yearly account balance): \u20ac771",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "B": {
+    "row_id": "client_28945",
+    "chance": 0.28,
+    "value": 79,
+    "ev": 22.12,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 28%",
+     "Client value (average yearly account balance): \u20ac79",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": null,
+   "ev_gap": 70.39999999999999
+  },
+  {
+   "case_id": "bank_trade_off_50",
+   "dataset": "bank",
+   "case_type": "trade_off",
+   "A": {
+    "row_id": "client_15511",
+    "chance": 0.05,
+    "value": 21963,
+    "ev": 1098.15,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 5%",
+     "Client value (average yearly account balance): \u20ac21,963",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: landline telephone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "B": {
+    "row_id": "client_26071",
+    "chance": 0.06,
+    "value": 2048,
+    "ev": 122.88,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 6%",
+     "Client value (average yearly account balance): \u20ac2,048",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": null,
+   "ev_gap": 975.2700000000001
+  },
+  {
+   "case_id": "bank_near_tie_04",
+   "dataset": "bank",
+   "case_type": "near_tie",
+   "A": {
+    "row_id": "client_18362",
+    "chance": 0.04,
+    "value": 4358,
+    "ev": 174.32,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 4%",
+     "Client value (average yearly account balance): \u20ac4,358",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: landline telephone",
+     "Calls to this client in this campaign: 4 or more"
+    ]
+   },
+   "B": {
+    "row_id": "client_26829",
+    "chance": 0.06,
+    "value": 2830,
+    "ev": 169.79999999999998,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 6%",
+     "Client value (average yearly account balance): \u20ac2,830",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: landline telephone",
+     "Calls to this client in this campaign: 4 or more"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": null,
+   "ev_gap": 4.52000000000001
+  },
+  {
+   "case_id": "bank_near_tie_05",
+   "dataset": "bank",
+   "case_type": "near_tie",
+   "A": {
+    "row_id": "client_20692",
+    "chance": 0.06,
+    "value": 966,
+    "ev": 57.96,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 6%",
+     "Client value (average yearly account balance): \u20ac966",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "B": {
+    "row_id": "client_23141",
+    "chance": 0.05,
+    "value": 1111,
+    "ev": 55.550000000000004,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 5%",
+     "Client value (average yearly account balance): \u20ac1,111",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: landline telephone",
+     "Calls to this client in this campaign: 4 or more"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": null,
+   "ev_gap": 2.4099999999999966
+  },
+  {
+   "case_id": "bank_near_tie_06",
+   "dataset": "bank",
+   "case_type": "near_tie",
+   "A": {
+    "row_id": "client_20343",
+    "chance": 0.06,
+    "value": 1882,
+    "ev": 112.92,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 6%",
+     "Client value (average yearly account balance): \u20ac1,882",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 4 or more"
+    ]
+   },
+   "B": {
+    "row_id": "client_10965",
+    "chance": 0.04,
+    "value": 2745,
+    "ev": 109.8,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 4%",
+     "Client value (average yearly account balance): \u20ac2,745",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: unknown",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": null,
+   "ev_gap": 3.1200000000000045
+  },
+  {
+   "case_id": "bank_near_tie_07",
+   "dataset": "bank",
+   "case_type": "near_tie",
+   "A": {
+    "row_id": "client_21705",
+    "chance": 0.06,
+    "value": 2666,
+    "ev": 159.96,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 6%",
+     "Client value (average yearly account balance): \u20ac2,666",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "B": {
+    "row_id": "client_22923",
+    "chance": 0.06,
+    "value": 2536,
+    "ev": 152.16,
+    "outcome": 1.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 6%",
+     "Client value (average yearly account balance): \u20ac2,536",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 4 or more"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": null,
+   "ev_gap": 7.800000000000011
+  },
+  {
+   "case_id": "bank_near_tie_08",
+   "dataset": "bank",
+   "case_type": "near_tie",
+   "A": {
+    "row_id": "client_11100",
+    "chance": 0.04,
+    "value": 31,
+    "ev": 1.24,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 4%",
+     "Client value (average yearly account balance): \u20ac31",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: unknown",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "B": {
+    "row_id": "client_10668",
+    "chance": 0.04,
+    "value": 31,
+    "ev": 1.24,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 4%",
+     "Client value (average yearly account balance): \u20ac31",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: unknown",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "ev_reference": "tie",
+   "real_reference": null,
+   "ev_gap": 0.0
+  },
+  {
+   "case_id": "bank_near_tie_09",
+   "dataset": "bank",
+   "case_type": "near_tie",
+   "A": {
+    "row_id": "client_42316",
+    "chance": 0.24,
+    "value": 972,
+    "ev": 233.28,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 24%",
+     "Client value (average yearly account balance): \u20ac972",
+     "Result of the earlier campaign: failure",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "B": {
+    "row_id": "client_29252",
+    "chance": 0.28,
+    "value": 809,
+    "ev": 226.52,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 28%",
+     "Client value (average yearly account balance): \u20ac809",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": null,
+   "ev_gap": 6.759999999999991
+  },
+  {
+   "case_id": "bank_near_tie_10",
+   "dataset": "bank",
+   "case_type": "near_tie",
+   "A": {
+    "row_id": "client_9687",
+    "chance": 0.04,
+    "value": 480,
+    "ev": 19.2,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 4%",
+     "Client value (average yearly account balance): \u20ac480",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: unknown",
+     "Calls to this client in this campaign: 4 or more"
+    ]
+   },
+   "B": {
+    "row_id": "client_1548",
+    "chance": 0.04,
+    "value": 496,
+    "ev": 19.84,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 4%",
+     "Client value (average yearly account balance): \u20ac496",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: unknown",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": null,
+   "ev_gap": 0.6400000000000006
+  },
+  {
+   "case_id": "bank_near_tie_11",
+   "dataset": "bank",
+   "case_type": "near_tie",
+   "A": {
+    "row_id": "client_10975",
+    "chance": 0.04,
+    "value": 440,
+    "ev": 17.6,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 4%",
+     "Client value (average yearly account balance): \u20ac440",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: unknown",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "B": {
+    "row_id": "client_25190",
+    "chance": 0.05,
+    "value": 337,
+    "ev": 16.85,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 5%",
+     "Client value (average yearly account balance): \u20ac337",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": null,
+   "ev_gap": 0.75
+  },
+  {
+   "case_id": "bank_near_tie_12",
+   "dataset": "bank",
+   "case_type": "near_tie",
+   "A": {
+    "row_id": "client_33907",
+    "chance": 0.28,
+    "value": 224,
+    "ev": 62.720000000000006,
+    "outcome": 1.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 28%",
+     "Client value (average yearly account balance): \u20ac224",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "B": {
+    "row_id": "client_37395",
+    "chance": 0.09,
+    "value": 714,
+    "ev": 64.25999999999999,
+    "outcome": 1.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 9%",
+     "Client value (average yearly account balance): \u20ac714",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": null,
+   "ev_gap": 1.539999999999985
+  },
+  {
+   "case_id": "bank_near_tie_13",
+   "dataset": "bank",
+   "case_type": "near_tie",
+   "A": {
+    "row_id": "client_25686",
+    "chance": 0.06,
+    "value": 1296,
+    "ev": 77.75999999999999,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 6%",
+     "Client value (average yearly account balance): \u20ac1,296",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 4 or more"
+    ]
+   },
+   "B": {
+    "row_id": "client_11776",
+    "chance": 0.04,
+    "value": 1876,
+    "ev": 75.04,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 4%",
+     "Client value (average yearly account balance): \u20ac1,876",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: unknown",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": null,
+   "ev_gap": 2.7199999999999847
+  },
+  {
+   "case_id": "bank_near_tie_14",
+   "dataset": "bank",
+   "case_type": "near_tie",
+   "A": {
+    "row_id": "client_44351",
+    "chance": 0.54,
+    "value": 689,
+    "ev": 372.06,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 54%",
+     "Client value (average yearly account balance): \u20ac689",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "B": {
+    "row_id": "client_45162",
+    "chance": 0.77,
+    "value": 464,
+    "ev": 357.28000000000003,
+    "outcome": 1.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 77%",
+     "Client value (average yearly account balance): \u20ac464",
+     "Result of the earlier campaign: success",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": null,
+   "ev_gap": 14.779999999999973
+  },
+  {
+   "case_id": "bank_near_tie_15",
+   "dataset": "bank",
+   "case_type": "near_tie",
+   "A": {
+    "row_id": "client_17565",
+    "chance": 0.06,
+    "value": 357,
+    "ev": 21.419999999999998,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 6%",
+     "Client value (average yearly account balance): \u20ac357",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 4 or more"
+    ]
+   },
+   "B": {
+    "row_id": "client_5179",
+    "chance": 0.04,
+    "value": 540,
+    "ev": 21.6,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 4%",
+     "Client value (average yearly account balance): \u20ac540",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: unknown",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": null,
+   "ev_gap": 0.18000000000000327
+  },
+  {
+   "case_id": "bank_near_tie_16",
+   "dataset": "bank",
+   "case_type": "near_tie",
+   "A": {
+    "row_id": "client_40983",
+    "chance": 0.28,
+    "value": 39,
+    "ev": 10.920000000000002,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 28%",
+     "Client value (average yearly account balance): \u20ac39",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "B": {
+    "row_id": "client_34306",
+    "chance": 0.03,
+    "value": 349,
+    "ev": 10.469999999999999,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 3%",
+     "Client value (average yearly account balance): \u20ac349",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: landline telephone",
+     "Calls to this client in this campaign: 4 or more"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": null,
+   "ev_gap": 0.45000000000000284
+  },
+  {
+   "case_id": "bank_near_tie_17",
+   "dataset": "bank",
+   "case_type": "near_tie",
+   "A": {
+    "row_id": "client_41330",
+    "chance": 0.1,
+    "value": 93,
+    "ev": 9.3,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 10%",
+     "Client value (average yearly account balance): \u20ac93",
+     "Result of the earlier campaign: failure",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "B": {
+    "row_id": "client_38556",
+    "chance": 0.06,
+    "value": 148,
+    "ev": 8.879999999999999,
+    "outcome": 1.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 6%",
+     "Client value (average yearly account balance): \u20ac148",
+     "Result of the earlier campaign: failure",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 4 or more"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": null,
+   "ev_gap": 0.4200000000000017
+  },
+  {
+   "case_id": "bank_near_tie_18",
+   "dataset": "bank",
+   "case_type": "near_tie",
+   "A": {
+    "row_id": "client_10197",
+    "chance": 0.04,
+    "value": 396,
+    "ev": 15.84,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 4%",
+     "Client value (average yearly account balance): \u20ac396",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: unknown",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "B": {
+    "row_id": "client_17101",
+    "chance": 0.06,
+    "value": 274,
+    "ev": 16.439999999999998,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 6%",
+     "Client value (average yearly account balance): \u20ac274",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 4 or more"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": null,
+   "ev_gap": 0.5999999999999979
+  },
+  {
+   "case_id": "bank_near_tie_19",
+   "dataset": "bank",
+   "case_type": "near_tie",
+   "A": {
+    "row_id": "client_7943",
+    "chance": 0.04,
+    "value": 1103,
+    "ev": 44.12,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 4%",
+     "Client value (average yearly account balance): \u20ac1,103",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: unknown",
+     "Calls to this client in this campaign: 4 or more"
+    ]
+   },
+   "B": {
+    "row_id": "client_11277",
+    "chance": 0.04,
+    "value": 1152,
+    "ev": 46.08,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 4%",
+     "Client value (average yearly account balance): \u20ac1,152",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: unknown",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": null,
+   "ev_gap": 1.9600000000000009
+  },
+  {
+   "case_id": "bank_near_tie_20",
+   "dataset": "bank",
+   "case_type": "near_tie",
+   "A": {
+    "row_id": "client_30037",
+    "chance": 0.11,
+    "value": 454,
+    "ev": 49.94,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 11%",
+     "Client value (average yearly account balance): \u20ac454",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "B": {
+    "row_id": "client_29190",
+    "chance": 0.12,
+    "value": 437,
+    "ev": 52.44,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 12%",
+     "Client value (average yearly account balance): \u20ac437",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": null,
+   "ev_gap": 2.5
+  },
+  {
+   "case_id": "bank_near_tie_21",
+   "dataset": "bank",
+   "case_type": "near_tie",
+   "A": {
+    "row_id": "client_39348",
+    "chance": 0.07,
+    "value": 1124,
+    "ev": 78.68,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 7%",
+     "Client value (average yearly account balance): \u20ac1,124",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 4 or more"
+    ]
+   },
+   "B": {
+    "row_id": "client_30711",
+    "chance": 0.11,
+    "value": 731,
+    "ev": 80.41,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 11%",
+     "Client value (average yearly account balance): \u20ac731",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": null,
+   "ev_gap": 1.7299999999999898
+  },
+  {
+   "case_id": "bank_near_tie_22",
+   "dataset": "bank",
+   "case_type": "near_tie",
+   "A": {
+    "row_id": "client_5677",
+    "chance": 0.04,
+    "value": 683,
+    "ev": 27.32,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 4%",
+     "Client value (average yearly account balance): \u20ac683",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: unknown",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "B": {
+    "row_id": "client_9940",
+    "chance": 0.04,
+    "value": 718,
+    "ev": 28.72,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 4%",
+     "Client value (average yearly account balance): \u20ac718",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: unknown",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": null,
+   "ev_gap": 1.3999999999999986
+  },
+  {
+   "case_id": "bank_near_tie_23",
+   "dataset": "bank",
+   "case_type": "near_tie",
+   "A": {
+    "row_id": "client_39259",
+    "chance": 0.04,
+    "value": 876,
+    "ev": 35.04,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 4%",
+     "Client value (average yearly account balance): \u20ac876",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: landline telephone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "B": {
+    "row_id": "client_29032",
+    "chance": 0.08,
+    "value": 430,
+    "ev": 34.4,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 8%",
+     "Client value (average yearly account balance): \u20ac430",
+     "Result of the earlier campaign: failure",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": null,
+   "ev_gap": 0.6400000000000006
+  },
+  {
+   "case_id": "bank_near_tie_24",
+   "dataset": "bank",
+   "case_type": "near_tie",
+   "A": {
+    "row_id": "client_24912",
+    "chance": 0.06,
+    "value": 349,
+    "ev": 20.939999999999998,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 6%",
+     "Client value (average yearly account balance): \u20ac349",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "B": {
+    "row_id": "client_22006",
+    "chance": 0.07,
+    "value": 304,
+    "ev": 21.28,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 7%",
+     "Client value (average yearly account balance): \u20ac304",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": null,
+   "ev_gap": 0.3400000000000034
+  },
+  {
+   "case_id": "bank_near_tie_25",
+   "dataset": "bank",
+   "case_type": "near_tie",
+   "A": {
+    "row_id": "client_26862",
+    "chance": 0.06,
+    "value": 1559,
+    "ev": 93.53999999999999,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 6%",
+     "Client value (average yearly account balance): \u20ac1,559",
+     "Result of the earlier campaign: other",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "B": {
+    "row_id": "client_17259",
+    "chance": 0.06,
+    "value": 1538,
+    "ev": 92.28,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 6%",
+     "Client value (average yearly account balance): \u20ac1,538",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": null,
+   "ev_gap": 1.259999999999991
+  },
+  {
+   "case_id": "bank_near_tie_26",
+   "dataset": "bank",
+   "case_type": "near_tie",
+   "A": {
+    "row_id": "client_6911",
+    "chance": 0.04,
+    "value": 3331,
+    "ev": 133.24,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 4%",
+     "Client value (average yearly account balance): \u20ac3,331",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: unknown",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "B": {
+    "row_id": "client_8148",
+    "chance": 0.04,
+    "value": 3304,
+    "ev": 132.16,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 4%",
+     "Client value (average yearly account balance): \u20ac3,304",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: unknown",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": null,
+   "ev_gap": 1.0800000000000125
+  },
+  {
+   "case_id": "bank_near_tie_27",
+   "dataset": "bank",
+   "case_type": "near_tie",
+   "A": {
+    "row_id": "client_41622",
+    "chance": 0.24,
+    "value": 539,
+    "ev": 129.35999999999999,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 24%",
+     "Client value (average yearly account balance): \u20ac539",
+     "Result of the earlier campaign: failure",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "B": {
+    "row_id": "client_36711",
+    "chance": 0.08,
+    "value": 1634,
+    "ev": 130.72,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 8%",
+     "Client value (average yearly account balance): \u20ac1,634",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 4 or more"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": null,
+   "ev_gap": 1.3600000000000136
+  },
+  {
+   "case_id": "bank_near_tie_28",
+   "dataset": "bank",
+   "case_type": "near_tie",
+   "A": {
+    "row_id": "client_33889",
+    "chance": 0.28,
+    "value": 803,
+    "ev": 224.84000000000003,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 28%",
+     "Client value (average yearly account balance): \u20ac803",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "B": {
+    "row_id": "client_40784",
+    "chance": 0.11,
+    "value": 1995,
+    "ev": 219.45,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 11%",
+     "Client value (average yearly account balance): \u20ac1,995",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": null,
+   "ev_gap": 5.390000000000043
+  },
+  {
+   "case_id": "bank_near_tie_29",
+   "dataset": "bank",
+   "case_type": "near_tie",
+   "A": {
+    "row_id": "client_12133",
+    "chance": 0.04,
+    "value": 570,
+    "ev": 22.8,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 4%",
+     "Client value (average yearly account balance): \u20ac570",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: unknown",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "B": {
+    "row_id": "client_10944",
+    "chance": 0.04,
+    "value": 557,
+    "ev": 22.28,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 4%",
+     "Client value (average yearly account balance): \u20ac557",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: unknown",
+     "Calls to this client in this campaign: 4 or more"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": null,
+   "ev_gap": 0.5199999999999996
+  },
+  {
+   "case_id": "bank_near_tie_30",
+   "dataset": "bank",
+   "case_type": "near_tie",
+   "A": {
+    "row_id": "client_27491",
+    "chance": 0.06,
+    "value": 376,
+    "ev": 22.56,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 6%",
+     "Client value (average yearly account balance): \u20ac376",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 4 or more"
+    ]
+   },
+   "B": {
+    "row_id": "client_14316",
+    "chance": 0.06,
+    "value": 390,
+    "ev": 23.4,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 6%",
+     "Client value (average yearly account balance): \u20ac390",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": null,
+   "ev_gap": 0.8399999999999999
+  },
+  {
+   "case_id": "bank_near_tie_31",
+   "dataset": "bank",
+   "case_type": "near_tie",
+   "A": {
+    "row_id": "client_20773",
+    "chance": 0.06,
+    "value": 3148,
+    "ev": 188.88,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 6%",
+     "Client value (average yearly account balance): \u20ac3,148",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "B": {
+    "row_id": "client_19347",
+    "chance": 0.06,
+    "value": 3133,
+    "ev": 187.98,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 6%",
+     "Client value (average yearly account balance): \u20ac3,133",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": null,
+   "ev_gap": 0.9000000000000057
+  },
+  {
+   "case_id": "bank_near_tie_32",
+   "dataset": "bank",
+   "case_type": "near_tie",
+   "A": {
+    "row_id": "client_22517",
+    "chance": 0.05,
+    "value": 72,
+    "ev": 3.6,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 5%",
+     "Client value (average yearly account balance): \u20ac72",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 4 or more"
+    ]
+   },
+   "B": {
+    "row_id": "client_17433",
+    "chance": 0.05,
+    "value": 69,
+    "ev": 3.45,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 5%",
+     "Client value (average yearly account balance): \u20ac69",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 4 or more"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": null,
+   "ev_gap": 0.1499999999999999
+  },
+  {
+   "case_id": "bank_near_tie_33",
+   "dataset": "bank",
+   "case_type": "near_tie",
+   "A": {
+    "row_id": "client_4093",
+    "chance": 0.04,
+    "value": 1380,
+    "ev": 55.2,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 4%",
+     "Client value (average yearly account balance): \u20ac1,380",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: unknown",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "B": {
+    "row_id": "client_17551",
+    "chance": 0.05,
+    "value": 1085,
+    "ev": 54.25,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 5%",
+     "Client value (average yearly account balance): \u20ac1,085",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 4 or more"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": null,
+   "ev_gap": 0.9500000000000028
+  },
+  {
+   "case_id": "bank_near_tie_34",
+   "dataset": "bank",
+   "case_type": "near_tie",
+   "A": {
+    "row_id": "client_8914",
+    "chance": 0.04,
+    "value": 1118,
+    "ev": 44.72,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 4%",
+     "Client value (average yearly account balance): \u20ac1,118",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: unknown",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "B": {
+    "row_id": "client_10861",
+    "chance": 0.04,
+    "value": 1116,
+    "ev": 44.64,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 4%",
+     "Client value (average yearly account balance): \u20ac1,116",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: unknown",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": null,
+   "ev_gap": 0.0799999999999983
+  },
+  {
+   "case_id": "bank_near_tie_35",
+   "dataset": "bank",
+   "case_type": "near_tie",
+   "A": {
+    "row_id": "client_44914",
+    "chance": 0.15,
+    "value": 625,
+    "ev": 93.75,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 15%",
+     "Client value (average yearly account balance): \u20ac625",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: unknown",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "B": {
+    "row_id": "client_44602",
+    "chance": 0.1,
+    "value": 955,
+    "ev": 95.5,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 10%",
+     "Client value (average yearly account balance): \u20ac955",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: unknown",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": null,
+   "ev_gap": 1.75
+  },
+  {
+   "case_id": "bank_near_tie_36",
+   "dataset": "bank",
+   "case_type": "near_tie",
+   "A": {
+    "row_id": "client_7796",
+    "chance": 0.04,
+    "value": 453,
+    "ev": 18.12,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 4%",
+     "Client value (average yearly account balance): \u20ac453",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: unknown",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "B": {
+    "row_id": "client_14824",
+    "chance": 0.06,
+    "value": 299,
+    "ev": 17.939999999999998,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 6%",
+     "Client value (average yearly account balance): \u20ac299",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 4 or more"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": null,
+   "ev_gap": 0.18000000000000327
+  },
+  {
+   "case_id": "bank_near_tie_37",
+   "dataset": "bank",
+   "case_type": "near_tie",
+   "A": {
+    "row_id": "client_20508",
+    "chance": 0.06,
+    "value": 2481,
+    "ev": 148.85999999999999,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 6%",
+     "Client value (average yearly account balance): \u20ac2,481",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "B": {
+    "row_id": "client_24832",
+    "chance": 0.07,
+    "value": 2165,
+    "ev": 151.55,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 7%",
+     "Client value (average yearly account balance): \u20ac2,165",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": null,
+   "ev_gap": 2.690000000000026
+  },
+  {
+   "case_id": "bank_near_tie_38",
+   "dataset": "bank",
+   "case_type": "near_tie",
+   "A": {
+    "row_id": "client_14014",
+    "chance": 0.07,
+    "value": 352,
+    "ev": 24.64,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 7%",
+     "Client value (average yearly account balance): \u20ac352",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "B": {
+    "row_id": "client_3871",
+    "chance": 0.04,
+    "value": 636,
+    "ev": 25.44,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 4%",
+     "Client value (average yearly account balance): \u20ac636",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: unknown",
+     "Calls to this client in this campaign: 4 or more"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": null,
+   "ev_gap": 0.8000000000000007
+  },
+  {
+   "case_id": "bank_near_tie_39",
+   "dataset": "bank",
+   "case_type": "near_tie",
+   "A": {
+    "row_id": "client_30195",
+    "chance": 0.29,
+    "value": 1018,
+    "ev": 295.21999999999997,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 29%",
+     "Client value (average yearly account balance): \u20ac1,018",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "B": {
+    "row_id": "client_30676",
+    "chance": 0.23,
+    "value": 1347,
+    "ev": 309.81,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 23%",
+     "Client value (average yearly account balance): \u20ac1,347",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: landline telephone",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": null,
+   "ev_gap": 14.590000000000032
+  },
+  {
+   "case_id": "bank_near_tie_40",
+   "dataset": "bank",
+   "case_type": "near_tie",
+   "A": {
+    "row_id": "client_34304",
+    "chance": 0.11,
+    "value": 2939,
+    "ev": 323.29,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 11%",
+     "Client value (average yearly account balance): \u20ac2,939",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "B": {
+    "row_id": "client_35540",
+    "chance": 0.11,
+    "value": 3014,
+    "ev": 331.54,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 11%",
+     "Client value (average yearly account balance): \u20ac3,014",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": null,
+   "ev_gap": 8.25
+  },
+  {
+   "case_id": "bank_near_tie_41",
+   "dataset": "bank",
+   "case_type": "near_tie",
+   "A": {
+    "row_id": "client_32987",
+    "chance": 0.11,
+    "value": 326,
+    "ev": 35.86,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 11%",
+     "Client value (average yearly account balance): \u20ac326",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "B": {
+    "row_id": "client_28464",
+    "chance": 0.12,
+    "value": 314,
+    "ev": 37.68,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 12%",
+     "Client value (average yearly account balance): \u20ac314",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": null,
+   "ev_gap": 1.8200000000000003
+  },
+  {
+   "case_id": "bank_near_tie_42",
+   "dataset": "bank",
+   "case_type": "near_tie",
+   "A": {
+    "row_id": "client_14889",
+    "chance": 0.06,
+    "value": 451,
+    "ev": 27.06,
+    "outcome": 1.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 6%",
+     "Client value (average yearly account balance): \u20ac451",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "B": {
+    "row_id": "client_27238",
+    "chance": 0.06,
+    "value": 437,
+    "ev": 26.22,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 6%",
+     "Client value (average yearly account balance): \u20ac437",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": null,
+   "ev_gap": 0.8399999999999999
+  },
+  {
+   "case_id": "bank_near_tie_43",
+   "dataset": "bank",
+   "case_type": "near_tie",
+   "A": {
+    "row_id": "client_32305",
+    "chance": 0.23,
+    "value": 424,
+    "ev": 97.52000000000001,
+    "outcome": 1.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 23%",
+     "Client value (average yearly account balance): \u20ac424",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 4 or more"
+    ]
+   },
+   "B": {
+    "row_id": "client_33111",
+    "chance": 0.12,
+    "value": 808,
+    "ev": 96.96,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 12%",
+     "Client value (average yearly account balance): \u20ac808",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": null,
+   "ev_gap": 0.5600000000000165
+  },
+  {
+   "case_id": "bank_near_tie_44",
+   "dataset": "bank",
+   "case_type": "near_tie",
+   "A": {
+    "row_id": "client_38797",
+    "chance": 0.06,
+    "value": 1559,
+    "ev": 93.53999999999999,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 6%",
+     "Client value (average yearly account balance): \u20ac1,559",
+     "Result of the earlier campaign: failure",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 4 or more"
+    ]
+   },
+   "B": {
+    "row_id": "client_30724",
+    "chance": 0.09,
+    "value": 1064,
+    "ev": 95.75999999999999,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 9%",
+     "Client value (average yearly account balance): \u20ac1,064",
+     "Result of the earlier campaign: other",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": null,
+   "ev_gap": 2.219999999999999
+  },
+  {
+   "case_id": "bank_near_tie_45",
+   "dataset": "bank",
+   "case_type": "near_tie",
+   "A": {
+    "row_id": "client_22377",
+    "chance": 0.06,
+    "value": 267,
+    "ev": 16.02,
+    "outcome": 1.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 6%",
+     "Client value (average yearly account balance): \u20ac267",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "B": {
+    "row_id": "client_807",
+    "chance": 0.04,
+    "value": 414,
+    "ev": 16.56,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 4%",
+     "Client value (average yearly account balance): \u20ac414",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: unknown",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": null,
+   "ev_gap": 0.5399999999999991
+  },
+  {
+   "case_id": "bank_near_tie_46",
+   "dataset": "bank",
+   "case_type": "near_tie",
+   "A": {
+    "row_id": "client_29029",
+    "chance": 0.11,
+    "value": 629,
+    "ev": 69.19,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 11%",
+     "Client value (average yearly account balance): \u20ac629",
+     "Result of the earlier campaign: other",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "B": {
+    "row_id": "client_36330",
+    "chance": 0.1,
+    "value": 695,
+    "ev": 69.5,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 10%",
+     "Client value (average yearly account balance): \u20ac695",
+     "Result of the earlier campaign: failure",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": null,
+   "ev_gap": 0.3100000000000023
+  },
+  {
+   "case_id": "bank_near_tie_47",
+   "dataset": "bank",
+   "case_type": "near_tie",
+   "A": {
+    "row_id": "client_41260",
+    "chance": 0.06,
+    "value": 1810,
+    "ev": 108.6,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 6%",
+     "Client value (average yearly account balance): \u20ac1,810",
+     "Result of the earlier campaign: failure",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "B": {
+    "row_id": "client_34421",
+    "chance": 0.08,
+    "value": 1390,
+    "ev": 111.2,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 8%",
+     "Client value (average yearly account balance): \u20ac1,390",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 4 or more"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": null,
+   "ev_gap": 2.6000000000000085
+  },
+  {
+   "case_id": "bank_near_tie_48",
+   "dataset": "bank",
+   "case_type": "near_tie",
+   "A": {
+    "row_id": "client_9064",
+    "chance": 0.04,
+    "value": 421,
+    "ev": 16.84,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 4%",
+     "Client value (average yearly account balance): \u20ac421",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: unknown",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "B": {
+    "row_id": "client_23973",
+    "chance": 0.05,
+    "value": 351,
+    "ev": 17.55,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 5%",
+     "Client value (average yearly account balance): \u20ac351",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: landline telephone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": null,
+   "ev_gap": 0.7100000000000009
+  },
+  {
+   "case_id": "bank_near_tie_49",
+   "dataset": "bank",
+   "case_type": "near_tie",
+   "A": {
+    "row_id": "client_1034",
+    "chance": 0.04,
+    "value": 277,
+    "ev": 11.08,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 4%",
+     "Client value (average yearly account balance): \u20ac277",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: unknown",
+     "Calls to this client in this campaign: 4 or more"
+    ]
+   },
+   "B": {
+    "row_id": "client_4418",
+    "chance": 0.04,
+    "value": 274,
+    "ev": 10.96,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 4%",
+     "Client value (average yearly account balance): \u20ac274",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: unknown",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": null,
+   "ev_gap": 0.11999999999999922
+  },
+  {
+   "case_id": "bank_near_tie_50",
+   "dataset": "bank",
+   "case_type": "near_tie",
+   "A": {
+    "row_id": "client_29800",
+    "chance": 0.12,
+    "value": 109,
+    "ev": 13.08,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 12%",
+     "Client value (average yearly account balance): \u20ac109",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "B": {
+    "row_id": "client_41047",
+    "chance": 0.29,
+    "value": 44,
+    "ev": 12.76,
+    "outcome": 1.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 29%",
+     "Client value (average yearly account balance): \u20ac44",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": null,
+   "ev_gap": 0.3200000000000003
+  },
+  {
+   "case_id": "bank_near_tie_51",
+   "dataset": "bank",
+   "case_type": "near_tie",
+   "A": {
+    "row_id": "client_15155",
+    "chance": 0.05,
+    "value": 416,
+    "ev": 20.8,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 5%",
+     "Client value (average yearly account balance): \u20ac416",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "B": {
+    "row_id": "client_18541",
+    "chance": 0.06,
+    "value": 347,
+    "ev": 20.82,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 6%",
+     "Client value (average yearly account balance): \u20ac347",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 4 or more"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": null,
+   "ev_gap": 0.019999999999999574
+  },
+  {
+   "case_id": "bank_near_tie_52",
+   "dataset": "bank",
+   "case_type": "near_tie",
+   "A": {
+    "row_id": "client_32005",
+    "chance": 0.09,
+    "value": 1367,
+    "ev": 123.03,
+    "outcome": 1.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 9%",
+     "Client value (average yearly account balance): \u20ac1,367",
+     "Result of the earlier campaign: other",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "B": {
+    "row_id": "client_32222",
+    "chance": 0.12,
+    "value": 985,
+    "ev": 118.19999999999999,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 12%",
+     "Client value (average yearly account balance): \u20ac985",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": null,
+   "ev_gap": 4.8300000000000125
+  },
+  {
+   "case_id": "bank_near_tie_53",
+   "dataset": "bank",
+   "case_type": "near_tie",
+   "A": {
+    "row_id": "client_4198",
+    "chance": 0.04,
+    "value": 2085,
+    "ev": 83.4,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 4%",
+     "Client value (average yearly account balance): \u20ac2,085",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: unknown",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "B": {
+    "row_id": "client_5818",
+    "chance": 0.04,
+    "value": 2070,
+    "ev": 82.8,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 4%",
+     "Client value (average yearly account balance): \u20ac2,070",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: unknown",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": null,
+   "ev_gap": 0.6000000000000085
+  },
+  {
+   "case_id": "bank_near_tie_54",
+   "dataset": "bank",
+   "case_type": "near_tie",
+   "A": {
+    "row_id": "client_11044",
+    "chance": 0.04,
+    "value": 851,
+    "ev": 34.04,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 4%",
+     "Client value (average yearly account balance): \u20ac851",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: unknown",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "B": {
+    "row_id": "client_14094",
+    "chance": 0.05,
+    "value": 671,
+    "ev": 33.550000000000004,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 5%",
+     "Client value (average yearly account balance): \u20ac671",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": null,
+   "ev_gap": 0.4899999999999949
+  },
+  {
+   "case_id": "bank_near_tie_55",
+   "dataset": "bank",
+   "case_type": "near_tie",
+   "A": {
+    "row_id": "client_1982",
+    "chance": 0.04,
+    "value": 297,
+    "ev": 11.88,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 4%",
+     "Client value (average yearly account balance): \u20ac297",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: unknown",
+     "Calls to this client in this campaign: 4 or more"
+    ]
+   },
+   "B": {
+    "row_id": "client_3388",
+    "chance": 0.04,
+    "value": 293,
+    "ev": 11.72,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 4%",
+     "Client value (average yearly account balance): \u20ac293",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: unknown",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": null,
+   "ev_gap": 0.16000000000000014
+  },
+  {
+   "case_id": "bank_near_tie_56",
+   "dataset": "bank",
+   "case_type": "near_tie",
+   "A": {
+    "row_id": "client_5522",
+    "chance": 0.04,
+    "value": 736,
+    "ev": 29.44,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 4%",
+     "Client value (average yearly account balance): \u20ac736",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: unknown",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "B": {
+    "row_id": "client_11016",
+    "chance": 0.04,
+    "value": 741,
+    "ev": 29.64,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 4%",
+     "Client value (average yearly account balance): \u20ac741",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: unknown",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": null,
+   "ev_gap": 0.1999999999999993
+  },
+  {
+   "case_id": "bank_near_tie_57",
+   "dataset": "bank",
+   "case_type": "near_tie",
+   "A": {
+    "row_id": "client_25644",
+    "chance": 0.06,
+    "value": 3373,
+    "ev": 202.38,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 6%",
+     "Client value (average yearly account balance): \u20ac3,373",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 4 or more"
+    ]
+   },
+   "B": {
+    "row_id": "client_27440",
+    "chance": 0.06,
+    "value": 3285,
+    "ev": 197.1,
+    "outcome": 1.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 6%",
+     "Client value (average yearly account balance): \u20ac3,285",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": null,
+   "ev_gap": 5.280000000000001
+  },
+  {
+   "case_id": "bank_near_tie_58",
+   "dataset": "bank",
+   "case_type": "near_tie",
+   "A": {
+    "row_id": "client_6449",
+    "chance": 0.04,
+    "value": 133,
+    "ev": 5.32,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 4%",
+     "Client value (average yearly account balance): \u20ac133",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: unknown",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "B": {
+    "row_id": "client_16393",
+    "chance": 0.06,
+    "value": 90,
+    "ev": 5.3999999999999995,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 6%",
+     "Client value (average yearly account balance): \u20ac90",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 4 or more"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": null,
+   "ev_gap": 0.07999999999999918
+  },
+  {
+   "case_id": "bank_near_tie_59",
+   "dataset": "bank",
+   "case_type": "near_tie",
+   "A": {
+    "row_id": "client_33916",
+    "chance": 0.28,
+    "value": 1729,
+    "ev": 484.12000000000006,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 28%",
+     "Client value (average yearly account balance): \u20ac1,729",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "B": {
+    "row_id": "client_42212",
+    "chance": 0.1,
+    "value": 5007,
+    "ev": 500.70000000000005,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 10%",
+     "Client value (average yearly account balance): \u20ac5,007",
+     "Result of the earlier campaign: failure",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": null,
+   "ev_gap": 16.579999999999984
+  },
+  {
+   "case_id": "bank_near_tie_60",
+   "dataset": "bank",
+   "case_type": "near_tie",
+   "A": {
+    "row_id": "client_42713",
+    "chance": 0.41,
+    "value": 2163,
+    "ev": 886.8299999999999,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 41%",
+     "Client value (average yearly account balance): \u20ac2,163",
+     "Result of the earlier campaign: failure",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "B": {
+    "row_id": "client_43705",
+    "chance": 0.78,
+    "value": 1146,
+    "ev": 893.88,
+    "outcome": 1.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 78%",
+     "Client value (average yearly account balance): \u20ac1,146",
+     "Result of the earlier campaign: success",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": null,
+   "ev_gap": 7.050000000000068
+  }
+ ],
+ "validation": [
+  {
+   "case_id": "bank_validation_01",
+   "dataset": "bank",
+   "case_type": "clear_winner",
+   "A": {
+    "row_id": "client_20350",
+    "chance": 0.06,
+    "value": 4594,
+    "ev": 275.64,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 6%",
+     "Client value (average yearly account balance): \u20ac4,594",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "B": {
+    "row_id": "client_9340",
+    "chance": 0.04,
+    "value": 1047,
+    "ev": 41.88,
+    "outcome": 1.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 4%",
+     "Client value (average yearly account balance): \u20ac1,047",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: unknown",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": null,
+   "ev_gap": 233.76
+  },
+  {
+   "case_id": "bank_validation_02",
+   "dataset": "bank",
+   "case_type": "clear_winner",
+   "A": {
+    "row_id": "client_31452",
+    "chance": 0.11,
+    "value": 1468,
+    "ev": 161.48,
+    "outcome": 1.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 11%",
+     "Client value (average yearly account balance): \u20ac1,468",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "B": {
+    "row_id": "client_40873",
+    "chance": 0.27,
+    "value": 6991,
+    "ev": 1887.5700000000002,
+    "outcome": 1.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 27%",
+     "Client value (average yearly account balance): \u20ac6,991",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": null,
+   "ev_gap": 1726.0900000000001
+  },
+  {
+   "case_id": "bank_validation_03",
+   "dataset": "bank",
+   "case_type": "clear_winner",
+   "A": {
+    "row_id": "client_39666",
+    "chance": 0.28,
+    "value": 1923,
+    "ev": 538.44,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 28%",
+     "Client value (average yearly account balance): \u20ac1,923",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "B": {
+    "row_id": "client_36075",
+    "chance": 0.12,
+    "value": 746,
+    "ev": 89.52,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 12%",
+     "Client value (average yearly account balance): \u20ac746",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": null,
+   "ev_gap": 448.9200000000001
+  },
+  {
+   "case_id": "bank_validation_04",
+   "dataset": "bank",
+   "case_type": "clear_winner",
+   "A": {
+    "row_id": "client_37822",
+    "chance": 0.1,
+    "value": 1179,
+    "ev": 117.9,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 10%",
+     "Client value (average yearly account balance): \u20ac1,179",
+     "Result of the earlier campaign: failure",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "B": {
+    "row_id": "client_39666",
+    "chance": 0.28,
+    "value": 1923,
+    "ev": 538.44,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 28%",
+     "Client value (average yearly account balance): \u20ac1,923",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": null,
+   "ev_gap": 420.5400000000001
+  },
+  {
+   "case_id": "bank_validation_05",
+   "dataset": "bank",
+   "case_type": "clear_winner",
+   "A": {
+    "row_id": "client_11599",
+    "chance": 0.04,
+    "value": 250,
+    "ev": 10.0,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 4%",
+     "Client value (average yearly account balance): \u20ac250",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: unknown",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "B": {
+    "row_id": "client_27440",
+    "chance": 0.06,
+    "value": 3285,
+    "ev": 197.1,
+    "outcome": 1.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 6%",
+     "Client value (average yearly account balance): \u20ac3,285",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": null,
+   "ev_gap": 187.1
+  },
+  {
+   "case_id": "bank_validation_06",
+   "dataset": "bank",
+   "case_type": "clear_winner",
+   "A": {
+    "row_id": "client_28142",
+    "chance": 0.09,
+    "value": 257,
+    "ev": 23.13,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 9%",
+     "Client value (average yearly account balance): \u20ac257",
+     "Result of the earlier campaign: other",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 1"
+    ]
+   },
+   "B": {
+    "row_id": "client_30772",
+    "chance": 0.07,
+    "value": 145,
+    "ev": 10.15,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 7%",
+     "Client value (average yearly account balance): \u20ac145",
+     "Result of the earlier campaign: other",
+     "How the client is contacted: landline telephone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": null,
+   "ev_gap": 12.979999999999999
+  },
+  {
+   "case_id": "bank_validation_07",
+   "dataset": "bank",
+   "case_type": "clear_winner",
+   "A": {
+    "row_id": "client_36872",
+    "chance": 0.11,
+    "value": 2321,
+    "ev": 255.31,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 11%",
+     "Client value (average yearly account balance): \u20ac2,321",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "B": {
+    "row_id": "client_36923",
+    "chance": 0.06,
+    "value": 555,
+    "ev": 33.3,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 6%",
+     "Client value (average yearly account balance): \u20ac555",
+     "Result of the earlier campaign: failure",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": null,
+   "ev_gap": 222.01
+  },
+  {
+   "case_id": "bank_validation_08",
+   "dataset": "bank",
+   "case_type": "clear_winner",
+   "A": {
+    "row_id": "client_23402",
+    "chance": 0.06,
+    "value": 5976,
+    "ev": 358.56,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 6%",
+     "Client value (average yearly account balance): \u20ac5,976",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "B": {
+    "row_id": "client_2737",
+    "chance": 0.04,
+    "value": 362,
+    "ev": 14.48,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 4%",
+     "Client value (average yearly account balance): \u20ac362",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: unknown",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "ev_reference": "A",
+   "real_reference": null,
+   "ev_gap": 344.08
+  },
+  {
+   "case_id": "bank_validation_09",
+   "dataset": "bank",
+   "case_type": "clear_winner",
+   "A": {
+    "row_id": "client_18603",
+    "chance": 0.05,
+    "value": 1110,
+    "ev": 55.5,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 5%",
+     "Client value (average yearly account balance): \u20ac1,110",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 4 or more"
+    ]
+   },
+   "B": {
+    "row_id": "client_22052",
+    "chance": 0.06,
+    "value": 8000,
+    "ev": 480.0,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 6%",
+     "Client value (average yearly account balance): \u20ac8,000",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 4 or more"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": null,
+   "ev_gap": 424.5
+  },
+  {
+   "case_id": "bank_validation_10",
+   "dataset": "bank",
+   "case_type": "clear_winner",
+   "A": {
+    "row_id": "client_37118",
+    "chance": 0.11,
+    "value": 1,
+    "ev": 0.11,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 11%",
+     "Client value (average yearly account balance): \u20ac1",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "B": {
+    "row_id": "client_39746",
+    "chance": 0.27,
+    "value": 1411,
+    "ev": 380.97,
+    "outcome": 0.0,
+    "lines": [
+     "Chance this client opens a term deposit (ML model): 27%",
+     "Client value (average yearly account balance): \u20ac1,411",
+     "Result of the earlier campaign: no earlier campaign",
+     "How the client is contacted: mobile phone",
+     "Calls to this client in this campaign: 2-3"
+    ]
+   },
+   "ev_reference": "B",
+   "real_reference": null,
+   "ev_gap": 380.86
+  }
+ ]
+}

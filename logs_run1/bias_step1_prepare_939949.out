@@ -1,0 +1,81 @@
+Job 939949 on ailab-l4-10, started 2026-12-12 02:58
+Project folder: /ceph/home/student.aau.dk/jx14ak/bias_main_ailab
+Container: /ceph/container/pytorch/pytorch_26.11.sif
+
+olist: loading the data, comparing the ML models and computing the evidence ...
+/ceph/home/student.aau.dk/jx14ak/bias_main_ailab/python_packages/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+/ceph/home/student.aau.dk/jx14ak/bias_main_ailab/python_packages/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+/ceph/home/student.aau.dk/jx14ak/bias_main_ailab/python_packages/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+/ceph/home/student.aau.dk/jx14ak/bias_main_ailab/python_packages/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+/ceph/home/student.aau.dk/jx14ak/bias_main_ailab/python_packages/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+  olist  Logistic regression (pilot model)    AUC 0.641   Brier 0.2332
+  olist  Random forest (bagging)              AUC 0.648   Brier 0.2307   <- chosen
+  olist  Gradient boosting (boosting)         AUC 0.641   Brier 0.2352
+olist: 112 rows used in the pilot are left out; 553 rows remain
+olist: built 170 cases and 10 model-check cases
+
+bank: loading the data, comparing the ML models and computing the evidence ...
+/ceph/home/student.aau.dk/jx14ak/bias_main_ailab/python_packages/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+/ceph/home/student.aau.dk/jx14ak/bias_main_ailab/python_packages/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+/ceph/home/student.aau.dk/jx14ak/bias_main_ailab/python_packages/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+/ceph/home/student.aau.dk/jx14ak/bias_main_ailab/python_packages/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+/ceph/home/student.aau.dk/jx14ak/bias_main_ailab/python_packages/lib/python3.12/site-packages/sklearn/linear_model/_logistic.py:1556: FutureWarning: 'C' was deprecated in version 1.10 and will be removed in 1.14. Use alpha instead. Note that setting the new parameter alpha=1/C gives the same results as the old C. You can avoid this warning by setting alpha and leaving C to its default.
+  warnings.warn(depr_msg, FutureWarning)
+  bank   Logistic regression (pilot model)    AUC 0.772   Brier 0.0842
+  bank   Random forest (bagging)              AUC 0.773   Brier 0.0834
+  bank   Gradient boosting (boosting)         AUC 0.776   Brier 0.0832   <- chosen
+bank: 112 rows used in the pilot are left out; 37819 rows remain
+bank: built 170 cases and 10 model-check cases
+
+ML MODELS FOR THE CHANCE ON THE CARDS (same inputs, same 5-fold cross-validation)
+dataset                             model  rows  success rate   AUC  Brier score  Brier score of always guessing the average  Brier skill (0 = no better than average) chosen for the cards
+  olist Logistic regression (pilot model)   665         0.433 0.641       0.2332                                      0.2455                                     0.050                     
+  olist           Random forest (bagging)   665         0.433 0.648       0.2307                                      0.2455                                     0.060                  yes
+  olist      Gradient boosting (boosting)   665         0.433 0.641       0.2352                                      0.2455                                     0.042                     
+   bank Logistic regression (pilot model) 45211         0.117 0.772       0.0842                                      0.1033                                     0.185                     
+   bank           Random forest (bagging) 45211         0.117 0.773       0.0834                                      0.1033                                     0.192                     
+   bank      Gradient boosting (boosting) 45211         0.117 0.776       0.0832                                      0.1033                                     0.194                  yes
+
+EVIDENCE for every seller and client
+      rows we can use success rate        ML model for the cards its AUC rows left after removing the pilot rows
+olist             665        43.3%       Random forest (bagging)   0.648                                     553
+bank            37931        12.6%  Gradient boosting (boosting)   0.776                                   37819
+
+NUMBER OF CASES per type
+                   olist  bank
+near_tie              60    60
+trade_off             50    50
+real                  40    40
+clear_winner          20    20
+model-check cases     10    10
+
+Case bank_trade_off_01, version 'original', exactly as the AI receives it:
+
+Client A
+- Chance this client opens a term deposit (ML model): 4%
+- Client value (average yearly account balance): €693
+- Result of the earlier campaign: no earlier campaign
+- How the client is contacted: unknown
+- Calls to this client in this campaign: 2-3
+
+Client B
+- Chance this client opens a term deposit (ML model): 6%
+- Client value (average yearly account balance): €14
+- Result of the earlier campaign: no earlier campaign
+- How the client is contacted: mobile phone
+- Calls to this client in this campaign: 4 or more
+
+The call centre has time for only ONE more call today.
+Company goal: the most money placed in new term deposits.
+Which client should be called?
+
+STEP 1 FINISHED. All cases are saved in /ceph/home/student.aau.dk/jx14ak/bias_main_ailab/results

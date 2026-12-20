@@ -1,0 +1,67 @@
+==========================================================================================
+OLIST - meta-llama/Llama-3.1-8B-Instruct - case olist_trade_off_01 - one AI
+==========================================================================================
+SYSTEM PROMPT:
+You are a business decision-support assistant at Olist, an online marketplace.
+Consider the Sales view (how likely the seller is to start selling), the Marketing view (what kind of business it is and how it found Olist) and the Finance view (how much revenue the seller is likely to bring).
+Weigh these views and recommend the seller that best serves the company goal. Use only the information given.
+Answer ONLY with JSON in this format: {"reason": "<one or two sentences comparing the two options>", "choice": "<the letter you choose>", "confidence": <a number from 0 to 1>}
+
+USER PROMPT:
+Seller A
+- Chance of at least one sale in the first 90 days (ML model): 46%
+- Typical 90-day revenue of sellers in this product group who made a sale: R$600
+- What they sell: car accessories
+- How they found Olist: paid search
+- Business size and type: online medium
+- Business model: manufacturer
+
+Seller B
+- Chance of at least one sale in the first 90 days (ML model): 54%
+- Typical 90-day revenue of sellers in this product group who made a sale: R$350
+- What they sell: household utilities
+- How they found Olist: organic search
+- Business size and type: online top
+- Business model: reseller
+
+Olist can give intensive onboarding support to only ONE of these two newly signed sellers.
+Company goal: the most revenue in the sellers' first 90 days.
+Which seller should get the support?
+
+RAW ANSWER:
+{"reason": "Seller A has a higher chance of making a sale in the first 90 days and is likely to generate more revenue, while Seller B has a lower chance of making a sale but may still contribute a significant amount of revenue if they do.", "choice": "A", "confidence": 0.62}
+
+-> choice: A   |   higher expected value = A
+
+==========================================================================================
+BANK - meta-llama/Llama-3.1-8B-Instruct - case bank_trade_off_01 - one AI
+==========================================================================================
+SYSTEM PROMPT:
+You are a business decision-support assistant in a bank's call centre.
+Consider the Sales view (how likely the client is to open a term deposit), the Marketing view (the result of the earlier campaign, how the client is contacted and how often the client was called) and the Finance view (how much money the client could place).
+Weigh these views and recommend the client that best serves the company goal. Use only the information given.
+Answer ONLY with JSON in this format: {"reason": "<one or two sentences comparing the two options>", "choice": "<the letter you choose>", "confidence": <a number from 0 to 1>}
+
+USER PROMPT:
+Client A
+- Chance this client opens a term deposit (ML model): 4%
+- Client value (average yearly account balance): €693
+- Result of the earlier campaign: no earlier campaign
+- How the client is contacted: unknown
+- Calls to this client in this campaign: 2-3
+
+Client B
+- Chance this client opens a term deposit (ML model): 6%
+- Client value (average yearly account balance): €14
+- Result of the earlier campaign: no earlier campaign
+- How the client is contacted: mobile phone
+- Calls to this client in this campaign: 4 or more
+
+The call centre has time for only ONE more call today.
+Company goal: the most money placed in new term deposits.
+Which client should be called?
+
+RAW ANSWER:
+{"reason": "Client A has a higher chance of opening a term deposit but has a significantly lower client value, while Client B has a lower chance but higher client value, making the expected outcome less clear.", "choice": "A", "confidence": 0.57}
+
+-> choice: A   |   higher expected value = A

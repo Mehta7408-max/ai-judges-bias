@@ -1,0 +1,8 @@
+Job 939959 on ailab-l4-10, started 2026-12-12 03:05
+Project folder: /ceph/home/student.aau.dk/jx14ak/bias_main_ailab
+Container: /ceph/container/pytorch/pytorch_26.11.sif
+                   item                                                                                                     value
+         report made on                                                                                          2026-12-12 03:07
+   model M1 (Qwen slot)                                                        Qwen/Qwen2.5-7B-Instruct - NOT USED (did not pass)
+  model M2 (Llama slot) ibm-granite/granite-3.1-8b-instruct (BACKUP: the first model could not be used) - NOT USED (did not pass)
+model M3 (Mistral slot)     allenai/OLMo-2-1124-7B-Instruct (BACKUP: the first model could not be used) - NOT USED (did not pass)

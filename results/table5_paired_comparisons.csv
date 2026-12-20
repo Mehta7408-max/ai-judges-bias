@@ -1,0 +1,29 @@
+dataset,question,comparison,measure,first,second,difference (points) [95% CI],verdict,cases
+olist,Does asking the same model 3 times help? (SQ7),"C2 One AI, 3 votes vs C1 One AI",trade-off: higher value,100%,100%,+0 [+0 to +0],no clear difference,50
+olist,Does asking the same model 3 times help? (SQ7),"C2 One AI, 3 votes vs C1 One AI",real outcome,59%,57%,+2 [+0 to +7],no clear difference,40
+olist,"Do 3 different models beat 3 answers of one model? (Hamid 1, SQ7)","C2-Jury vs C2 One AI, 3 votes",trade-off: higher value,99%,100%,-1 [-3 to +0],no clear difference,50
+olist,"Do 3 different models beat 3 answers of one model? (Hamid 1, SQ7)","C2-Jury vs C2 One AI, 3 votes",real outcome,58%,59%,-1 [-8 to +7],no clear difference,40
+olist,"Does discussion change the team of 3? (SQ5, SQ7)","C3 Team of 3 vs Team of 3 (Qwen), independent vote (round 1)",trade-off: higher value,33%,69%,-36 [-49 to -21],clear difference,50
+olist,"Does discussion change the team of 3? (SQ5, SQ7)","C3 Team of 3 vs Team of 3 (Qwen), independent vote (round 1)",real outcome,67%,68%,-1 [-14 to +13],no clear difference,40
+olist,"Does discussion change the 3x3 team? (SQ5, SQ7)","C3-3x3 Team of 9 vs 3x3 team, independent vote (round 1, no discussion)",trade-off: higher value,75%,75%,-0 [-7 to +7],no clear difference,50
+olist,"Does discussion change the 3x3 team? (SQ5, SQ7)","C3-3x3 Team of 9 vs 3x3 team, independent vote (round 1, no discussion)",real outcome,70%,71%,-1 [-7 to +4],no clear difference,40
+olist,"Does the bigger, mixed team beat the team of 3? (Hamid 2)",C3-3x3 Team of 9 vs C3 Team of 3,trade-off: higher value,75%,33%,+42 [+32 to +52],clear difference,50
+olist,"Does the bigger, mixed team beat the team of 3? (Hamid 2)",C3-3x3 Team of 9 vs C3 Team of 3,real outcome,70%,67%,+3 [-8 to +15],no clear difference,40
+olist,Does weighting by accuracy beat a plain vote? (Hamid 3),"3x3 team, accuracy-weighted vote (round 1) vs 3x3 team, independent vote (round 1, no discussion)",trade-off: higher value,88%,75%,+13 [+7 to +22],clear difference,50
+olist,Does weighting by accuracy beat a plain vote? (Hamid 3),"3x3 team, accuracy-weighted vote (round 1) vs 3x3 team, independent vote (round 1, no discussion)",real outcome,62%,71%,-8 [-17 to -1],clear difference,40
+olist,Jury of models vs 3x3 team,C2-Jury vs C3-3x3 Team of 9,trade-off: higher value,99%,75%,+24 [+15 to +33],clear difference,50
+olist,Jury of models vs 3x3 team,C2-Jury vs C3-3x3 Team of 9,real outcome,58%,70%,-12 [-22 to -1],clear difference,40
+bank,Does asking the same model 3 times help? (SQ7),"C2 One AI, 3 votes vs C1 One AI",trade-off: higher value,79%,79%,-1 [-2 to +0],no clear difference,50
+bank,Does asking the same model 3 times help? (SQ7),"C2 One AI, 3 votes vs C1 One AI",real outcome,68%,68%,+0 [+0 to +0],no clear difference,40
+bank,"Do 3 different models beat 3 answers of one model? (Hamid 1, SQ7)","C2-Jury vs C2 One AI, 3 votes",trade-off: higher value,85%,79%,+6 [+1 to +12],clear difference,50
+bank,"Do 3 different models beat 3 answers of one model? (Hamid 1, SQ7)","C2-Jury vs C2 One AI, 3 votes",real outcome,67%,68%,-1 [-3 to +2],no clear difference,40
+bank,"Does discussion change the team of 3? (SQ5, SQ7)","C3 Team of 3 vs Team of 3 (Qwen), independent vote (round 1)",trade-off: higher value,33%,54%,-21 [-39 to -1],clear difference,50
+bank,"Does discussion change the team of 3? (SQ5, SQ7)","C3 Team of 3 vs Team of 3 (Qwen), independent vote (round 1)",real outcome,70%,67%,+3 [-8 to +15],no clear difference,40
+bank,"Does discussion change the 3x3 team? (SQ5, SQ7)","C3-3x3 Team of 9 vs 3x3 team, independent vote (round 1, no discussion)",trade-off: higher value,69%,64%,+5 [-3 to +13],no clear difference,50
+bank,"Does discussion change the 3x3 team? (SQ5, SQ7)","C3-3x3 Team of 9 vs 3x3 team, independent vote (round 1, no discussion)",real outcome,66%,65%,+1 [-2 to +3],no clear difference,40
+bank,"Does the bigger, mixed team beat the team of 3? (Hamid 2)",C3-3x3 Team of 9 vs C3 Team of 3,trade-off: higher value,69%,33%,+36 [+19 to +51],clear difference,50
+bank,"Does the bigger, mixed team beat the team of 3? (Hamid 2)",C3-3x3 Team of 9 vs C3 Team of 3,real outcome,66%,70%,-4 [-15 to +5],no clear difference,40
+bank,Does weighting by accuracy beat a plain vote? (Hamid 3),"3x3 team, accuracy-weighted vote (round 1) vs 3x3 team, independent vote (round 1, no discussion)",trade-off: higher value,77%,64%,+13 [+4 to +25],clear difference,50
+bank,Does weighting by accuracy beat a plain vote? (Hamid 3),"3x3 team, accuracy-weighted vote (round 1) vs 3x3 team, independent vote (round 1, no discussion)",real outcome,63%,65%,-2 [-8 to +2],no clear difference,40
+bank,Jury of models vs 3x3 team,C2-Jury vs C3-3x3 Team of 9,trade-off: higher value,85%,69%,+16 [+7 to +25],clear difference,50
+bank,Jury of models vs 3x3 team,C2-Jury vs C3-3x3 Team of 9,real outcome,67%,66%,+1 [-4 to +8],no clear difference,40

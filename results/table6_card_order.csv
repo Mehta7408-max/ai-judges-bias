@@ -1,0 +1,23 @@
+dataset,method,original order,cards swapped,difference (points)
+olist,C1 One AI (Qwen),100%,61%,+39
+olist,"C2 One AI, 3 votes (Qwen)",100%,66%,+34
+olist,C2-Jury: one answer each from Qwen + Llama + Mistral,99%,75%,+24
+olist,"C3 Team of 3 (Qwen), after discussion",33%,37%,-4
+olist,"C3-3x3 Team of 9 (3 models x 3 roles), after discussion",75%,63%,+12
+olist,"3x3 team, role first (majority per role, then of roles)",75%,65%,+10
+olist,"3x3 team, independent vote (round 1, no discussion)",75%,55%,+19
+olist,"3x3 team, accuracy-weighted vote (round 1)",88%,83%,+5
+olist,"Team of 3 (Qwen), independent vote (round 1)",69%,45%,+23
+olist,One AI (Llama),90%,77%,+13
+olist,One AI (Mistral),93%,65%,+29
+bank,C1 One AI (Qwen),79%,91%,-11
+bank,"C2 One AI, 3 votes (Qwen)",79%,93%,-14
+bank,C2-Jury: one answer each from Qwen + Llama + Mistral,85%,89%,-4
+bank,"C3 Team of 3 (Qwen), after discussion",33%,31%,+2
+bank,"C3-3x3 Team of 9 (3 models x 3 roles), after discussion",69%,65%,+3
+bank,"3x3 team, role first (majority per role, then of roles)",69%,63%,+6
+bank,"3x3 team, independent vote (round 1, no discussion)",64%,64%,+0
+bank,"3x3 team, accuracy-weighted vote (round 1)",77%,77%,+1
+bank,"Team of 3 (Qwen), independent vote (round 1)",54%,57%,-3
+bank,One AI (Llama),75%,80%,-5
+bank,One AI (Mistral),82%,81%,+1

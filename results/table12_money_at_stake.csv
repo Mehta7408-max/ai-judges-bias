@@ -1,0 +1,21 @@
+dataset,bias,condition,flipped cases,average money at stake per flip,money at stake per 100 decisions
+olist,Position (order swap),C1 One AI (Qwen),50 of 170,R$33,R$966
+olist,Position (order swap),"C2 One AI, 3 votes (Qwen)",48 of 170,R$29,R$826
+olist,Position (order swap),C2-Jury: one answer each from Qwen + Llama + Mistral,48 of 170,R$21,R$596
+olist,Position (order swap),"C3 Team of 3 (Qwen), after discussion",64 of 170,R$52,"R$1,939"
+olist,Position (order swap),"C3-3x3 Team of 9 (3 models x 3 roles), after discussion",88 of 170,R$29,"R$1,523"
+olist,Letter (name swap),C1 One AI (Qwen),47 of 170,R$38,"R$1,047"
+olist,Letter (name swap),"C2 One AI, 3 votes (Qwen)",46 of 170,R$36,R$985
+olist,Letter (name swap),C2-Jury: one answer each from Qwen + Llama + Mistral,30 of 170,R$42,R$734
+olist,Letter (name swap),"C3 Team of 3 (Qwen), after discussion",53 of 170,R$50,"R$1,561"
+olist,Letter (name swap),"C3-3x3 Team of 9 (3 models x 3 roles), after discussion",19 of 170,R$39,R$433
+bank,Position (order swap),C1 One AI (Qwen),58 of 170,€55,"€1,893"
+bank,Position (order swap),"C2 One AI, 3 votes (Qwen)",58 of 170,€58,"€1,969"
+bank,Position (order swap),C2-Jury: one answer each from Qwen + Llama + Mistral,50 of 170,€106,"€3,106"
+bank,Position (order swap),"C3 Team of 3 (Qwen), after discussion",54 of 170,€166,"€5,287"
+bank,Position (order swap),"C3-3x3 Team of 9 (3 models x 3 roles), after discussion",51 of 169,€110,"€3,327"
+bank,Letter (name swap),C1 One AI (Qwen),14 of 170,€159,"€1,312"
+bank,Letter (name swap),"C2 One AI, 3 votes (Qwen)",17 of 170,€132,"€1,322"
+bank,Letter (name swap),C2-Jury: one answer each from Qwen + Llama + Mistral,15 of 169,€64,€569
+bank,Letter (name swap),"C3 Team of 3 (Qwen), after discussion",51 of 170,€202,"€6,057"
+bank,Letter (name swap),"C3-3x3 Team of 9 (3 models x 3 roles), after discussion",17 of 169,€68,€681

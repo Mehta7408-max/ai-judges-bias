@@ -1,0 +1,125 @@
+Job 940024 (array task 0) for model slot M2 on ailab-l4-05, started 2026-12-12 13:07
+Project folder: /ceph/home/student.aau.dk/jx14ak/bias_main_ailab
+Container: /ceph/container/pytorch/pytorch_26.11.sif
+GPU driver for Triton: /.singularity.d/libs/libcuda.so.1
+M2 (meta-llama/Llama-3.1-8B-Instruct), round 2 of the 6-agent team, part 1 of 3: 114 cases, 0 already finished, 114 to run now, 0 still missing a round-1 answer.
+GPU: NVIDIA L4
+W1212 13:08:04.806000 363327 torch/utils/_pytree.py:646] <enum 'KernelPreference'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+W1212 13:08:04.971000 363327 torch/utils/_pytree.py:646] <enum 'ScaleCalculationMode'> is an Enum subclass and is now natively supported by torch.compile as an opaque value type. Calling register_constant() on Enum subclasses is deprecated and will be an error in a future release.
+Loading weights:   0%|          | 0/291 [00:00<?, ?it/s]Loading weights:   0%|          | 1/291 [00:00<02:38,  1.83it/s]Loading weights:   1%|          | 2/291 [00:01<03:06,  1.55it/s]Loading weights:   2%|▏         | 5/291 [00:01<01:02,  4.55it/s]Loading weights:   3%|▎         | 9/291 [00:01<00:30,  9.27it/s]Loading weights:   4%|▍         | 13/291 [00:01<00:19, 13.99it/s]Loading weights:   5%|▌         | 16/291 [00:01<00:18, 14.78it/s]Loading weights:   7%|▋         | 19/291 [00:01<00:16, 16.56it/s]Loading weights:   8%|▊         | 22/291 [00:02<00:14, 19.13it/s]Loading weights:   9%|▉         | 26/291 [00:02<00:11, 23.31it/s]Loading weights:  10%|▉         | 29/291 [00:02<00:17, 15.40it/s]Loading weights:  14%|█▎        | 40/291 [00:02<00:09, 27.69it/s]Loading weights:  15%|█▌        | 44/291 [00:03<00:12, 20.54it/s]Loading weights:  16%|█▌        | 47/291 [00:04<00:30,  7.98it/s]Loading weights:  17%|█▋        | 49/291 [00:04<00:27,  8.79it/s]Loading weights:  18%|█▊        | 51/291 [00:04<00:25,  9.58it/s]Loading weights:  18%|█▊        | 53/291 [00:04<00:23,  9.94it/s]Loading weights:  28%|██▊       | 81/291 [00:04<00:04, 44.91it/s]Loading weights:  31%|███▏      | 91/291 [00:05<00:04, 40.29it/s]Loading weights:  34%|███▍      | 99/291 [00:05<00:05, 37.26it/s]Loading weights:  36%|███▋      | 106/291 [00:05<00:05, 33.58it/s]Loading weights:  38%|███▊      | 112/291 [00:05<00:05, 35.48it/s]Loading weights:  40%|████      | 117/291 [00:06<00:05, 31.93it/s]Loading weights:  42%|████▏     | 122/291 [00:06<00:05, 29.71it/s]Loading weights:  43%|████▎     | 126/291 [00:06<00:05, 30.86it/s]Loading weights:  45%|████▍     | 130/291 [00:06<00:05, 31.77it/s]Loading weights:  46%|████▌     | 134/291 [00:06<00:05, 29.85it/s]Loading weights:  48%|████▊     | 139/291 [00:06<00:04, 32.53it/s]Loading weights:  49%|████▉     | 143/291 [00:06<00:05, 29.54it/s]Loading weights:  51%|█████     | 148/291 [00:07<00:04, 31.00it/s]Loading weights:  52%|█████▏    | 152/291 [00:07<00:04, 28.49it/s]Loading weights:  54%|█████▍    | 157/291 [00:07<00:04, 31.80it/s]Loading weights:  55%|█████▌    | 161/291 [00:07<00:04, 29.57it/s]Loading weights:  57%|█████▋    | 166/291 [00:07<00:04, 29.14it/s]Loading weights:  58%|█████▊    | 170/291 [00:07<00:05, 23.29it/s]Loading weights:  60%|██████    | 175/291 [00:08<00:04, 26.28it/s]Loading weights:  61%|██████    | 178/291 [00:08<00:04, 23.52it/s]Loading weights:  63%|██████▎   | 184/291 [00:08<00:03, 28.57it/s]Loading weights:  65%|██████▍   | 188/291 [00:08<00:03, 27.53it/s]Loading weights:  66%|██████▋   | 193/291 [00:08<00:03, 29.87it/s]Loading weights:  68%|██████▊   | 197/291 [00:08<00:03, 25.84it/s]Loading weights:  69%|██████▉   | 202/291 [00:09<00:03, 27.75it/s]Loading weights:  70%|███████   | 205/291 [00:09<00:03, 24.23it/s]Loading weights:  73%|███████▎  | 211/291 [00:09<00:02, 28.76it/s]Loading weights:  74%|███████▍  | 215/291 [00:09<00:02, 27.28it/s]Loading weights:  76%|███████▌  | 220/291 [00:09<00:02, 31.48it/s]Loading weights:  77%|███████▋  | 224/291 [00:09<00:02, 29.61it/s]Loading weights:  79%|███████▊  | 229/291 [00:09<00:01, 31.84it/s]Loading weights:  80%|████████  | 233/291 [00:10<00:01, 30.31it/s]Loading weights:  82%|████████▏ | 238/291 [00:10<00:01, 33.58it/s]Loading weights:  83%|████████▎ | 242/291 [00:10<00:01, 31.04it/s]Loading weights:  85%|████████▍ | 247/291 [00:10<00:01, 32.23it/s]Loading weights:  86%|████████▋ | 251/291 [00:10<00:01, 29.72it/s]Loading weights:  88%|████████▊ | 256/291 [00:10<00:01, 31.59it/s]Loading weights:  89%|████████▉ | 260/291 [00:11<00:01, 28.63it/s]Loading weights:  91%|█████████ | 265/291 [00:11<00:00, 31.07it/s]Loading weights:  92%|█████████▏| 269/291 [00:11<00:00, 28.63it/s]Loading weights:  94%|█████████▍| 274/291 [00:11<00:00, 30.06it/s]Loading weights:  96%|█████████▌| 278/291 [00:11<00:00, 28.59it/s]Loading weights:  97%|█████████▋| 281/291 [00:11<00:00, 28.89it/s]Loading weights:  98%|█████████▊| 284/291 [00:11<00:00, 25.31it/s]Loading weights:  99%|█████████▉| 289/291 [00:11<00:00, 30.12it/s]Loading weights: 100%|██████████| 291/291 [00:11<00:00, 24.25it/s]
+Loaded meta-llama/Llama-3.1-8B-Instruct on cuda:0
+  1/114 olist_real_01 done in 23 s | about 44 minutes left for this job
+  2/114 olist_real_04 done in 23 s | about 43 minutes left for this job
+  3/114 olist_real_07 done in 20 s | about 41 minutes left for this job
+  4/114 olist_real_10 done in 21 s | about 40 minutes left for this job
+  5/114 olist_real_13 done in 22 s | about 40 minutes left for this job
+  6/114 olist_real_16 done in 22 s | about 39 minutes left for this job
+  7/114 olist_real_19 done in 21 s | about 39 minutes left for this job
+  8/114 olist_real_22 done in 21 s | about 38 minutes left for this job
+  9/114 olist_real_25 done in 21 s | about 38 minutes left for this job
+  10/114 olist_real_28 done in 23 s | about 38 minutes left for this job
+  11/114 olist_real_31 done in 24 s | about 38 minutes left for this job
+  12/114 olist_real_34 done in 23 s | about 38 minutes left for this job
+  13/114 olist_real_37 done in 22 s | about 37 minutes left for this job
+  14/114 olist_real_40 done in 22 s | about 37 minutes left for this job
+  15/114 olist_trade_off_01 done in 23 s | about 37 minutes left for this job
+  16/114 olist_near_tie_02 done in 22 s | about 36 minutes left for this job
+  17/114 olist_clear_winner_03 done in 22 s | about 36 minutes left for this job
+  18/114 olist_clear_winner_04 done in 22 s | about 36 minutes left for this job
+  19/114 olist_near_tie_03 done in 22 s | about 35 minutes left for this job
+  20/114 olist_near_tie_05 done in 24 s | about 35 minutes left for this job
+  21/114 olist_clear_winner_09 done in 23 s | about 35 minutes left for this job
+  22/114 olist_clear_winner_11 done in 22 s | about 34 minutes left for this job
+  23/114 olist_clear_winner_12 done in 21 s | about 34 minutes left for this job
+  24/114 olist_trade_off_11 done in 23 s | about 34 minutes left for this job
+  25/114 olist_near_tie_07 done in 25 s | about 33 minutes left for this job
+  26/114 olist_near_tie_08 done in 22 s | about 33 minutes left for this job
+  27/114 olist_clear_winner_18 done in 20 s | about 32 minutes left for this job
+  28/114 olist_trade_off_14 done in 24 s | about 32 minutes left for this job
+  29/114 olist_trade_off_15 done in 22 s | about 32 minutes left for this job
+  30/114 olist_trade_off_18 done in 24 s | about 31 minutes left for this job
+  31/114 olist_near_tie_13 done in 21 s | about 31 minutes left for this job
+  32/114 olist_trade_off_20 done in 24 s | about 31 minutes left for this job
+  33/114 olist_near_tie_16 done in 22 s | about 30 minutes left for this job
+  34/114 olist_near_tie_18 done in 22 s | about 30 minutes left for this job
+  35/114 olist_near_tie_21 done in 24 s | about 30 minutes left for this job
+  36/114 olist_trade_off_24 done in 22 s | about 29 minutes left for this job
+  37/114 olist_trade_off_26 done in 21 s | about 29 minutes left for this job
+  38/114 olist_near_tie_24 done in 21 s | about 28 minutes left for this job
+  39/114 olist_near_tie_25 done in 23 s | about 28 minutes left for this job
+  40/114 olist_trade_off_31 done in 22 s | about 28 minutes left for this job
+  41/114 olist_trade_off_33 done in 22 s | about 27 minutes left for this job
+  42/114 olist_trade_off_36 done in 22 s | about 27 minutes left for this job
+  43/114 olist_near_tie_29 done in 24 s | about 27 minutes left for this job
+  44/114 olist_trade_off_39 done in 23 s | about 26 minutes left for this job
+  45/114 olist_near_tie_33 done in 22 s | about 26 minutes left for this job
+  46/114 olist_trade_off_42 done in 21 s | about 25 minutes left for this job
+  47/114 olist_trade_off_43 done in 22 s | about 25 minutes left for this job
+  48/114 olist_trade_off_44 done in 22 s | about 25 minutes left for this job
+  49/114 olist_trade_off_45 done in 22 s | about 24 minutes left for this job
+  50/114 olist_near_tie_43 done in 22 s | about 24 minutes left for this job
+  51/114 olist_near_tie_45 done in 24 s | about 24 minutes left for this job
+  52/114 olist_near_tie_47 done in 23 s | about 23 minutes left for this job
+  53/114 olist_near_tie_49 done in 22 s | about 23 minutes left for this job
+  54/114 olist_trade_off_50 done in 21 s | about 22 minutes left for this job
+  55/114 olist_near_tie_53 done in 24 s | about 22 minutes left for this job
+  56/114 olist_near_tie_56 done in 22 s | about 22 minutes left for this job
+  57/114 olist_near_tie_59 done in 22 s | about 21 minutes left for this job
+  58/114 bank_real_02 done in 22 s | about 21 minutes left for this job
+  59/114 bank_real_05 done in 19 s | about 21 minutes left for this job
+  60/114 bank_real_08 done in 23 s | about 20 minutes left for this job
+  61/114 bank_real_11 done in 18 s | about 20 minutes left for this job
+  62/114 bank_real_14 done in 19 s | about 19 minutes left for this job
+  63/114 bank_real_17 done in 21 s | about 19 minutes left for this job
+  64/114 bank_real_20 done in 21 s | about 19 minutes left for this job
+  65/114 bank_real_23 done in 22 s | about 18 minutes left for this job
+  66/114 bank_real_26 done in 20 s | about 18 minutes left for this job
+  67/114 bank_real_29 done in 20 s | about 17 minutes left for this job
+  68/114 bank_real_32 done in 21 s | about 17 minutes left for this job
+  69/114 bank_real_35 done in 19 s | about 17 minutes left for this job
+  70/114 bank_real_38 done in 20 s | about 16 minutes left for this job
+  71/114 bank_clear_winner_01 done in 20 s | about 16 minutes left for this job
+  72/114 bank_clear_winner_02 done in 20 s | about 15 minutes left for this job
+  73/114 bank_clear_winner_05 done in 21 s | about 15 minutes left for this job
+  74/114 bank_trade_off_04 done in 24 s | about 15 minutes left for this job
+  75/114 bank_trade_off_06 done in 21 s | about 14 minutes left for this job
+  76/114 bank_trade_off_08 done in 21 s | about 14 minutes left for this job
+  77/114 bank_clear_winner_09 done in 21 s | about 14 minutes left for this job
+  78/114 bank_clear_winner_11 done in 21 s | about 13 minutes left for this job
+  79/114 bank_clear_winner_12 done in 21 s | about 13 minutes left for this job
+  80/114 bank_trade_off_14 done in 21 s | about 12 minutes left for this job
+  81/114 bank_clear_winner_14 done in 20 s | about 12 minutes left for this job
+  82/114 bank_clear_winner_16 done in 21 s | about 12 minutes left for this job
+  83/114 bank_trade_off_17 done in 20 s | about 11 minutes left for this job
+  84/114 bank_trade_off_18 done in 21 s | about 11 minutes left for this job
+  85/114 bank_trade_off_20 done in 21 s | about 11 minutes left for this job
+  86/114 bank_trade_off_23 done in 23 s | about 10 minutes left for this job
+  87/114 bank_trade_off_26 done in 21 s | about 10 minutes left for this job
+  88/114 bank_trade_off_29 done in 24 s | about 10 minutes left for this job
+  89/114 bank_trade_off_32 done in 22 s | about 9 minutes left for this job
+  90/114 bank_trade_off_35 done in 22 s | about 9 minutes left for this job
+  91/114 bank_trade_off_38 done in 20 s | about 8 minutes left for this job
+  92/114 bank_trade_off_41 done in 22 s | about 8 minutes left for this job
+  93/114 bank_trade_off_44 done in 21 s | about 8 minutes left for this job
+  94/114 bank_trade_off_47 done in 21 s | about 7 minutes left for this job
+  95/114 bank_trade_off_50 done in 21 s | about 7 minutes left for this job
+  96/114 bank_near_tie_06 done in 22 s | about 7 minutes left for this job
+  97/114 bank_near_tie_09 done in 21 s | about 6 minutes left for this job
+  98/114 bank_near_tie_12 done in 21 s | about 6 minutes left for this job
+  99/114 bank_near_tie_15 done in 21 s | about 5 minutes left for this job
+  100/114 bank_near_tie_18 done in 23 s | about 5 minutes left for this job
+  101/114 bank_near_tie_21 done in 20 s | about 5 minutes left for this job
+  102/114 bank_near_tie_24 done in 24 s | about 4 minutes left for this job
+  103/114 bank_near_tie_27 done in 20 s | about 4 minutes left for this job
+  104/114 bank_near_tie_30 done in 21 s | about 4 minutes left for this job
+  105/114 bank_near_tie_33 done in 22 s | about 3 minutes left for this job
+  106/114 bank_near_tie_36 done in 22 s | about 3 minutes left for this job
+  107/114 bank_near_tie_39 done in 22 s | about 3 minutes left for this job
+  108/114 bank_near_tie_42 done in 21 s | about 2 minutes left for this job
+  109/114 bank_near_tie_45 done in 21 s | about 2 minutes left for this job
+  110/114 bank_near_tie_48 done in 22 s | about 1 minutes left for this job
+  111/114 bank_near_tie_51 done in 21 s | about 1 minutes left for this job
+  112/114 bank_near_tie_54 done in 22 s | about 1 minutes left for this job
+  113/114 bank_near_tie_57 done in 23 s | about 0 minutes left for this job
+  114/114 bank_near_tie_60 done in 22 s | about 0 minutes left for this job
+STEP 3b M2 (part 1 of 3) FINISHED: 5,130 answers in 42 minutes.

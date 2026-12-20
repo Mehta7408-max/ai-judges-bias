@@ -1,0 +1,5 @@
+Job 940017 (array task 0) for model slot M3 on ailab-l4-06, started 2026-12-12 11:33
+Project folder: /ceph/home/student.aau.dk/jx14ak/bias_main_ailab
+Container: /ceph/container/pytorch/pytorch_26.11.sif
+GPU driver for Triton: /.singularity.d/libs/libcuda.so.1
+M3 has no model that passed the model check, so this job has nothing to do.

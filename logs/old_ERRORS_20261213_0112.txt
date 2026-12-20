@@ -1,0 +1,6 @@
+==================================================================================
+2026-12-13 01:05  step 1 (ML models and fresh cases): STOPPED before the end (time limit reached, or the job was cancelled)
+Job 940460 on ailab-l4-02. Full log: logs/bias_step1_prepare_940460.out
+What to do: run it again; finished work is kept ('bash run_all.sh', or 'sbatch jobs/setup.sh' for the setup).
+---------------------------- the last 40 lines of the log ----------------------------
+
